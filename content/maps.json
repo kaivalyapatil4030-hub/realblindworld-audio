@@ -1,0 +1,574 @@
+{
+ "version": 1,
+ "note": "The world graph: every place and the ways out of it, and the fixed sounds that tell him where he is.",
+ "places": [
+  {
+   "id": "room",
+   "exits": [
+    {
+     "to": "market",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "rooftop",
+     "side": 1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "building",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "exits": [
+    {
+     "to": "room",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "alley",
+     "side": 1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "bar",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "garage",
+     "side": 1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "thana",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "railway",
+     "side": 1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "hospital",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "bus",
+     "side": 1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "taxistand",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "cinema",
+     "side": 1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "alley",
+   "exits": [
+    {
+     "to": "market",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "temple",
+     "side": 1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "school",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "construction",
+     "side": 1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "wedding",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "bar",
+   "exits": [
+    {
+     "to": "market",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "garage",
+   "exits": [
+    {
+     "to": "market",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "thana",
+   "exits": [
+    {
+     "to": "market",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "railway",
+   "exits": [
+    {
+     "to": "market",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    },
+    {
+     "to": "airport",
+     "side": 1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "temple",
+   "exits": [
+    {
+     "to": "alley",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "rooftop",
+   "exits": [
+    {
+     "to": "room",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "hospital",
+   "exits": [
+    {
+     "to": "market",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "airport",
+   "exits": [
+    {
+     "to": "railway",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "bus",
+   "exits": [
+    {
+     "to": "market",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "taxistand",
+   "exits": [
+    {
+     "to": "market",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "exits": [
+    {
+     "to": "alley",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "building",
+   "exits": [
+    {
+     "to": "room",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "cinema",
+   "exits": [
+    {
+     "to": "market",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "construction",
+   "exits": [
+    {
+     "to": "alley",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  },
+  {
+   "id": "wedding",
+   "exits": [
+    {
+     "to": "alley",
+     "side": -1,
+     "cost": 0,
+     "minutes": 12
+    }
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "place": "alley",
+   "az": 20,
+   "dist": 40,
+   "clip": "radio_radio_playing_old",
+   "en": "the barber's radio, always on the same station",
+   "hi": "नाई का रेडियो, हमेशा उसी स्टेशन पर"
+  },
+  {
+   "place": "alley",
+   "az": 120,
+   "dist": 70,
+   "clip": "bells_03",
+   "en": "the temple bell at the end of the lane",
+   "hi": "गली के अंत में मंदिर की घंटी"
+  },
+  {
+   "place": "alley",
+   "az": 250,
+   "dist": 30,
+   "clip": "dogssmall_dog_small_barking",
+   "en": "the dog on the corner that barks at everybody",
+   "hi": "नुक्कड़ का कुत्ता जो सब पर भौंकता है"
+  },
+  {
+   "place": "market",
+   "az": 90,
+   "dist": 35,
+   "clip": "marketcrow_01",
+   "en": "the vegetable crowd, loudest in the middle",
+   "hi": "सब्ज़ी की भीड़, बीच में सबसे तेज़"
+  },
+  {
+   "place": "market",
+   "az": 200,
+   "dist": 60,
+   "clip": "drippingta_tap_dripping_loop",
+   "en": "the tank that has dripped since before you were born",
+   "hi": "टंकी जो तुम्हारे जन्म से पहले से टपक रही है"
+  },
+  {
+   "place": "market",
+   "az": 300,
+   "dist": 45,
+   "clip": "crow_crow_call",
+   "en": "crows on the wire above the fish stall",
+   "hi": "मछली की दुकान के ऊपर तार पर कौवे"
+  },
+  {
+   "place": "room",
+   "az": 10,
+   "dist": 25,
+   "clip": "ceilingfan_01",
+   "en": "the ceiling fan, one speed, all year",
+   "hi": "छत का पंखा, एक ही रफ़्तार, साल भर"
+  },
+  {
+   "place": "room",
+   "az": 180,
+   "dist": 20,
+   "clip": "drippingta_water_drip_into_bucket",
+   "en": "the bucket under the leak",
+   "hi": "टपकन के नीचे रखी बाल्टी"
+  },
+  {
+   "place": "bar",
+   "az": 60,
+   "dist": 30,
+   "clip": "radio_radio_playing_old",
+   "en": "the bar's radio behind the bottles",
+   "hi": "बोतलों के पीछे बार का रेडियो"
+  },
+  {
+   "place": "garage",
+   "az": 160,
+   "dist": 40,
+   "clip": "tools_02",
+   "en": "the compressor that kicks in and out",
+   "hi": "कंप्रेसर जो चालू-बंद होता रहता है"
+  },
+  {
+   "place": "construction",
+   "az": 40,
+   "dist": 45,
+   "clip": "construction_site-01",
+   "en": "the mixer running and somebody shouting over it",
+   "hi": "मिक्सर चल रहा है और कोई उसके ऊपर चिल्ला रहा है"
+  },
+  {
+   "place": "wedding",
+   "az": 300,
+   "dist": 55,
+   "clip": "wedding_band-01",
+   "en": "the band under the pandal, a long way off and getting closer",
+   "hi": "पंडाल के नीचे बैंड, बहुत दूर और पास आता हुआ"
+  },
+  {
+   "place": "thana",
+   "az": 0,
+   "dist": 25,
+   "clip": "doorknock_door_knock_wooden",
+   "en": "the lockup door, and somebody inside knocking on it",
+   "hi": "हवालात का दरवाज़ा, और अंदर से कोई खटखटा रहा है"
+  },
+  {
+   "place": "thana",
+   "az": 200,
+   "dist": 50,
+   "clip": "notes_notes_paper_money",
+   "en": "the register being written in, page after page",
+   "hi": "रजिस्टर में लिखा जा रहा है, पन्ने के बाद पन्ना"
+  },
+  {
+   "place": "railway",
+   "az": 90,
+   "dist": 80,
+   "clip": "train_arriving-01",
+   "en": "a train coming in, from the far end",
+   "hi": "दूर से एक गाड़ी आ रही है"
+  },
+  {
+   "place": "railway",
+   "az": 270,
+   "dist": 50,
+   "clip": "kettle_kettle_boil_short",
+   "en": "the tea stall kettle at the end of the platform",
+   "hi": "प्लेटफ़ॉर्म के आख़िर में चाय की केतली"
+  },
+  {
+   "place": "temple",
+   "az": 0,
+   "dist": 30,
+   "clip": "bells_05",
+   "en": "the bell above the steps",
+   "hi": "सीढ़ियों के ऊपर की घंटी"
+  },
+  {
+   "place": "temple",
+   "az": 270,
+   "dist": 60,
+   "clip": "crowd",
+   "en": "the queue at the gate, moving one step at a time",
+   "hi": "दरवाज़े पर कतार, एक-एक क़दम बढ़ती"
+  },
+  {
+   "place": "rooftop",
+   "az": 0,
+   "dist": 40,
+   "clip": "cloth_move",
+   "en": "somebody else's washing on the line",
+   "hi": "दूसरों का धुला कपड़ा रस्सी पर"
+  },
+  {
+   "place": "rooftop",
+   "az": 180,
+   "dist": 300,
+   "clip": "street_mumbai_street_traffic",
+   "en": "the whole city, four floors down",
+   "hi": "पूरा शहर, चार मंज़िल नीचे"
+  },
+  {
+   "place": "hospital",
+   "az": 180,
+   "dist": 90,
+   "clip": "ceilingfan_03",
+   "en": "the fan over the queue, turning too slowly",
+   "hi": "लाइन के ऊपर पंखा, बहुत धीरे"
+  },
+  {
+   "place": "hospital",
+   "az": 90,
+   "dist": 30,
+   "clip": "bodybreath_04",
+   "en": "the man asleep in the next chair",
+   "hi": "बगल की कुर्सी पर सोया आदमी"
+  },
+  {
+   "place": "airport",
+   "az": 90,
+   "dist": 120,
+   "clip": "boarding_chime-01",
+   "en": "the departures board, chiming for another city",
+   "hi": "उड़ानों का बोर्ड, दूसरे शहर के लिए बजता"
+  },
+  {
+   "place": "airport",
+   "az": 180,
+   "dist": 80,
+   "clip": "jet_engine_spool-01",
+   "en": "a jet spooling up behind the glass",
+   "hi": "काँच के पीछे इंजन घूमता हुआ"
+  },
+  {
+   "place": "bus",
+   "az": 0,
+   "dist": 40,
+   "clip": "bus_arriving-01",
+   "en": "the door folding open at every stop",
+   "hi": "हर स्टॉप पर खुलता दरवाज़ा"
+  },
+  {
+   "place": "bus",
+   "az": 180,
+   "dist": 30,
+   "clip": "street_mumbai_street_traffic",
+   "en": "the road coming in through the window with no glass",
+   "hi": "बिना काँच की खिड़की से अंदर आती सड़क"
+  },
+  {
+   "place": "taxistand",
+   "az": 0,
+   "dist": 30,
+   "clip": "bicycleric_rickshaw_traffic_horns",
+   "en": "six autos and one of them starting up",
+   "hi": "छह ऑटो और उनमें से एक चालू होता हुआ"
+  },
+  {
+   "place": "taxistand",
+   "az": 90,
+   "dist": 40,
+   "clip": "cycle_rickshaw",
+   "en": "the cycle rickshaw at the end, chain ticking",
+   "hi": "आख़िर में साइकिल रिक्शा, चेन टिकटिक"
+  },
+  {
+   "place": "school",
+   "az": 0,
+   "dist": 50,
+   "clip": "bells_05",
+   "en": "the hand bell at the gate",
+   "hi": "गेट पर हाथ की घंटी"
+  },
+  {
+   "place": "school",
+   "az": 270,
+   "dist": 80,
+   "clip": "bustruckho_school_bus_truck_horn",
+   "en": "the school van, two notes, waiting",
+   "hi": "स्कूल वैन, दो सुर, इंतज़ार में"
+  },
+  {
+   "place": "building",
+   "az": 0,
+   "dist": 30,
+   "clip": "doors_02",
+   "en": "the lift gate, pulled shut by hand",
+   "hi": "लिफ़्ट का गेट, हाथ से बंद होता"
+  },
+  {
+   "place": "building",
+   "az": 180,
+   "dist": 50,
+   "clip": "footstepss_02",
+   "en": "the stairs, which everybody uses instead",
+   "hi": "सीढ़ियाँ, जो सब इसके बजाय चलते हैं"
+  },
+  {
+   "place": "cinema",
+   "az": 0,
+   "dist": 40,
+   "clip": "crowd",
+   "en": "the queue that is not for the film",
+   "hi": "वो कतार जो फ़िल्म के लिए नहीं है"
+  },
+  {
+   "place": "cinema",
+   "az": 180,
+   "dist": 80,
+   "clip": "shopcrowdb_01",
+   "en": "the hall, whistling at the same line again",
+   "hi": "हॉल, उसी डायलॉग पर फिर सीटी बजाता"
+  }
+ ]
+}

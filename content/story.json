@@ -1,0 +1,1366 @@
+{
+ "version": 1,
+ "arcs": [
+  {
+   "id": "meera",
+   "start": "m1",
+   "nodes": [
+    {
+     "id": "m1",
+     "place": "bar",
+     "minRel": 1,
+     "lines": [
+      [
+       "n",
+       "The shutter comes down behind you with a sound like a bus braking. She is under the tube light with her dupatta pulled over her head, waiting like it is nothing.",
+       "तुम्हारे पीछे शटर गिरता है, जैसे कोई बस ब्रेक मार रही हो। वो ट्यूबलाइट के नीचे दुपट्टा सिर पर डाले खड़ी है, ऐसे इंतज़ार कर रही है जैसे कोई बात ही नहीं।"
+      ],
+      [
+       "p",
+       "Walk me to the corner. Don't get excited, it's on your way.",
+       "कोने तक छोड़ दे। ज़्यादा मत सोच, रास्ते में ही है।"
+      ],
+      [
+       "n",
+       "She takes your arm before you can answer. Her hand is cold from the bottle she has been holding all night.",
+       "जवाब देने से पहले वो तुम्हारी बाँह पकड़ लेती है। उसका हाथ ठंडा है, उस बोतल से जो उसने पूरी रात पकड़ी थी।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Walk slow. Let the street take its time.",
+       "hi": "धीरे चलो। गली को अपना वक़्त लेने दो।",
+       "next": "m1b",
+       "rel": 1,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Ask her up tonight.",
+       "hi": "आज रात ऊपर चलने को कहो।",
+       "next": "m1ask",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Tell her you have work.",
+       "hi": "कह दो कि काम है।",
+       "next": "m1cold",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m1ask",
+     "lines": [
+      [
+       "n",
+       "She laughs, one short sound, and looks at the shutters.",
+       "वो हँसती है, छोटी सी हँसी, और शटर की तरफ़ देखती है।"
+      ],
+      [
+       "p",
+       "Not tonight, saale. Tonight you walk. Tomorrow we'll see what kind of man you are.",
+       "आज नहीं, साले। आज तो चल। कल देखेंगे तू किस किस्म का आदमी है।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Walk her to the corner.",
+       "hi": "कोने तक छोड़ आओ।",
+       "next": "m1b",
+       "rel": 1,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m1cold",
+     "lines": [
+      [
+       "n",
+       "You say it and hear how it sounds. She lets go of your arm and adjusts her dupatta.",
+       "तुम कहते हो और खुद सुनते हो कि कैसा लगता है। वो बाँह छोड़ देती है और दुपट्टा ठीक करती है।"
+      ],
+      [
+       "p",
+       "Theek hai. Kaam hai to kaam. Go.",
+       "ठीक है। काम है तो काम। जा।"
+      ],
+      [
+       "n",
+       "She walks ahead of you the whole way and does not look back once.",
+       "पूरे रास्ते वो तुमसे आगे चलती है और एक बार भी पीछे नहीं देखती।"
+      ]
+     ],
+     "choices": [],
+     "set": "meera_cold=1",
+     "to": "m1"
+    },
+    {
+     "id": "m1b",
+     "lines": [
+      [
+       "n",
+       "At her gate she does not let go straight away. Upstairs a TV is arguing with itself, and somebody's pressure cooker is going off like a small bomb.",
+       "उसके गेट पर वो तुरंत हाथ नहीं छोड़ती। ऊपर कोई टीवी खुद से बहस कर रहा है, और किसी का कुकर छोटे बम की तरह सीटी बजा रहा है।"
+      ],
+      [
+       "p",
+       "Kal. Same time. Don't make me stand here alone like a chutiya.",
+       "कल। उसी वक़्त। मुझे यहाँ अकेली चूतिया की तरह खड़ा मत रखना।"
+      ],
+      [
+       "n",
+       "She goes up. Gate, feet, door. Three sounds and she is gone.",
+       "वो ऊपर जाती है। गेट, कदम, दरवाज़ा। तीन आवाज़ें और वो गायब।"
+      ]
+     ],
+     "choices": [],
+     "to": "m2"
+    },
+    {
+     "id": "m2",
+     "scene": "room",
+     "minRel": 2,
+     "lines": [
+      [
+       "n",
+       "One bulb, one chair, a fan that clicks every turn. She puts the kettle on the floor and sits on the bed with her back against the wall.",
+       "एक बल्ब, एक कुर्सी, पंखा जो हर चक्कर पर कटकता है। वो केतली फ़र्श पर रखती है और दीवार से टिककर बिस्तर पर बैठ जाती है।"
+      ],
+      [
+       "p",
+       "Sit. And don't look at the mess. I know exactly what it is.",
+       "बैठ। और बिखरा हुआ मत देख। मुझे पता है क्या है।"
+      ],
+      [
+       "n",
+       "Through the wall her mother asks who is there. Meera answers 'no one' in a voice she has never used with you.",
+       "दीवार के पार उसकी माँ पूछती है कौन है। मीरा कहती है 'कोई नहीं', ऐसी आवाज़ में जो उसने तुम्हारे साथ कभी नहीं निकाली।"
+      ],
+      [
+       "p",
+       "Faisal owes the wrong people two lakh. You knew that? He thinks I don't.",
+       "फ़ैसल पर गलत लोगों का दो लाख है। तुम्हें पता था? उसे लगता है मुझे नहीं पता।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Tell her you'll get it back.",
+       "hi": "कहो कि तुम वो पैसा वापस लाओगे।",
+       "next": "m2a",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Ask why she's telling you and not her brother.",
+       "hi": "पूछो कि ये तुमसे क्यों कह रही है, भाई से क्यों नहीं।",
+       "next": "m2b",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Say nothing. Sit closer.",
+       "hi": "कुछ मत कहो। पास बैठ जाओ।",
+       "next": "m2c",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m2a",
+     "lines": [
+      [
+       "p",
+       "You? With what, your charm?",
+       "तू? किससे, अपनी चार्म से?"
+      ],
+      [
+       "n",
+       "But she is smiling when she says it, and she does not move her knee away from yours.",
+       "लेकिन कहते वक़्त वो मुस्कुरा रही है, और अपना घुटना तुम्हारे घुटने से दूर नहीं करती।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Let it be quiet for a moment.",
+       "hi": "थोड़ी देर चुप रहने दो।",
+       "next": "m2kiss",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m2b",
+     "lines": [
+      [
+       "p",
+       "Because he is my brother and you are...",
+       "क्योंकि वो मेरा भाई है और तू..."
+      ],
+      [
+       "n",
+       "She stops. The fan clicks. She starts again, quieter.",
+       "वो रुक जाती है। पंखा कटकता है। वो फिर बोलती है, धीमे से।"
+      ],
+      [
+       "p",
+       "Because you will still be here next week.",
+       "क्योंकि तू अगले हफ़्ते भी यहीं होगा।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Nothing to say to that.",
+       "hi": "इसका कोई जवाब नहीं है।",
+       "next": "m2kiss",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m2c",
+     "lines": [
+      [
+       "n",
+       "She watches you cross the room. When you sit, she puts her head on your shoulder like she has been waiting all day for somewhere to put it.",
+       "वो तुम्हें कमरे के पार आते देखती है। जब तुम बैठते हो, वो सिर तुम्हारे कंधे पर रख देती है, जैसे पूरे दिन इसी जगह का इंतज़ार कर रही थी।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Stay exactly there.",
+       "hi": "वहीं रहो।",
+       "next": "m2kiss",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m2kiss",
+     "lines": [
+      [
+       "n",
+       "She pulls the string and the bulb goes off. The street does the rest, orange through the bars.",
+       "वो तार खींचती है और बल्ब बुझ जाता है। बाकी काम गली करती है, सलाखों से नारंगी रोशनी।"
+      ],
+      [
+       "n",
+       "She kisses you like she has been deciding about it for a week. Then she stops, with her hand still on your neck.",
+       "वो ऐसे चूमती है जैसे एक हफ़्ते से इसी का फ़ैसला कर रही हो। फिर रुक जाती है, हाथ अब भी तुम्हारी गर्दन पर।"
+      ],
+      [
+       "p",
+       "Not tonight. Not because of him. Because I want to remember it properly.",
+       "आज नहीं। उसकी वजह से नहीं। क्योंकि मैं इसे ठीक से याद रखना चाहती हूँ।"
+      ],
+      [
+       "n",
+       "You sit in the dark and finish the chai. She walks you to the gate at four.",
+       "तुम अंधेरे में बैठकर चाय खत्म करते हो। चार बजे वो तुम्हें गेट तक छोड़ती है।"
+      ]
+     ],
+     "choices": [],
+     "rel": 1,
+     "set": "meera_kiss=1",
+     "minutes": 240,
+     "to": "m3b"
+    },
+    {
+     "id": "m3",
+     "minRel": 3,
+     "lines": [],
+     "choices": [],
+     "router": [
+      {
+       "cond": "flag:shabnam_night>=1",
+       "next": "m3j"
+      },
+      {
+       "cond": "",
+       "next": "m3w"
+      }
+     ]
+    },
+    {
+     "id": "m3j",
+     "lines": [
+      [
+       "n",
+       "She is at the corner of the lane with her arms folded, and from the way she is standing she has been there a while.",
+       "वो गली के कोने पर हाथ बाँधे खड़ी है, और जिस तरह खड़ी है उससे लगता है काफ़ी देर से है।"
+      ],
+      [
+       "p",
+       "Two in the morning. Tea at Shabnam's stall. The whole lane saw you sitting there like a husband.",
+       "रात के दो बजे। शबनम की टपरी पर चाय। पूरी गली ने देखा तुझे वहाँ पति की तरह बैठा हुआ।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Tell her the truth, all of it.",
+       "hi": "सच बताओ, पूरा सच।",
+       "next": "m3jt",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Say you were working.",
+       "hi": "कहो कि काम कर रहे थे।",
+       "next": "m3jl",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Tell her it is none of her business.",
+       "hi": "कह दो कि ये उसका मामला नहीं।",
+       "next": "m3jb",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m3jt",
+     "lines": [
+      [
+       "n",
+       "You tell her. She listens with her jaw tight, and when you finish she hits you on the arm, hard, then holds on to the same arm.",
+       "तुम बताते हो। वो जबड़ा कसकर सुनती है, और जब तुम खत्म करते हो तो बाँह पर ज़ोर से मारती है, फिर उसी बाँह को पकड़ लेती है।"
+      ],
+      [
+       "p",
+       "Ek baar. Ek baar aur pata chala, main tera naak tod dungi. Samjha?",
+       "एक बार। एक बार और पता चला, तो तेरा नाक तोड़ दूँगी। समझा?"
+      ],
+      [
+       "n",
+       "She pulls you into the lane and kisses you against the shutter, and somebody upstairs whistles.",
+       "वो तुम्हें गली में खींच लेती है और शटर से टिकाकर चूमती है, और ऊपर से कोई सीटी बजाता है।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Take her upstairs.",
+       "hi": "उसे ऊपर ले चलो।",
+       "next": "m4",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "rel": -1,
+     "set": "meera_jealous_done=1"
+    },
+    {
+     "id": "m3jl",
+     "lines": [
+      [
+       "p",
+       "Kaam. Haan. At two in the morning. With chai and a smile.",
+       "काम। हाँ। रात के दो बजे। चाय और मुस्कान के साथ।"
+      ],
+      [
+       "n",
+       "She does not believe you, but she lets it go. She remembers things, though. She will bring it up in the worst week of your life.",
+       "उसे यक़ीन नहीं होता, पर वो जाने देती है। बस वो चीज़ें याद रखती है। सबसे बुरे हफ़्ते में ये बात फिर आएगी।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Let it go too.",
+       "hi": "इसे भी जाने दो।",
+       "next": "m4",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "set": "meera_lie=1"
+    },
+    {
+     "id": "m3jb",
+     "lines": [
+      [
+       "n",
+       "You say it and the lane goes quiet the way a lane does when it is listening.",
+       "तुम कहते हो और गली चुप हो जाती है, जैसे सुनते वक़्त गली चुप होती है।"
+      ],
+      [
+       "p",
+       "Mera business nahi. Theek hai. Ja.",
+       "मेरा बिज़नेस नहीं। ठीक है। जा।"
+      ],
+      [
+       "n",
+       "She goes up without looking back. The gate bangs. Twice.",
+       "वो पीछे देखे बिना ऊपर चली जाती है। गेट बजता है। दो बार।"
+      ]
+     ],
+     "choices": [],
+     "set": "meera_broken=1",
+     "broken": true
+    },
+    {
+     "id": "m3w",
+     "lines": [
+      [
+       "n",
+       "There is a wedding on the ground floor. A brass band that cannot tune, a generator coughing, kids running through the smoke.",
+       "नीचे मकान में शादी है। बेसुरा बैंड, खाँसता जनरेटर, धुएँ में दौड़ते बच्चे।"
+      ],
+      [
+       "p",
+       "Come. Two songs. Then you can go back to being a serious man.",
+       "चल। दो गाने। फिर वापस गंभीर आदमी बन जाना।"
+      ],
+      [
+       "n",
+       "She dances badly and does not care. Her cousin's wife is watching you both and saying nothing, which on this street is a whole sentence.",
+       "वो बुरा नाचती है और परवाह नहीं करती। उसकी चचेरी बहन की सास तुम दोनों को देख रही है और कुछ नहीं कह रही, जो इस गली में पूरा वाक्य है।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Dance with her until the band gives up.",
+       "hi": "नाचो उसके साथ, बैंड के हारने तक।",
+       "next": "m3wa",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Stand at the edge and watch her.",
+       "hi": "किनारे खड़े होकर उसे देखो।",
+       "next": "m3wb",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Ask her what she wants from this street.",
+       "hi": "पूछो उसे इस गली से क्या चाहिए।",
+       "next": "m3wc",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m3wa",
+     "lines": [
+      [
+       "n",
+       "Four songs. Your shirt is finished. She is laughing with her head back and her mother is pretending not to see you.",
+       "चार गाने। तुम्हारी शर्ट गई। वो सिर पीछे करके हँस रही है और उसकी माँ देखती नहीं है, दिखावे में।"
+      ],
+      [
+       "p",
+       "Ab ghar chal.",
+       "अब घर चल।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Upstairs.",
+       "hi": "ऊपर चलो।",
+       "next": "m4",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "rel": 1
+    },
+    {
+     "id": "m3wb",
+     "lines": [
+      [
+       "n",
+       "She dances anyway, for the aunties, and finds you with her eyes every ten seconds.",
+       "वो फिर भी नाचती है, आंटियों के लिए, और हर दस सेकंड में नज़रों से तुम्हें ढूँढती है।"
+      ],
+      [
+       "p",
+       "You are no fun, saale. Come here.",
+       "तू मज़े वाला नहीं है, साले। इधर आ।"
+      ],
+      [
+       "n",
+       "She pulls you in by the wrist.",
+       "वो कलाई से तुम्हें खींच लेती है।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Upstairs.",
+       "hi": "ऊपर चलो।",
+       "next": "m4",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m3wc",
+     "lines": [
+      [
+       "p",
+       "From this street? Nothing. From you? Ask me upstairs, not in a wedding.",
+       "इस गली से? कुछ नहीं। तुझसे? ऊपर आकर पूछ, शादी में नहीं।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Upstairs.",
+       "hi": "ऊपर चलो।",
+       "next": "m4",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "rel": 1
+    },
+    {
+     "id": "m4",
+     "scene": "room",
+     "minRel": 4,
+     "lines": [
+      [
+       "n",
+       "Upstairs the band is one floor away and the bulb is off. She is still in her wedding colours, sitting on the bed with her sandals off.",
+       "ऊपर बैंड एक मंज़िल दूर है और बल्ब बुझा है। वो अब भी शादी के रंग में है, बिस्तर पर बैठी, चप्पल उतरी हुई।"
+      ],
+      [
+       "p",
+       "Bol. Before I lose my nerve.",
+       "बोल। मेरी हिम्मत खत्म होने से पहले।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Tell her you want her. Plainly, no joke in it.",
+       "hi": "कहो कि वो चाहिए। सीधे, बिना मज़ाक।",
+       "next": "m4a",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Kiss her instead of answering.",
+       "hi": "जवाब की जगह उसे चूम लो।",
+       "next": "m4b",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Ask her if she is sure.",
+       "hi": "पूछो कि वो पक्का चाहती है।",
+       "next": "m4c",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m4a",
+     "lines": [
+      [
+       "n",
+       "You say it without a joke in it, which is not how anyone on this street says anything.",
+       "तुम बिना मज़ाक कहे बोल देते हो, जो इस गली में कोई नहीं बोलता।"
+      ],
+      [
+       "p",
+       "Theek hai.",
+       "ठीक है।"
+      ],
+      [
+       "n",
+       "She pulls the string. The room goes dark and the street comes in.",
+       "वो तार खींचती है। कमरा अंधेरा और गली अंदर।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Stay.",
+       "hi": "रुको।",
+       "next": "m5",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "rel": 1
+    },
+    {
+     "id": "m4b",
+     "lines": [
+      [
+       "n",
+       "She makes a sound against your mouth like she has been holding her breath since the gate.",
+       "उसके मुँह से ऐसी आवाज़ निकलती है जैसे गेट से लेकर अब तक साँस रोकी हो।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Stay.",
+       "hi": "रुको।",
+       "next": "m5",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m4c",
+     "lines": [
+      [
+       "p",
+       "Chutiya. I have been sure since the lane. You are the one who keeps standing at the door.",
+       "चूतिया। मैं गली से पक्का कर चुकी हूँ। तू है जो दरवाज़े पर खड़ा रहता है।"
+      ],
+      [
+       "n",
+       "She pulls the string.",
+       "वो तार खींचती है।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Stay.",
+       "hi": "रुको।",
+       "next": "m5",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m5",
+     "lines": [
+      [
+       "n",
+       "The door is closed. The fan clicks. Below, the band packs up and the generator dies.",
+       "दरवाज़ा बंद है। पंखा कटकता है। नीचे बैंड समेटता है और जनरेटर बंद हो जाता है।"
+      ],
+      [
+       "n",
+       "Whatever happens in that room stays behind the door. From the lane all you would hear is a shutter, a laugh, a chair, and then the street going quiet.",
+       "उस कमरे में जो होता है वो दरवाज़े के पीछे रहता है। गली से सुनाई दे तो बस शटर, एक हँसी, एक कुर्सी, और फिर गली का चुप हो जाना।"
+      ],
+      [
+       "n",
+       "In the morning the light comes through the bars in stripes. She is awake before you, watching the ceiling.",
+       "सुबह रोशनी सलाखों से धारियों में आती है। वो तुमसे पहले जागी है, छत देख रही है।"
+      ],
+      [
+       "p",
+       "Chai? Or are you going to lie there like a guest?",
+       "चाय? या मेहमान की तरह पड़े रहोगे?"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Get up. The street is already loud.",
+       "hi": "उठो। गली अब भी शोर कर रही है।",
+       "next": "m6",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "rel": 1,
+     "set": "meera_night=1",
+     "minutes": 480
+    },
+    {
+     "id": "m6",
+     "scene": "room",
+     "minRel": 4,
+     "lines": [
+      [
+       "n",
+       "She is at the window with the chai and the street is already fighting. A handcart, an argument about parking, a woman calling her son.",
+       "वो चाय लेकर खिड़की पर है और गली पहले से लड़ रही है। ठेला, पार्किंग पर बहस, बेटे को बुलाती एक औरत।"
+      ],
+      [
+       "p",
+       "So. What are we doing? Because I am not going to be your bar girl for a year and then hear about it from somebody else.",
+       "तो। हम क्या कर रहे हैं? क्योंकि मैं साल भर तेरी बार गर्ल नहीं बनूँगी और फिर किसी और से सुनूँगी।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Tell her you are staying. This is your street now.",
+       "hi": "कहो कि तुम रह रहे हो। अब ये तुम्हारी गली है।",
+       "next": "m6a",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Tell her the truth: you don't know if you can stay.",
+       "hi": "सच कहो: पता नहीं रुक पाओगे या नहीं।",
+       "next": "m6b",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Say something clever instead.",
+       "hi": "कुछ चालाक बोल दो।",
+       "next": "m6c",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m6a",
+     "lines": [
+      [
+       "p",
+       "Achha. Then get up. My mother is coming up in ten minutes and you are not going to be in my bed when she does.",
+       "अच्छा। तो उठ। माँ दस मिनट में ऊपर आ रही है और तब तू मेरे बिस्तर में नहीं मिलेगा।"
+      ],
+      [
+       "n",
+       "She is smiling. You get up.",
+       "वो मुस्कुरा रही है। तुम उठते हो।"
+      ]
+     ],
+     "choices": [],
+     "rel": 1,
+     "set": "meera_together=1",
+     "done": true
+    },
+    {
+     "id": "m6b",
+     "lines": [
+      [
+       "n",
+       "She takes it the way she takes everything, standing up.",
+       "वो इसे भी वैसे ही लेती है जैसे सब कुछ लेती है, खड़े होकर।"
+      ],
+      [
+       "p",
+       "Then don't promise me a street. Promise me the next month. I will take the month.",
+       "तो मुझे गली का वादा मत कर। अगले महीने का कर। महीना मंज़ूर है।"
+      ]
+     ],
+     "choices": [],
+     "rel": 1,
+     "set": "meera_month=1",
+     "done": true
+    },
+    {
+     "id": "m6c",
+     "lines": [
+      [
+       "p",
+       "Funny. You are very funny at seven in the morning.",
+       "मज़ेदार। सुबह सात बजे तू बहुत मज़ेदार है।"
+      ],
+      [
+       "n",
+       "She puts the cup down. 'Answer me like a man, not like a bartender.'",
+       "वो कप रख देती है। 'आदमी की तरह जवाब दे, बारटेंडर की तरह नहीं।'"
+      ]
+     ],
+     "choices": [],
+     "set": "meera_unsure=1",
+     "done": true
+    },
+    {
+     "id": "ma1",
+     "place": "market",
+     "minRel": 0,
+     "lines": [
+      [
+       "n",
+       "She is at the corner with a bag of vegetables and she has seen you. She does not run, which is worse.",
+       "वो कोने पर सब्ज़ी का थैला लिए है और उसने तुम्हें देख लिया है। वो भागती नहीं, जो इससे बुरा है।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Apologise. No jokes, no excuses.",
+       "hi": "माफ़ी माँगो। न मज़ाक, न बहाना।",
+       "next": "ma1a",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Ask how she has been.",
+       "hi": "पूछो कि वो कैसी है।",
+       "next": "ma1b",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Walk past her.",
+       "hi": "उसके पास से निकल जाओ।",
+       "next": "",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "ma1a",
+     "lines": [
+      [
+       "n",
+       "You say it badly, which is the only way it can be said. She listens to all of it.",
+       "तुम बुरी तरह कहते हो, जो कहने का एक ही तरीका है। वो पूरा सुनती है।"
+      ],
+      [
+       "p",
+       "Teen din. You took three days, saale.",
+       "तीन दिन। तूने तीन दिन लिए, साले।"
+      ],
+      [
+       "n",
+       "Then she puts the vegetables in your hands and starts walking. 'Carry these. And walk slow.'",
+       "फिर वो सब्ज़ी तुम्हारे हाथ में देती है और चलने लगती है। 'ये उठा। और धीरे चल।'"
+      ]
+     ],
+     "choices": [],
+     "rel": 3,
+     "set": "meera_broken=0",
+     "rewind": "m4",
+     "done": true
+    },
+    {
+     "id": "ma1b",
+     "lines": [
+      [
+       "p",
+       "Alive. Which is more than you, by the look of you.",
+       "ज़िंदा। जो तुझे देखकर लगता है तुझसे ज़्यादा।"
+      ],
+      [
+       "n",
+       "She walks on. But she looks back at the corner, and that is not nothing.",
+       "वो चली जाती है। पर कोने से पीछे देखती है, और ये कुछ नहीं नहीं है।"
+      ]
+     ],
+     "choices": [],
+     "set": "meera_soft=1",
+     "done": true
+    },
+    {
+     "id": "m3b",
+     "lines": [],
+     "choices": [],
+     "router": [
+      {
+       "cond": "flag:meera_job1>=1",
+       "next": "m3"
+      },
+      {
+       "cond": "flag:m_parcel_done>=1",
+       "next": "m_job1"
+      },
+      {
+       "cond": "",
+       "next": "m3"
+      }
+     ]
+    },
+    {
+     "id": "m_job1",
+     "minRel": 3,
+     "lines": [
+      [
+       "n",
+       "She is counting the notes in your pocket before you sit down. She does not ask where they came from. She asks how much.",
+       "बैठने से पहले ही वो तुम्हारी जेब के नोट गिन रही है। पूछती नहीं कहाँ से आए। पूछती है कितने हैं।"
+      ],
+      [
+       "p",
+       "Parcel money. The bartender's parcels. You think I don't know what goes in those?",
+       "पार्सल के पैसे। बारटेंडर के पार्सल। तुझे लगता है मुझे नहीं पता उनमें क्या जाता है?"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Tell her the truth about the parcels.",
+       "hi": "उसे पार्सल का सच बताओ।",
+       "next": "m_job1a",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Tell her it is just work.",
+       "hi": "कहो कि ये बस काम है।",
+       "next": "m_job1b",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Ask her what she would do with the money.",
+       "hi": "पूछो वो पैसों का क्या करेगी।",
+       "next": "m_job1c",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "set": "meera_job1=1"
+    },
+    {
+     "id": "m_job1a",
+     "lines": [
+      [
+       "p",
+       "Then stop before it is your face on the news. I have seen that film before, and the man always dies in the third act.",
+       "तो उससे पहले रुक जा कि तेरा चेहरा न्यूज़ पर आए। वो फ़िल्म मैं देख चुकी हूँ, और आदमी हमेशा तीसरे हिस्से में मरता है।"
+      ],
+      [
+       "n",
+       "She takes one note out of the pile and puts it in the tin. 'Rent,' she says.",
+       "वो ढेर से एक नोट निकालती है और टिन में डाल देती है। 'किराया,' वो कहती है।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Sit with her.",
+       "hi": "उसके साथ बैठो।",
+       "next": "m3",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "rel": 1
+    },
+    {
+     "id": "m_job1b",
+     "lines": [
+      [
+       "p",
+       "Work. Haan. Everybody on this street is working.",
+       "काम। हाँ। इस गली में सब काम ही कर रहे हैं।"
+      ],
+      [
+       "n",
+       "She lets it go, but she counts the notes again, slower.",
+       "वो जाने देती है, पर नोट फिर गिनती है, धीरे-धीरे।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Sit with her.",
+       "hi": "उसके साथ बैठो।",
+       "next": "m3",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "m_job1c",
+     "lines": [
+      [
+       "p",
+       "Mine? I would buy the stall and a fan. And a door that locks.",
+       "मैं? टपरी खरीद लूँगी और एक पंखा। और एक ऐसा दरवाज़ा जो बंद हो।"
+      ],
+      [
+       "n",
+       "She says it lightly, and then looks at you a moment too long.",
+       "वो हल्के से कहती है, और फिर एक पल ज़्यादा देर तक तुम्हें देखती है।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Sit with her.",
+       "hi": "उसके साथ बैठो।",
+       "next": "m3",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "rel": 1
+    }
+   ]
+  },
+  {
+   "id": "shabnam",
+   "start": "s1",
+   "nodes": [
+    {
+     "id": "s1",
+     "place": "market",
+     "minRel": 2,
+     "lines": [
+      [
+       "n",
+       "Her stall is the only thing open. One bulb, a kettle, steel glasses, and a radio playing something from before you were born.",
+       "उसकी टपरी ही खुली है। एक बल्ब, केतली, स्टील के गिलास, और रेडियो पर कुछ ऐसा जो तुम्हारे पैदा होने से पहले का है।"
+      ],
+      [
+       "p",
+       "Baith. You look like a man who has been counting money that is not his.",
+       "बैठ। ऐसा लग रहा है जैसे तू वो पैसा गिन रहा है जो तेरा नहीं है।"
+      ],
+      [
+       "n",
+       "She pours without asking. Two spoons of sugar, like she has known you a year.",
+       "वो बिना पूछे डाल देती है। दो चम्मच चीनी, जैसे साल से जानती हो।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Ask her why she is still open at two.",
+       "hi": "पूछो कि दो बजे तक क्यों खुली है।",
+       "next": "s1a",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Ask about her husband.",
+       "hi": "उसके पति के बारे में पूछो।",
+       "next": "s1b",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Drink it and say nothing.",
+       "hi": "चाय पीयो और कुछ मत कहो।",
+       "next": "s1c",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "s1a",
+     "lines": [
+      [
+       "p",
+       "Because the ones who are awake at two are the only ones worth talking to. The rest are asleep, or pretending.",
+       "क्योंकि दो बजे जो जागते हैं, बात करने लायक बस वही हैं। बाकी सोते हैं, या सोने का नाटक करते हैं।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Sit down properly.",
+       "hi": "ठीक से बैठ जाओ।",
+       "next": "s2",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "rel": 1
+    },
+    {
+     "id": "s1b",
+     "lines": [
+      [
+       "p",
+       "Dubai. Two years. He sends money and photos of buildings.",
+       "दुबई। दो साल। पैसा भेजता है और इमारतों की फ़ोटो।"
+      ],
+      [
+       "n",
+       "She says it the way you would read out a bus timetable.",
+       "वो इसे ऐसे कहती है जैसे कोई बस का टाइम टेबल पढ़ रही हो।"
+      ],
+      [
+       "p",
+       "Drink your chai.",
+       "अपनी चाय पी।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Sit down properly.",
+       "hi": "ठीक से बैठ जाओ।",
+       "next": "s2",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "s1c",
+     "lines": [
+      [
+       "n",
+       "She lets the quiet sit. When you put the glass down she fills it again without being asked.",
+       "वो चुप्पी को बैठने देती है। जब तुम गिलास रखते हो, वो बिना कहे फिर भर देती है।"
+      ],
+      [
+       "p",
+       "Achha. Ek aur.",
+       "अच्छा। एक और।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Sit down properly.",
+       "hi": "ठीक से बैठ जाओ।",
+       "next": "s2",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ],
+     "rel": 1
+    },
+    {
+     "id": "s2",
+     "place": "market",
+     "minRel": 3,
+     "lines": [
+      [
+       "n",
+       "She turns the radio off and stacks the glasses. The lane behind the stall is dark and smells of kerosene and wet cardboard.",
+       "वो रेडियो बंद करती है और गिलास रख देती है। टपरी के पीछे की गली अंधेरी है, मिट्टी के तेल और गीले गत्ते की बू।"
+      ],
+      [
+       "p",
+       "Meri umar dekh ke andaza lag jaata hai. So don't do the shy thing with me.",
+       "मेरी उम्र देखकर अंदाज़ा लग जाता है। तो मेरे साथ शरमाने वाली बात मत कर।"
+      ],
+      [
+       "n",
+       "She puts her hand flat on your chest, not softly, the way you would check a wall is solid.",
+       "वो अपना हाथ तुम्हारी छाती पर सपाट रखती है, धीरे से नहीं, जैसे दीवार मज़बूत है या नहीं परखा जाता है।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Go with her.",
+       "hi": "उसके साथ चलो।",
+       "next": "s2a",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Tell her you are involved with someone.",
+       "hi": "कहो कि तुम किसी के साथ हो।",
+       "next": "s2b",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Say goodnight and go.",
+       "hi": "गुडनाइट कहो और चले जाओ।",
+       "next": "s2c",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "s2a",
+     "lines": [
+      [
+       "n",
+       "The stall light goes off behind you. The lane keeps the rest.",
+       "टपरी की रोशनी तुम्हारे पीछे बुझ जाती है। बाकी गली संभाल लेती है।"
+      ],
+      [
+       "n",
+       "In the morning there is tea on the stove and she is already working, and she hands you a glass like you are the tenth customer.",
+       "सुबह चूल्हे पर चाय है और वो पहले से काम कर रही है, और तुम्हें ऐसे गिलास देती है जैसे तुम दसवें ग्राहक हो।"
+      ],
+      [
+       "p",
+       "Ja. And don't make it a thing. It is chai, not a wedding.",
+       "जा। और इसकी बात मत बनाना। चाय है, शादी नहीं।"
+      ]
+     ],
+     "choices": [],
+     "rel": 1,
+     "set": "shabnam_night=1",
+     "minutes": 420,
+     "to": "s3"
+    },
+    {
+     "id": "s2b",
+     "lines": [
+      [
+       "p",
+       "Then go home to her and stop looking at me like that. Chai free hai, aaj.",
+       "तो उसके पास घर जा और मुझे ऐसे देखना बंद कर। आज चाय मुफ़्त है।"
+      ]
+     ],
+     "choices": [],
+     "rel": 1,
+     "set": "shabnam_no=1",
+     "done": true
+    },
+    {
+     "id": "s2c",
+     "lines": [
+      [
+       "p",
+       "Samajh gayi. Kal aana. Chai thandi nahi hoti, aadmi hote hain.",
+       "समझ गई। कल आना। चाय ठंडी नहीं होती, आदमी होते हैं।"
+      ]
+     ],
+     "choices": [],
+     "to": "s2"
+    },
+    {
+     "id": "s3",
+     "place": "market",
+     "minRel": 3,
+     "lines": [
+      [
+       "n",
+       "She is counting coins into a tin and does not stop when you come up.",
+       "वो टिन में सिक्के गिन रही है और तुम्हारे आने पर रुकती नहीं।"
+      ],
+      [
+       "p",
+       "You are going to ask me what this is. So ask, and then I will tell you, and then we can both drink our chai.",
+       "तू पूछेगा कि ये क्या है। तो पूछ, फिर मैं बताऊँगी, फिर दोनों चाय पिएँगे।"
+      ]
+     ],
+     "choices": [
+      {
+       "en": "Ask her.",
+       "hi": "उससे पूछो।",
+       "next": "s3a",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      },
+      {
+       "en": "Tell her you don't need a name for it.",
+       "hi": "कहो कि इसका नाम ज़रूरी नहीं।",
+       "next": "s3b",
+       "rel": 0,
+       "money": 0,
+       "minutes": 0,
+       "set": ""
+      }
+     ]
+    },
+    {
+     "id": "s3a",
+     "lines": [
+      [
+       "p",
+       "This is a woman who likes you and a man who comes at two. Nothing is written on it. If you want it written, go and find a girl whose mother will cry at the wedding.",
+       "ये एक औरत है जिसे तू पसंद है, और एक आदमी जो दो बजे आता है। इस पर कुछ लिखा नहीं है। लिखवाना है तो ऐसी लड़की ढूँढ जिसकी माँ शादी में रोए।"
+      ]
+     ],
+     "choices": [],
+     "rel": 1,
+     "done": true
+    },
+    {
+     "id": "s3b",
+     "lines": [
+      [
+       "p",
+       "Good. Then sit. And put money in the tin like everyone else, don't be a special case.",
+       "अच्छा। तो बैठ। और टिन में पैसे डाल जैसे सब डालते हैं, खास आदमी मत बन।"
+      ]
+     ],
+     "choices": [],
+     "rel": 1,
+     "done": true
+    }
+   ]
+  }
+ ]
+}

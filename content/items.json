@@ -1,0 +1,42 @@
+{
+ "note": "What he can hold. The app keeps the flags; the names and prices are here.",
+ "items": [
+  {
+   "id": "knife",
+   "en": "a folding knife",
+   "hi": "एक तहने वाला चाकू",
+   "kind": "hold",
+   "flag": "knife",
+   "price": 0,
+   "where": "start"
+  },
+  {
+   "id": "jacket",
+   "en": "a jacket",
+   "hi": "एक जैकेट",
+   "kind": "hold",
+   "flag": "jacket",
+   "price": 0,
+   "where": "start"
+  },
+  {
+   "id": "ration_card",
+   "en": "the ration card",
+   "hi": "राशन कार्ड",
+   "kind": "paper",
+   "flag": "ration_card",
+   "price": 0,
+   "where": "market"
+  },
+  {
+   "id": "phone",
+   "en": "the phone",
+   "hi": "फ़ोन",
+   "kind": "hold",
+   "flag": "phone",
+   "price": 0,
+   "where": "start"
+  }
+ ],
+ "version": 1
+}

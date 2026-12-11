@@ -1,0 +1,1552 @@
+{
+ "note": "One voice per character. clip is the recorded line for that line id when it exists; until then the game falls back to the character's own pitch and rate.",
+ "voices": {
+  "bartender": {
+   "voice": "bartender",
+   "pitch": 0.84,
+   "rate": 0.97,
+   "hint": "hard man, low, middle-aged"
+  },
+  "meera": {
+   "voice": "meera",
+   "pitch": 1.06,
+   "rate": 1.0,
+   "hint": "young woman"
+  },
+  "faisal": {
+   "voice": "faisal",
+   "pitch": 0.92,
+   "rate": 0.95,
+   "hint": "young man"
+  },
+  "shabnam": {
+   "voice": "shabnam",
+   "pitch": 1.08,
+   "rate": 0.95,
+   "hint": "middle-aged woman, tired"
+  },
+  "iqbal": {
+   "voice": "iqbal",
+   "pitch": 0.78,
+   "rate": 0.9,
+   "hint": "older hard man, gravelly"
+  },
+  "chotu": {
+   "voice": "chotu",
+   "pitch": 1.28,
+   "rate": 1.1,
+   "hint": "boy, around fourteen"
+  },
+  "blindman": {
+   "voice": "blindman",
+   "pitch": 0.78,
+   "rate": 0.93,
+   "hint": "old man, soft, slow"
+  },
+  "constable": {
+   "voice": "Sadaltager",
+   "pitch": 0.86,
+   "rate": 0.94,
+   "hint": "flat, tired, official, short sentences"
+  },
+  "laneboss": {
+   "voice": "Algenib",
+   "pitch": 0.92,
+   "rate": 0.9,
+   "hint": "quiet, slow, never raises his voice"
+  },
+  "havala": {
+   "voice": "Rasalgethi",
+   "pitch": 1.0,
+   "rate": 1.08,
+   "hint": "fast, numbers first, no warmth"
+  },
+  "kabadi": {
+   "voice": "Pulcherrima",
+   "pitch": 0.9,
+   "rate": 0.95,
+   "hint": "old, wheezing, shouts his price"
+  },
+  "bookie": {
+   "voice": "Zubenelgenubi",
+   "pitch": 1.04,
+   "rate": 1.1,
+   "hint": "nasal, quick, eyes on the book"
+  },
+  "warder": {
+   "voice": "Algieba",
+   "pitch": 0.84,
+   "rate": 0.9,
+   "hint": "bored, loud, echoes"
+  },
+  "conductor": {
+   "voice": "Gacrux",
+   "pitch": 0.95,
+   "rate": 1.06,
+   "hint": "bored bus conductor, talks over the engine"
+  },
+  "liquor": {
+   "voice": "Charon",
+   "pitch": 0.88,
+   "rate": 1.1,
+   "hint": "the contractor, rough and hurried"
+  },
+  "fraudcaller": {
+   "voice": "Zephyr",
+   "pitch": 1.0,
+   "rate": 1.0,
+   "hint": "warm on the phone, and lying"
+  },
+  "supplier": {
+   "voice": "Achernar",
+   "pitch": 0.97,
+   "rate": 1.02,
+   "hint": "young man on the corner, quiet and flat"
+  },
+  "busman_a": {
+   "voice": "Erinome",
+   "pitch": 0.92,
+   "rate": 1.05,
+   "hint": "young, hot, loud in a small space"
+  },
+  "busman_b": {
+   "voice": "Achird",
+   "pitch": 0.84,
+   "rate": 0.92,
+   "hint": "older, flat, cold, quiet"
+  },
+  "hosp_bill": {
+   "voice": "Autonoe",
+   "pitch": 1.04,
+   "rate": 1.0,
+   "hint": "billing clerk, flat, tired, says everything twice"
+  },
+  "school_gate": {
+   "voice": "Callirrhoe",
+   "pitch": 1.06,
+   "rate": 0.98,
+   "hint": "mother at the school gate, tired, watching"
+  },
+  "cinema_sell": {
+   "voice": "Despina",
+   "pitch": 1.02,
+   "rate": 1.04,
+   "hint": "ticket window, quick, bored"
+  },
+  "wedding_aunt": {
+   "voice": "Laomedeia",
+   "pitch": 1.05,
+   "rate": 0.96,
+   "hint": "the aunt who is running the wedding"
+  },
+  "temple_pujari": {
+   "voice": "Sadachbia",
+   "pitch": 0.8,
+   "rate": 0.92,
+   "hint": "new in this pass"
+  },
+  "garage_mech": {
+   "voice": "Schedar",
+   "pitch": 0.82,
+   "rate": 1.05,
+   "hint": "new in this pass"
+  },
+  "railway_tc": {
+   "voice": "Enceladus",
+   "pitch": 0.88,
+   "rate": 0.98,
+   "hint": "new in this pass"
+  },
+  "airport_porter": {
+   "voice": "Sulafat",
+   "pitch": 0.86,
+   "rate": 1.06,
+   "hint": "new in this pass"
+  },
+  "taxistand_driver": {
+   "voice": "Erinome",
+   "pitch": 0.74,
+   "rate": 1.0,
+   "hint": "new in this pass"
+  },
+  "rooftop_neighbour": {
+   "voice": "Vindemiatrix",
+   "pitch": 1.05,
+   "rate": 0.98,
+   "hint": "new in this pass"
+  },
+  "building_watchman": {
+   "voice": "Umbriel",
+   "pitch": 0.9,
+   "rate": 0.95,
+   "hint": "new in this pass"
+  },
+  "site_guard": {
+   "voice": "Zephyr",
+   "pitch": 0.86,
+   "rate": 1.02,
+   "hint": "new in this pass"
+  },
+  "temple_woman": {
+   "voice": "Despina",
+   "pitch": 1.12,
+   "rate": 1.0,
+   "hint": "incidental voice in a listening beat"
+  },
+  "garage_customer": {
+   "voice": "Gacrux",
+   "pitch": 0.94,
+   "rate": 1.0,
+   "hint": "incidental voice in a listening beat"
+  },
+  "railway_porter": {
+   "voice": "Sadaltager",
+   "pitch": 0.82,
+   "rate": 1.0,
+   "hint": "incidental voice in a listening beat"
+  },
+  "airport_woman": {
+   "voice": "Callirrhoe",
+   "pitch": 1.1,
+   "rate": 1.0,
+   "hint": "incidental voice in a listening beat"
+  },
+  "taxi_driver_b": {
+   "voice": "Algenib",
+   "pitch": 1.06,
+   "rate": 1.0,
+   "hint": "incidental voice in a listening beat"
+  },
+  "rooftop_man": {
+   "voice": "Zubenelgenubi",
+   "pitch": 0.86,
+   "rate": 1.0,
+   "hint": "incidental voice in a listening beat"
+  },
+  "building_resident": {
+   "voice": "Pulcherrima",
+   "pitch": 1.04,
+   "rate": 1.0,
+   "hint": "incidental voice in a listening beat"
+  },
+  "site_labourer": {
+   "voice": "Rasalgethi",
+   "pitch": 0.88,
+   "rate": 1.0,
+   "hint": "incidental voice in a listening beat"
+  }
+ },
+ "lines": {
+  "bartender_greet_01": {
+   "character": "bartender",
+   "clip_hi": "char_bartender_greet_01_hi",
+   "clip_en": "char_bartender_greet_01_en"
+  },
+  "bartender_greet_02": {
+   "character": "bartender",
+   "clip_hi": "char_bartender_greet_02_hi",
+   "clip_en": "char_bartender_greet_02_en"
+  },
+  "bartender_greet_03": {
+   "character": "bartender",
+   "clip_hi": "char_bartender_greet_03_hi",
+   "clip_en": "char_bartender_greet_03_en"
+  },
+  "bartender_greet_04": {
+   "character": "bartender",
+   "clip_hi": "char_bartender_greet_04_hi",
+   "clip_en": "char_bartender_greet_04_en"
+  },
+  "bartender_greet_05": {
+   "character": "bartender",
+   "clip_hi": "char_bartender_greet_05_hi",
+   "clip_en": "char_bartender_greet_05_en"
+  },
+  "meera_greet_01": {
+   "character": "meera",
+   "clip_hi": "char_meera_greet_01_hi",
+   "clip_en": "char_meera_greet_01_en"
+  },
+  "meera_greet_02": {
+   "character": "meera",
+   "clip_hi": "char_meera_greet_02_hi",
+   "clip_en": "char_meera_greet_02_en"
+  },
+  "meera_greet_03": {
+   "character": "meera",
+   "clip_hi": "char_meera_greet_03_hi",
+   "clip_en": "char_meera_greet_03_en"
+  },
+  "meera_greet_04": {
+   "character": "meera",
+   "clip_hi": "char_meera_greet_04_hi",
+   "clip_en": "char_meera_greet_04_en"
+  },
+  "meera_greet_05": {
+   "character": "meera",
+   "clip_hi": "char_meera_greet_05_hi",
+   "clip_en": "char_meera_greet_05_en"
+  },
+  "faisal_greet_01": {
+   "character": "faisal",
+   "clip_hi": "char_faisal_greet_01_hi",
+   "clip_en": "char_faisal_greet_01_en"
+  },
+  "faisal_greet_02": {
+   "character": "faisal",
+   "clip_hi": "char_faisal_greet_02_hi",
+   "clip_en": "char_faisal_greet_02_en"
+  },
+  "faisal_greet_03": {
+   "character": "faisal",
+   "clip_hi": "char_faisal_greet_03_hi",
+   "clip_en": "char_faisal_greet_03_en"
+  },
+  "faisal_greet_04": {
+   "character": "faisal",
+   "clip_hi": "char_faisal_greet_04_hi",
+   "clip_en": "char_faisal_greet_04_en"
+  },
+  "faisal_greet_05": {
+   "character": "faisal",
+   "clip_hi": "char_faisal_greet_05_hi",
+   "clip_en": "char_faisal_greet_05_en"
+  },
+  "shabnam_greet_01": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_greet_01_hi",
+   "clip_en": "char_shabnam_greet_01_en"
+  },
+  "shabnam_greet_02": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_greet_02_hi",
+   "clip_en": "char_shabnam_greet_02_en"
+  },
+  "shabnam_greet_03": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_greet_03_hi",
+   "clip_en": "char_shabnam_greet_03_en"
+  },
+  "shabnam_greet_04": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_greet_04_hi",
+   "clip_en": "char_shabnam_greet_04_en"
+  },
+  "shabnam_greet_05": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_greet_05_hi",
+   "clip_en": "char_shabnam_greet_05_en"
+  },
+  "iqbal_greet_01": {
+   "character": "iqbal",
+   "clip_hi": "char_iqbal_greet_01_hi",
+   "clip_en": "char_iqbal_greet_01_en"
+  },
+  "iqbal_greet_02": {
+   "character": "iqbal",
+   "clip_hi": "char_iqbal_greet_02_hi",
+   "clip_en": "char_iqbal_greet_02_en"
+  },
+  "iqbal_greet_03": {
+   "character": "iqbal",
+   "clip_hi": "char_iqbal_greet_03_hi",
+   "clip_en": "char_iqbal_greet_03_en"
+  },
+  "iqbal_greet_04": {
+   "character": "iqbal",
+   "clip_hi": "char_iqbal_greet_04_hi",
+   "clip_en": "char_iqbal_greet_04_en"
+  },
+  "iqbal_greet_05": {
+   "character": "iqbal",
+   "clip_hi": "char_iqbal_greet_05_hi",
+   "clip_en": "char_iqbal_greet_05_en"
+  },
+  "chotu_greet_01": {
+   "character": "chotu",
+   "clip_hi": "char_chotu_greet_01_hi",
+   "clip_en": "char_chotu_greet_01_en"
+  },
+  "chotu_greet_02": {
+   "character": "chotu",
+   "clip_hi": "char_chotu_greet_02_hi",
+   "clip_en": "char_chotu_greet_02_en"
+  },
+  "chotu_greet_03": {
+   "character": "chotu",
+   "clip_hi": "char_chotu_greet_03_hi",
+   "clip_en": "char_chotu_greet_03_en"
+  },
+  "chotu_greet_04": {
+   "character": "chotu",
+   "clip_hi": "char_chotu_greet_04_hi",
+   "clip_en": "char_chotu_greet_04_en"
+  },
+  "chotu_greet_05": {
+   "character": "chotu",
+   "clip_hi": "char_chotu_greet_05_hi",
+   "clip_en": "char_chotu_greet_05_en"
+  },
+  "blindman_greet_01": {
+   "character": "blindman",
+   "clip_hi": "char_blindman_greet_01_hi",
+   "clip_en": "char_blindman_greet_01_en"
+  },
+  "blindman_greet_02": {
+   "character": "blindman",
+   "clip_hi": "char_blindman_greet_02_hi",
+   "clip_en": "char_blindman_greet_02_en"
+  },
+  "blindman_greet_03": {
+   "character": "blindman",
+   "clip_hi": "char_blindman_greet_03_hi",
+   "clip_en": "char_blindman_greet_03_en"
+  },
+  "blindman_greet_04": {
+   "character": "blindman",
+   "clip_hi": "char_blindman_greet_04_hi",
+   "clip_en": "char_blindman_greet_04_en"
+  },
+  "blindman_greet_05": {
+   "character": "blindman",
+   "clip_hi": "char_blindman_greet_05_hi",
+   "clip_en": "char_blindman_greet_05_en"
+  },
+  "meera_arc_m1_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m1_p2_hi",
+   "clip_en": "char_meera_arc_m1_p2_en"
+  },
+  "meera_arc_m1ask_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m1ask_p2_hi",
+   "clip_en": "char_meera_arc_m1ask_p2_en"
+  },
+  "meera_arc_m1cold_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m1cold_p2_hi",
+   "clip_en": "char_meera_arc_m1cold_p2_en"
+  },
+  "meera_arc_m1b_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m1b_p2_hi",
+   "clip_en": "char_meera_arc_m1b_p2_en"
+  },
+  "meera_arc_m2_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m2_p2_hi",
+   "clip_en": "char_meera_arc_m2_p2_en"
+  },
+  "meera_arc_m2_p4": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m2_p4_hi",
+   "clip_en": "char_meera_arc_m2_p4_en"
+  },
+  "meera_arc_m2a_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m2a_p1_hi",
+   "clip_en": "char_meera_arc_m2a_p1_en"
+  },
+  "meera_arc_m2b_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m2b_p1_hi",
+   "clip_en": "char_meera_arc_m2b_p1_en"
+  },
+  "meera_arc_m2b_p3": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m2b_p3_hi",
+   "clip_en": "char_meera_arc_m2b_p3_en"
+  },
+  "meera_arc_m2kiss_p3": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m2kiss_p3_hi",
+   "clip_en": "char_meera_arc_m2kiss_p3_en"
+  },
+  "meera_arc_m3j_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m3j_p2_hi",
+   "clip_en": "char_meera_arc_m3j_p2_en"
+  },
+  "meera_arc_m3jt_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m3jt_p2_hi",
+   "clip_en": "char_meera_arc_m3jt_p2_en"
+  },
+  "meera_arc_m3jl_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m3jl_p1_hi",
+   "clip_en": "char_meera_arc_m3jl_p1_en"
+  },
+  "meera_arc_m3jb_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m3jb_p2_hi",
+   "clip_en": "char_meera_arc_m3jb_p2_en"
+  },
+  "meera_arc_m3w_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m3w_p2_hi",
+   "clip_en": "char_meera_arc_m3w_p2_en"
+  },
+  "meera_arc_m3wa_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m3wa_p2_hi",
+   "clip_en": "char_meera_arc_m3wa_p2_en"
+  },
+  "meera_arc_m3wb_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m3wb_p2_hi",
+   "clip_en": "char_meera_arc_m3wb_p2_en"
+  },
+  "meera_arc_m3wc_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m3wc_p1_hi",
+   "clip_en": "char_meera_arc_m3wc_p1_en"
+  },
+  "meera_arc_m4_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m4_p2_hi",
+   "clip_en": "char_meera_arc_m4_p2_en"
+  },
+  "meera_arc_m4a_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m4a_p2_hi",
+   "clip_en": "char_meera_arc_m4a_p2_en"
+  },
+  "meera_arc_m4c_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m4c_p1_hi",
+   "clip_en": "char_meera_arc_m4c_p1_en"
+  },
+  "meera_arc_m5_p4": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m5_p4_hi",
+   "clip_en": "char_meera_arc_m5_p4_en"
+  },
+  "meera_arc_m6_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m6_p2_hi",
+   "clip_en": "char_meera_arc_m6_p2_en"
+  },
+  "meera_arc_m6a_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m6a_p1_hi",
+   "clip_en": "char_meera_arc_m6a_p1_en"
+  },
+  "meera_arc_m6b_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m6b_p2_hi",
+   "clip_en": "char_meera_arc_m6b_p2_en"
+  },
+  "meera_arc_m6c_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m6c_p1_hi",
+   "clip_en": "char_meera_arc_m6c_p1_en"
+  },
+  "meera_arc_ma1a_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_ma1a_p2_hi",
+   "clip_en": "char_meera_arc_ma1a_p2_en"
+  },
+  "meera_arc_ma1b_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_ma1b_p1_hi",
+   "clip_en": "char_meera_arc_ma1b_p1_en"
+  },
+  "meera_arc_m_job1_p2": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m_job1_p2_hi",
+   "clip_en": "char_meera_arc_m_job1_p2_en"
+  },
+  "meera_arc_m_job1a_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m_job1a_p1_hi",
+   "clip_en": "char_meera_arc_m_job1a_p1_en"
+  },
+  "meera_arc_m_job1b_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m_job1b_p1_hi",
+   "clip_en": "char_meera_arc_m_job1b_p1_en"
+  },
+  "meera_arc_m_job1c_p1": {
+   "character": "meera",
+   "clip_hi": "char_meera_arc_m_job1c_p1_hi",
+   "clip_en": "char_meera_arc_m_job1c_p1_en"
+  },
+  "shabnam_arc_s1_p2": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s1_p2_hi",
+   "clip_en": "char_shabnam_arc_s1_p2_en"
+  },
+  "shabnam_arc_s1a_p1": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s1a_p1_hi",
+   "clip_en": "char_shabnam_arc_s1a_p1_en"
+  },
+  "shabnam_arc_s1b_p1": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s1b_p1_hi",
+   "clip_en": "char_shabnam_arc_s1b_p1_en"
+  },
+  "shabnam_arc_s1b_p3": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s1b_p3_hi",
+   "clip_en": "char_shabnam_arc_s1b_p3_en"
+  },
+  "shabnam_arc_s1c_p2": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s1c_p2_hi",
+   "clip_en": "char_shabnam_arc_s1c_p2_en"
+  },
+  "shabnam_arc_s2_p2": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s2_p2_hi",
+   "clip_en": "char_shabnam_arc_s2_p2_en"
+  },
+  "shabnam_arc_s2a_p3": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s2a_p3_hi",
+   "clip_en": "char_shabnam_arc_s2a_p3_en"
+  },
+  "shabnam_arc_s2b_p1": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s2b_p1_hi",
+   "clip_en": "char_shabnam_arc_s2b_p1_en"
+  },
+  "shabnam_arc_s2c_p1": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s2c_p1_hi",
+   "clip_en": "char_shabnam_arc_s2c_p1_en"
+  },
+  "shabnam_arc_s3_p2": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s3_p2_hi",
+   "clip_en": "char_shabnam_arc_s3_p2_en"
+  },
+  "shabnam_arc_s3a_p1": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s3a_p1_hi",
+   "clip_en": "char_shabnam_arc_s3a_p1_en"
+  },
+  "shabnam_arc_s3b_p1": {
+   "character": "shabnam",
+   "clip_hi": "char_shabnam_arc_s3b_p1_hi",
+   "clip_en": "char_shabnam_arc_s3b_p1_en"
+  },
+  "bartender_drink_thanks": {
+   "character": "bartender",
+   "clip_hi": "char_bartender_drink_thanks_hi",
+   "clip_en": "char_bartender_drink_thanks_en"
+  },
+  "constable_stop_01": {
+   "character": "constable",
+   "clip_hi": "char_constable_stop_01_hi",
+   "clip_en": "char_constable_stop_01_en",
+   "en": "Walk on. Don't stand in the middle of my lane.",
+   "hi": "चलो आगे। मेरी गली के बीच में मत खड़े रहो।"
+  },
+  "constable_bribe_01": {
+   "character": "constable",
+   "clip_hi": "char_constable_bribe_01_hi",
+   "clip_en": "char_constable_bribe_01_en",
+   "en": "Five hundred and I forget your face.",
+   "hi": "पाँच सौ, और मैं तुम्हारा चेहरा भूल जाता हूँ।"
+  },
+  "constable_warn_01": {
+   "character": "constable",
+   "clip_hi": "char_constable_warn_01_hi",
+   "clip_en": "char_constable_warn_01_en",
+   "en": "Next time it's the lock-up, not the lecture.",
+   "hi": "अगली बार डाँट नहीं, हवालात।"
+  },
+  "constable_jail_01": {
+   "character": "constable",
+   "clip_hi": "char_constable_jail_01_hi",
+   "clip_en": "char_constable_jail_01_en",
+   "en": "Name. Wrong name, and you sit another night.",
+   "hi": "नाम। ग़लत नाम, और एक रात और बैठोगे।"
+  },
+  "constable_take_01": {
+   "character": "constable",
+   "clip_hi": "char_constable_take_01_hi",
+   "clip_en": "char_constable_take_01_en",
+   "en": "Give it here and go. I didn't see you.",
+   "hi": "यहाँ दे दो और जाओ। मैंने तुम्हें देखा नहीं।"
+  },
+  "laneboss_offer_01": {
+   "character": "laneboss",
+   "clip_hi": "char_laneboss_offer_01_hi",
+   "clip_en": "char_laneboss_offer_01_en",
+   "en": "You're new. That's fine. New is cheap.",
+   "hi": "नया है। ठीक है। नया सस्ता होता है।"
+  },
+  "laneboss_job_01": {
+   "character": "laneboss",
+   "clip_hi": "char_laneboss_job_01_hi",
+   "clip_en": "char_laneboss_job_01_en",
+   "en": "A bag to the railway. Don't open it, don't ask.",
+   "hi": "एक बैग रेलवे तक। खोलना नहीं, पूछना नहीं।"
+  },
+  "laneboss_owe_01": {
+   "character": "laneboss",
+   "clip_hi": "char_laneboss_owe_01_hi",
+   "clip_en": "char_laneboss_owe_01_en",
+   "en": "You owe me two now. I keep count better than the thana.",
+   "hi": "अब दो का देनदार है। हिसाब थाने से बेहतर रखता हूँ।"
+  },
+  "laneboss_refuse_01": {
+   "character": "laneboss",
+   "clip_hi": "char_laneboss_refuse_01_hi",
+   "clip_en": "char_laneboss_refuse_01_en",
+   "en": "Say no to my face. Good. Now say it again next week.",
+   "hi": "मेरे मुँह पर मना किया। अच्छा। अगले हफ़्ते फिर कहना।"
+  },
+  "laneboss_bad_01": {
+   "character": "laneboss",
+   "clip_hi": "char_laneboss_bad_01_hi",
+   "clip_en": "char_laneboss_bad_01_en",
+   "en": "You cost me a route tonight. You'll pay it in work.",
+   "hi": "आज तुमने मेरा एक रास्ता बिगाड़ा। काम से चुकाओगे।"
+  },
+  "havala_rate_01": {
+   "character": "havala",
+   "clip_hi": "char_havala_rate_01_hi",
+   "clip_en": "char_havala_rate_01_en",
+   "en": "Ninety-two to the hundred today. Yesterday was better. Don't ask.",
+   "hi": "आज सौ पर बानवे। कल बेहतर था। मत पूछो।"
+  },
+  "havala_small_01": {
+   "character": "havala",
+   "clip_hi": "char_havala_small_01_hi",
+   "clip_en": "char_havala_small_01_en",
+   "en": "Five hundred is the smallest chit I write.",
+   "hi": "पाँच सौ से कम की पर्ची मैं नहीं लिखता।"
+  },
+  "havala_done_01": {
+   "character": "havala",
+   "clip_hi": "char_havala_done_01_hi",
+   "clip_en": "char_havala_done_01_en",
+   "en": "Chit's in your hand. It spends in the lane and nowhere else.",
+   "hi": "पर्ची तुम्हारे हाथ में। गली में चलेगी, बाहर नहीं।"
+  },
+  "havala_gold_01": {
+   "character": "havala",
+   "clip_hi": "char_havala_gold_01_hi",
+   "clip_en": "char_havala_gold_01_en",
+   "en": "Gold I weigh in front of you. Gold also gets found.",
+   "hi": "सोना तुम्हारे सामने तोलता हूँ। सोना मिल भी जाता है।"
+  },
+  "kabadi_weigh_01": {
+   "character": "kabadi",
+   "clip_hi": "char_kabadi_weigh_01_hi",
+   "clip_en": "char_kabadi_weigh_01_en",
+   "en": "Forty a kilo. Not fifty. Forty.",
+   "hi": "चालीस किलो। पचास नहीं। चालीस।"
+  },
+  "kabadi_more_01": {
+   "character": "kabadi",
+   "clip_hi": "char_kabadi_more_01_hi",
+   "clip_en": "char_kabadi_more_01_en",
+   "en": "That's all? Bring me something with weight in it.",
+   "hi": "बस इतना? कुछ भारी लाओ।"
+  },
+  "kabadi_gone_01": {
+   "character": "kabadi",
+   "clip_hi": "char_kabadi_gone_01_hi",
+   "clip_en": "char_kabadi_gone_01_en",
+   "en": "Take it or take it home.",
+   "hi": "ले जाओ या घर ले जाओ।"
+  },
+  "bookie_price_01": {
+   "character": "bookie",
+   "clip_hi": "char_bookie_price_01_hi",
+   "clip_en": "char_bookie_price_01_en",
+   "en": "Twenty for a number. Twenty, not fifteen.",
+   "hi": "नंबर के बीस। बीस, पंद्रह नहीं।"
+  },
+  "bookie_write_01": {
+   "character": "bookie",
+   "clip_hi": "char_bookie_write_01_hi",
+   "clip_en": "char_bookie_write_01_en",
+   "en": "Say it. I'll write it. Don't say it twice.",
+   "hi": "बोलो। लिखता हूँ। दो बार मत बोलना।"
+  },
+  "bookie_pays_01": {
+   "character": "bookie",
+   "clip_hi": "char_bookie_pays_01_hi",
+   "clip_en": "char_bookie_pays_01_en",
+   "en": "A hundred and eighty. Count it here so they see.",
+   "hi": "एक सौ अस्सी। यहीं गिनो ताकि सब देखें।"
+  },
+  "warder_name_01": {
+   "character": "warder",
+   "clip_hi": "char_warder_name_01_hi",
+   "clip_en": "char_warder_name_01_en",
+   "en": "Name. Say it properly.",
+   "hi": "नाम। ठीक से बोलो।"
+  },
+  "warder_move_01": {
+   "character": "warder",
+   "clip_hi": "char_warder_move_01_hi",
+   "clip_en": "char_warder_move_01_en",
+   "en": "Inside. Left wall. Don't make me come back.",
+   "hi": "अंदर। बाईं दीवार। मुझे दोबारा न आना पड़े।"
+  },
+  "warder_count_01": {
+   "character": "warder",
+   "clip_hi": "char_warder_count_01_hi",
+   "clip_en": "char_warder_count_01_en",
+   "en": "Two-eleven. Everybody answers to their number.",
+   "hi": "दो-एक-एक। सब अपने नंबर पर जवाब दो।"
+  },
+  "havala_big_01": {
+   "character": "havala",
+   "clip_hi": "char_havala_big_01_hi",
+   "clip_en": "char_havala_big_01_en",
+   "en": "Come back when it's bigger. Small money talks too loud.",
+   "hi": "बड़ा लेकर आना। छोटा पैसा बहुत बोलता है।"
+  },
+  "kabadi_copper_01": {
+   "character": "kabadi",
+   "clip_hi": "char_kabadi_copper_01_hi",
+   "clip_en": "char_kabadi_copper_01_en",
+   "en": "Copper I pay more. Copper is honest.",
+   "hi": "ताँबे का ज़्यादा देता हूँ। ताँबा ईमानदार होता है।"
+  },
+  "kabadi_scrap_01": {
+   "character": "kabadi",
+   "clip_hi": "char_kabadi_scrap_01_hi",
+   "clip_en": "char_kabadi_scrap_01_en",
+   "en": "Everything is scrap if you wait long enough.",
+   "hi": "जो चीज़ काफ़ी देर रुके, वो कबाड़ है।"
+  },
+  "bookie_late_01": {
+   "character": "bookie",
+   "clip_hi": "char_bookie_late_01_hi",
+   "clip_en": "char_bookie_late_01_en",
+   "en": "Late money is no money.",
+   "hi": "देर का पैसा पैसा नहीं।"
+  },
+  "bookie_luck_01": {
+   "character": "bookie",
+   "clip_hi": "char_bookie_luck_01_hi",
+   "clip_en": "char_bookie_luck_01_en",
+   "en": "Don't say the number twice. It brings the wrong luck.",
+   "hi": "नंबर दो बार मत बोलना। ग़लत किस्मत लाता है।"
+  },
+  "warder_visit_01": {
+   "character": "warder",
+   "clip_hi": "char_warder_visit_01_hi",
+   "clip_en": "char_warder_visit_01_en",
+   "en": "Visiting is Thursday. Nobody came last Thursday either.",
+   "hi": "मुलाक़ात गुरुवार को। पिछले गुरुवार भी कोई नहीं आया।"
+  },
+  "warder_count2_01": {
+   "character": "warder",
+   "clip_hi": "char_warder_count2_01_hi",
+   "clip_en": "char_warder_count2_01_en",
+   "en": "Count yourself. If the count comes short, nobody sleeps.",
+   "hi": "अपनी गिनती कर लो। गिनती कम हुई तो कोई नहीं सोएगा।"
+  },
+  "laneboss_collect_01": {
+   "character": "laneboss",
+   "clip_hi": "char_laneboss_collect_01_hi",
+   "clip_en": "char_laneboss_collect_01_en",
+   "en": "Two weeks he's owed me. Get it, and don't come back without it.",
+   "hi": "दो हफ़्ते का हिसाब है। लेकर आओ, और खाली हाथ मत लौटना।"
+  },
+  "kabadi_flame_01": {
+   "character": "kabadi",
+   "clip_hi": "char_kabadi_flame_01_hi",
+   "clip_en": "char_kabadi_flame_01_en",
+   "en": "I melt it. Past that you don't want to know. What else have you got?",
+   "hi": "पिघला देता हूँ। उसके आगे तुम जानना मत चाहो। और क्या है?"
+  },
+  "iqbal_lane_fight_01": {
+   "character": "iqbal",
+   "clip_hi": "char_iqbal_lane_fight_01_hi",
+   "clip_en": "char_iqbal_lane_fight_01_en",
+   "en": "Get up and walk. Don't run. If you run, they remember you.",
+   "hi": "उठ और चल। भाग मत। भागे तो वो याद रखते हैं।"
+  },
+  "meera_betrayal_01": {
+   "character": "meera",
+   "clip_hi": "char_meera_betrayal_01_hi",
+   "clip_en": "char_meera_betrayal_01_en",
+   "en": "I gave them your name. I'm telling you before they do.",
+   "hi": "मैंने तुम्हारा नाम दिया। मैं तुम्हें बता रही हूँ, उनसे पहले।"
+  },
+  "conductor_change_01": {
+   "character": "conductor",
+   "clip_hi": "char_conductor_change_01_hi",
+   "clip_en": "char_conductor_change_01_en",
+   "en": "Change is right. Count it again if you want, but count it at the back.",
+   "hi": "छुट्टा ठीक है। गिनना है तो गिन लो, पर पीछे जाकर गिनो।"
+  },
+  "liquor_word_01": {
+   "character": "liquor",
+   "clip_hi": "char_liquor_word_01_hi",
+   "clip_en": "char_liquor_word_01_en",
+   "en": "Bottle's in the coat. Don't say the word in the lane, say it here.",
+   "hi": "बोतल कोट में है। गली में वो शब्द मत बोलना, यहाँ बोलो।"
+  },
+  "fraudcaller_son_01": {
+   "character": "fraudcaller",
+   "clip_hi": "char_fraudcaller_son_01_hi",
+   "clip_en": "char_fraudcaller_son_01_en",
+   "en": "Madam, your son is with us. Station fourteen. Don't tell anyone before you come.",
+   "hi": "मैडम, आपका बेटा हमारे पास है। थाना चौदह। आने से पहले किसी को मत बताइए।"
+  },
+  "laneboss_rent_01": {
+   "character": "laneboss",
+   "clip_hi": "char_laneboss_rent_01_hi",
+   "clip_en": "char_laneboss_rent_01_en",
+   "en": "This month's is short. I'm not counting it twice.",
+   "hi": "इस महीने का कम है। मैं दो बार नहीं गिनता।"
+  },
+  "conductor_greet_01": {
+   "character": "conductor",
+   "en": "Sit down or get off. The bus does not wait for anybody.",
+   "hi": "बैठो या उतर जाओ। बस किसी का इंतज़ार नहीं करती।",
+   "clip_en": "char_conductor_greet_01_en",
+   "clip_hi": "char_conductor_greet_01_hi"
+  },
+  "conductor_greet_02": {
+   "character": "conductor",
+   "en": "Tickets. Have it ready before I get to you.",
+   "hi": "टिकट। मेरे पास आने से पहले तैयार रखो।",
+   "clip_en": "char_conductor_greet_02_en",
+   "clip_hi": "char_conductor_greet_02_hi"
+  },
+  "conductor_ask_01": {
+   "character": "conductor",
+   "en": "Depot. Nobody rides it to the depot except the drunk and the desperate.",
+   "hi": "डिपो। डिपो तक कोई नहीं जाता, सिवाय नशेड़ी और मजबूर के।",
+   "clip_en": "char_conductor_ask_01_en",
+   "clip_hi": "char_conductor_ask_01_hi"
+  },
+  "conductor_route_01": {
+   "character": "conductor",
+   "en": "The same man who collects everywhere. You will know him by the way the conductor goes quiet.",
+   "hi": "वही आदमी जो हर जगह वसूलता है। कंडक्टर की चुप्पी से पहचान लेना।",
+   "clip_en": "char_conductor_route_01_en",
+   "clip_hi": "char_conductor_route_01_hi"
+  },
+  "liquor_greet_01": {
+   "character": "liquor",
+   "en": "You came to the wrong door and you are still standing in it.",
+   "hi": "गलत दरवाज़े पर आए हो और अभी भी वहीं खड़े हो।",
+   "clip_en": "char_liquor_greet_01_en",
+   "clip_hi": "char_liquor_greet_01_hi"
+  },
+  "liquor_greet_02": {
+   "character": "liquor",
+   "en": "Say what you want, not what you heard.",
+   "hi": "जो चाहिए वो बोलो, जो सुना है वो नहीं।",
+   "clip_en": "char_liquor_greet_02_en",
+   "clip_hi": "char_liquor_greet_02_hi"
+  },
+  "liquor_buy_01": {
+   "character": "liquor",
+   "en": "Sixty for you. Fifty for the man who does not ask twice.",
+   "hi": "तुम्हारे लिए साठ। जो दो बार नहीं पूछता उसके लिए पचास।",
+   "clip_en": "char_liquor_buy_01_en",
+   "clip_hi": "char_liquor_buy_01_hi"
+  },
+  "liquor_risk_01": {
+   "character": "liquor",
+   "en": "Then you were never here and I never met you. Learn that sentence.",
+   "hi": "तो तुम यहाँ कभी थे ही नहीं और मैं तुमसे मिला ही नहीं। वो वाक्य याद कर लो।",
+   "clip_en": "char_liquor_risk_01_en",
+   "clip_hi": "char_liquor_risk_01_hi"
+  },
+  "fraudcaller_callback_01": {
+   "character": "fraudcaller",
+   "en": "Madam, why did you hang up? Your son is asking for you.",
+   "hi": "मैडम, फ़ोन क्यों रख दिया? आपका बेटा आपको बुला रहा है।",
+   "clip_en": "char_fraudcaller_callback_01_en",
+   "clip_hi": "char_fraudcaller_callback_01_hi"
+  },
+  "fraudcaller_anger_01": {
+   "character": "fraudcaller",
+   "en": "Then keep the money. He will remember that you kept the money.",
+   "hi": "तो पैसे रख लो। उसे याद रहेगा कि तुमने पैसे रख लिए।",
+   "clip_en": "char_fraudcaller_anger_01_en",
+   "clip_hi": "char_fraudcaller_anger_01_hi"
+  },
+  "supplier_packet_01": {
+   "character": "supplier",
+   "en": "Two hundred first. No credit, no names, and don't come back with a story about the corner.",
+   "hi": "दो सौ पहले। उधार नहीं, नाम नहीं, और कोने की कोई कहानी लेकर मत आना।",
+   "clip_en": "char_supplier_packet_01_en",
+   "clip_hi": "char_supplier_packet_01_hi"
+  },
+  "liquor_batch_01": {
+   "character": "liquor",
+   "en": "Four hundred now, and if the room starts to smell, that was your room.",
+   "hi": "चार सौ अभी, और अगर कमरे में बू आने लगे, तो वो तुम्हारा कमरा था।",
+   "clip_en": "char_liquor_batch_01_en",
+   "clip_hi": "char_liquor_batch_01_hi"
+  },
+  "fraudcaller_ask_01": {
+   "character": "fraudcaller",
+   "en": "He is crying, madam. I am holding the phone to his ear myself. You decide now.",
+   "hi": "रो रहा है, मैडम। फ़ोन मैंने खुद उसके कान पर रखा है। अब तुम तय करो।",
+   "clip_en": "char_fraudcaller_ask_01_en",
+   "clip_hi": "char_fraudcaller_ask_01_hi"
+  },
+  "busman_a_01": {
+   "character": "busman_a",
+   "en": "You put your hand in my pocket. I felt it. Everyone on this bus saw it.",
+   "hi": "तेरा हाथ मेरी जेब में गया। मैंने महसूस किया। इस बस में सबने देखा।",
+   "clip_en": "char_busman_a_01_en",
+   "clip_hi": "char_busman_a_01_hi"
+  },
+  "busman_b_01": {
+   "character": "busman_b",
+   "en": "Say it once more and you will be picking your teeth off the floor of this bus.",
+   "hi": "एक बार और बोल, और इसी बस के फ़र्श से अपने दाँत उठाएगा।",
+   "clip_en": "char_busman_b_01_en",
+   "clip_hi": "char_busman_b_01_hi"
+  },
+  "hosp_bill_greet_01": {
+   "character": "hosp_bill",
+   "clip_en": "char_hosp_bill_greet_01_en",
+   "clip_hi": "char_hosp_bill_greet_01_hi",
+   "en": "Window's closed in ten minutes. After that it is tomorrow's price.",
+   "hi": "खिड़की दस मिनट में बंद है। उसके बाद कल का दाम लगेगा।"
+  },
+  "hosp_bill_greet_02": {
+   "character": "hosp_bill",
+   "clip_en": "char_hosp_bill_greet_02_en",
+   "clip_hi": "char_hosp_bill_greet_02_hi",
+   "en": "Everyone who stands here says they are in a hurry. Sit down.",
+   "hi": "यहाँ खड़ा हर आदमी कहता है कि उसे जल्दी है। बैठ जाओ।"
+  },
+  "hosp_bill_bed_01": {
+   "character": "hosp_bill",
+   "clip_en": "char_hosp_bill_bed_01_en",
+   "clip_hi": "char_hosp_bill_bed_01_hi",
+   "en": "Six hundred without a drip, twelve hundred with. The drip is not optional if the doctor says it is not.",
+   "hi": "छह सौ बिना ड्रिप, बारह सौ ड्रिप के साथ। ड्रिप मनमर्ज़ी नहीं है अगर डॉक्टर कहे कि नहीं है।"
+  },
+  "hosp_bill_free_01": {
+   "character": "hosp_bill",
+   "clip_en": "char_hosp_bill_free_01_en",
+   "clip_hi": "char_hosp_bill_free_01_hi",
+   "en": "Two on the floor and one by the window. The window one costs more and it is worth it.",
+   "hi": "दो फ़र्श पर और एक खिड़की के पास। खिड़की वाला महंगा है और उसी की कीमत है।"
+  },
+  "school_gate_greet_01": {
+   "character": "school_gate",
+   "clip_en": "char_school_gate_greet_01_en",
+   "clip_hi": "char_school_gate_greet_01_hi",
+   "en": "The bell goes at ten past. If you are here before it, you are early, and nobody is early.",
+   "hi": "घंटी दस मिनट बाद बजती है। इससे पहले आ गए तो जल्दी है, और यहाँ कोई जल्दी नहीं आता।"
+  },
+  "school_gate_greet_02": {
+   "character": "school_gate",
+   "clip_en": "char_school_gate_greet_02_en",
+   "clip_hi": "char_school_gate_greet_02_hi",
+   "en": "Stand to the side. The gate is for the children, not for us.",
+   "hi": "किनारे खड़े हो जाओ। गेट बच्चों के लिए है, हमारे लिए नहीं।"
+  },
+  "school_gate_fees_01": {
+   "character": "school_gate",
+   "clip_en": "char_school_gate_fees_01_en",
+   "clip_hi": "char_school_gate_fees_01_hi",
+   "en": "Eight hundred a month, and a thousand when the exams come. Nobody argues about the exams.",
+   "hi": "आठ सौ महीना, और परीक्षा के वक़्त हज़ार। परीक्षा पर कोई बहस नहीं करता।"
+  },
+  "school_gate_boy_01": {
+   "character": "school_gate",
+   "clip_en": "char_school_gate_boy_01_en",
+   "clip_hi": "char_school_gate_boy_01_hi",
+   "en": "Mine is the one with the torn bag. He says the bag is not a problem, the books are.",
+   "hi": "मेरा वो है जिसका बस्ता फटा है। वो कहता है बस्ता दिक्कत नहीं, किताबें हैं।"
+  },
+  "cinema_sell_greet_01": {
+   "character": "cinema_sell",
+   "clip_en": "char_cinema_sell_greet_01_en",
+   "clip_hi": "char_cinema_sell_greet_01_hi",
+   "en": "Balcony is full. Stalls has two left and they are not together.",
+   "hi": "बालकनी भरी है। स्टॉल में दो बचे हैं और वो साथ नहीं हैं।"
+  },
+  "cinema_sell_greet_02": {
+   "character": "cinema_sell",
+   "clip_en": "char_cinema_sell_greet_02_en",
+   "clip_hi": "char_cinema_sell_greet_02_hi",
+   "en": "The film started eight minutes ago. That is why the price is the same.",
+   "hi": "फ़िल्म आठ मिनट पहले शुरू हो गई। इसीलिए दाम वही है।"
+  },
+  "cinema_sell_next_01": {
+   "character": "cinema_sell",
+   "clip_en": "char_cinema_sell_next_01_en",
+   "clip_hi": "char_cinema_sell_next_01_hi",
+   "en": "Nine forty. By then the queue outside is the real show.",
+   "hi": "नौ बजकर चालीस। तब तक बाहर की लाइन असली फ़िल्म है।"
+  },
+  "cinema_sell_black_01": {
+   "character": "cinema_sell",
+   "clip_en": "char_cinema_sell_black_01_en",
+   "clip_hi": "char_cinema_sell_black_01_hi",
+   "en": "The man outside sells them cheaper and they are not tickets. You will find that out at the door.",
+   "hi": "बाहर वाला सस्ते में देता है और वो टिकट नहीं होते। पता दरवाज़े पर चलेगा।"
+  },
+  "wedding_aunt_greet_01": {
+   "character": "wedding_aunt",
+   "clip_en": "char_wedding_aunt_greet_01_en",
+   "clip_hi": "char_wedding_aunt_greet_01_hi",
+   "en": "Eat something before you talk to anybody. This family talks better after food.",
+   "hi": "किसी से बात करने से पहले कुछ खा लो। इस परिवार में खाने के बाद बात बनती है।"
+  },
+  "wedding_aunt_greet_02": {
+   "character": "wedding_aunt",
+   "clip_en": "char_wedding_aunt_greet_02_en",
+   "clip_hi": "char_wedding_aunt_greet_02_hi",
+   "en": "You are from the lane, not from the family. Sit on that side.",
+   "hi": "तुम गली से हो, परिवार से नहीं। उस तरफ़ बैठो।"
+  },
+  "wedding_aunt_food_01": {
+   "character": "wedding_aunt",
+   "clip_en": "char_wedding_aunt_food_01_en",
+   "clip_hi": "char_wedding_aunt_food_01_hi",
+   "en": "Two kinds of dal, one of them good. Ask for the one with the ghee.",
+   "hi": "दो तरह की दाल, एक अच्छी। घी वाली माँगना।"
+  },
+  "wedding_aunt_env_01": {
+   "character": "wedding_aunt",
+   "clip_en": "char_wedding_aunt_env_01_en",
+   "clip_hi": "char_wedding_aunt_env_01_hi",
+   "en": "Everyone gives, nobody counts at the table. We count at night.",
+   "hi": "सब देते हैं, मेज़ पर कोई नहीं गिनता। गिनती रात में होती है।"
+  },
+  "iqbal_site_01": {
+   "character": "iqbal",
+   "clip_en": "char_iqbal_site_01_en",
+   "clip_hi": "char_iqbal_site_01_hi",
+   "en": "Cement does not lie. Two bags short means two bags short, and the wall will say it in a month.",
+   "hi": "सीमेंट झूठ नहीं बोलता। दो बोरी कम का मतलब दो बोरी कम, और दीवार महीने बाद बोलेगी।"
+  },
+  "chhotu_cinema_01": {
+   "character": "chhotu",
+   "clip_en": "char_chhotu_cinema_01_en",
+   "clip_hi": "char_chhotu_cinema_01_hi",
+   "en": "They sell the same seat twice and then tell you to sit on the steps.",
+   "hi": "वो एक ही सीट दो बार बेच देते हैं और फिर कहते हैं सीढ़ी पर बैठ जाओ।"
+  },
+  "meera_wedding_01": {
+   "character": "meera",
+   "clip_en": "char_meera_wedding_01_en",
+   "clip_hi": "char_meera_wedding_01_hi",
+   "en": "Everyone here is somebody's cousin. Half of them are lying about which side.",
+   "hi": "यहाँ हर कोई किसी का चचेरा है। आधे झूठ बोल रहे हैं कि किस तरफ़ से हैं।"
+  },
+  "faisal_taxi_01": {
+   "character": "faisal",
+   "clip_en": "char_faisal_taxi_01_en",
+   "clip_hi": "char_faisal_taxi_01_hi",
+   "en": "Driver, the meter is a suggestion and the traffic is a fact. Take the lane.",
+   "hi": "ड्राइवर, मीटर एक सलाह है और ट्रैफ़िक सच। गली से चलो।"
+  },
+  "temple_pujari_greet_01": {
+   "character": "temple_pujari",
+   "clip_en": "char_temple_pujari_greet_01_en",
+   "clip_hi": "char_temple_pujari_greet_01_hi"
+  },
+  "temple_pujari_greet_02": {
+   "character": "temple_pujari",
+   "clip_en": "char_temple_pujari_greet_02_en",
+   "clip_hi": "char_temple_pujari_greet_02_hi"
+  },
+  "temple_pujari_greet_03": {
+   "character": "temple_pujari",
+   "clip_en": "char_temple_pujari_greet_03_en",
+   "clip_hi": "char_temple_pujari_greet_03_hi"
+  },
+  "temple_pujari_greet_04": {
+   "character": "temple_pujari",
+   "clip_en": "char_temple_pujari_greet_04_en",
+   "clip_hi": "char_temple_pujari_greet_04_hi"
+  },
+  "temple_pujari_greet_05": {
+   "character": "temple_pujari",
+   "clip_en": "char_temple_pujari_greet_05_en",
+   "clip_hi": "char_temple_pujari_greet_05_hi"
+  },
+  "garage_mech_greet_01": {
+   "character": "garage_mech",
+   "clip_en": "char_garage_mech_greet_01_en",
+   "clip_hi": "char_garage_mech_greet_01_hi"
+  },
+  "garage_mech_greet_02": {
+   "character": "garage_mech",
+   "clip_en": "char_garage_mech_greet_02_en",
+   "clip_hi": "char_garage_mech_greet_02_hi"
+  },
+  "garage_mech_greet_03": {
+   "character": "garage_mech",
+   "clip_en": "char_garage_mech_greet_03_en",
+   "clip_hi": "char_garage_mech_greet_03_hi"
+  },
+  "garage_mech_greet_04": {
+   "character": "garage_mech",
+   "clip_en": "char_garage_mech_greet_04_en",
+   "clip_hi": "char_garage_mech_greet_04_hi"
+  },
+  "garage_mech_greet_05": {
+   "character": "garage_mech",
+   "clip_en": "char_garage_mech_greet_05_en",
+   "clip_hi": "char_garage_mech_greet_05_hi"
+  },
+  "railway_tc_greet_01": {
+   "character": "railway_tc",
+   "clip_en": "char_railway_tc_greet_01_en",
+   "clip_hi": "char_railway_tc_greet_01_hi"
+  },
+  "railway_tc_greet_02": {
+   "character": "railway_tc",
+   "clip_en": "char_railway_tc_greet_02_en",
+   "clip_hi": "char_railway_tc_greet_02_hi"
+  },
+  "railway_tc_greet_03": {
+   "character": "railway_tc",
+   "clip_en": "char_railway_tc_greet_03_en",
+   "clip_hi": "char_railway_tc_greet_03_hi"
+  },
+  "railway_tc_greet_04": {
+   "character": "railway_tc",
+   "clip_en": "char_railway_tc_greet_04_en",
+   "clip_hi": "char_railway_tc_greet_04_hi"
+  },
+  "railway_tc_greet_05": {
+   "character": "railway_tc",
+   "clip_en": "char_railway_tc_greet_05_en",
+   "clip_hi": "char_railway_tc_greet_05_hi"
+  },
+  "airport_porter_greet_01": {
+   "character": "airport_porter",
+   "clip_en": "char_airport_porter_greet_01_en",
+   "clip_hi": "char_airport_porter_greet_01_hi"
+  },
+  "airport_porter_greet_02": {
+   "character": "airport_porter",
+   "clip_en": "char_airport_porter_greet_02_en",
+   "clip_hi": "char_airport_porter_greet_02_hi"
+  },
+  "airport_porter_greet_03": {
+   "character": "airport_porter",
+   "clip_en": "char_airport_porter_greet_03_en",
+   "clip_hi": "char_airport_porter_greet_03_hi"
+  },
+  "airport_porter_greet_04": {
+   "character": "airport_porter",
+   "clip_en": "char_airport_porter_greet_04_en",
+   "clip_hi": "char_airport_porter_greet_04_hi"
+  },
+  "airport_porter_greet_05": {
+   "character": "airport_porter",
+   "clip_en": "char_airport_porter_greet_05_en",
+   "clip_hi": "char_airport_porter_greet_05_hi"
+  },
+  "taxistand_driver_greet_01": {
+   "character": "taxistand_driver",
+   "clip_en": "char_taxistand_driver_greet_01_en",
+   "clip_hi": "char_taxistand_driver_greet_01_hi"
+  },
+  "taxistand_driver_greet_02": {
+   "character": "taxistand_driver",
+   "clip_en": "char_taxistand_driver_greet_02_en",
+   "clip_hi": "char_taxistand_driver_greet_02_hi"
+  },
+  "taxistand_driver_greet_03": {
+   "character": "taxistand_driver",
+   "clip_en": "char_taxistand_driver_greet_03_en",
+   "clip_hi": "char_taxistand_driver_greet_03_hi"
+  },
+  "taxistand_driver_greet_04": {
+   "character": "taxistand_driver",
+   "clip_en": "char_taxistand_driver_greet_04_en",
+   "clip_hi": "char_taxistand_driver_greet_04_hi"
+  },
+  "taxistand_driver_greet_05": {
+   "character": "taxistand_driver",
+   "clip_en": "char_taxistand_driver_greet_05_en",
+   "clip_hi": "char_taxistand_driver_greet_05_hi"
+  },
+  "rooftop_neighbour_greet_01": {
+   "character": "rooftop_neighbour",
+   "clip_en": "char_rooftop_neighbour_greet_01_en",
+   "clip_hi": "char_rooftop_neighbour_greet_01_hi"
+  },
+  "rooftop_neighbour_greet_02": {
+   "character": "rooftop_neighbour",
+   "clip_en": "char_rooftop_neighbour_greet_02_en",
+   "clip_hi": "char_rooftop_neighbour_greet_02_hi"
+  },
+  "rooftop_neighbour_greet_03": {
+   "character": "rooftop_neighbour",
+   "clip_en": "char_rooftop_neighbour_greet_03_en",
+   "clip_hi": "char_rooftop_neighbour_greet_03_hi"
+  },
+  "rooftop_neighbour_greet_04": {
+   "character": "rooftop_neighbour",
+   "clip_en": "char_rooftop_neighbour_greet_04_en",
+   "clip_hi": "char_rooftop_neighbour_greet_04_hi"
+  },
+  "rooftop_neighbour_greet_05": {
+   "character": "rooftop_neighbour",
+   "clip_en": "char_rooftop_neighbour_greet_05_en",
+   "clip_hi": "char_rooftop_neighbour_greet_05_hi"
+  },
+  "building_watchman_greet_01": {
+   "character": "building_watchman",
+   "clip_en": "char_building_watchman_greet_01_en",
+   "clip_hi": "char_building_watchman_greet_01_hi"
+  },
+  "building_watchman_greet_02": {
+   "character": "building_watchman",
+   "clip_en": "char_building_watchman_greet_02_en",
+   "clip_hi": "char_building_watchman_greet_02_hi"
+  },
+  "building_watchman_greet_03": {
+   "character": "building_watchman",
+   "clip_en": "char_building_watchman_greet_03_en",
+   "clip_hi": "char_building_watchman_greet_03_hi"
+  },
+  "building_watchman_greet_04": {
+   "character": "building_watchman",
+   "clip_en": "char_building_watchman_greet_04_en",
+   "clip_hi": "char_building_watchman_greet_04_hi"
+  },
+  "building_watchman_greet_05": {
+   "character": "building_watchman",
+   "clip_en": "char_building_watchman_greet_05_en",
+   "clip_hi": "char_building_watchman_greet_05_hi"
+  },
+  "site_guard_greet_01": {
+   "character": "site_guard",
+   "clip_en": "char_site_guard_greet_01_en",
+   "clip_hi": "char_site_guard_greet_01_hi"
+  },
+  "site_guard_greet_02": {
+   "character": "site_guard",
+   "clip_en": "char_site_guard_greet_02_en",
+   "clip_hi": "char_site_guard_greet_02_hi"
+  },
+  "site_guard_greet_03": {
+   "character": "site_guard",
+   "clip_en": "char_site_guard_greet_03_en",
+   "clip_hi": "char_site_guard_greet_03_hi"
+  },
+  "site_guard_greet_04": {
+   "character": "site_guard",
+   "clip_en": "char_site_guard_greet_04_en",
+   "clip_hi": "char_site_guard_greet_04_hi"
+  },
+  "site_guard_greet_05": {
+   "character": "site_guard",
+   "clip_en": "char_site_guard_greet_05_en",
+   "clip_hi": "char_site_guard_greet_05_hi"
+  },
+  "bartender_last_01": {
+   "character": "bartender",
+   "clip_en": "char_bartender_last_01_en",
+   "clip_hi": "char_bartender_last_01_hi"
+  },
+  "bartender_tab_01": {
+   "character": "bartender",
+   "clip_en": "char_bartender_tab_01_en",
+   "clip_hi": "char_bartender_tab_01_hi"
+  },
+  "blindman_road_01": {
+   "character": "blindman",
+   "clip_en": "char_blindman_road_01_en",
+   "clip_hi": "char_blindman_road_01_hi"
+  },
+  "bookie_loss_01": {
+   "character": "bookie",
+   "clip_en": "char_bookie_loss_01_en",
+   "clip_hi": "char_bookie_loss_01_hi"
+  },
+  "bookie_win_01": {
+   "character": "bookie",
+   "clip_en": "char_bookie_win_01_en",
+   "clip_hi": "char_bookie_win_01_hi"
+  },
+  "chhotu_news_01": {
+   "character": "chhotu",
+   "clip_en": "char_chhotu_news_01_en",
+   "clip_hi": "char_chhotu_news_01_hi"
+  },
+  "conductor_last_01": {
+   "character": "conductor",
+   "clip_en": "char_conductor_last_01_en",
+   "clip_hi": "char_conductor_last_01_hi"
+  },
+  "faisal_deal_01": {
+   "character": "faisal",
+   "clip_en": "char_faisal_deal_01_en",
+   "clip_hi": "char_faisal_deal_01_hi"
+  },
+  "havala_cut_01": {
+   "character": "havala",
+   "clip_en": "char_havala_cut_01_en",
+   "clip_hi": "char_havala_cut_01_hi"
+  },
+  "havala_send_01": {
+   "character": "havala",
+   "clip_en": "char_havala_send_01_en",
+   "clip_hi": "char_havala_send_01_hi"
+  },
+  "iqbal_work_01": {
+   "character": "iqbal",
+   "clip_en": "char_iqbal_work_01_en",
+   "clip_hi": "char_iqbal_work_01_hi"
+  },
+  "laneboss_paid_01": {
+   "character": "laneboss",
+   "clip_en": "char_laneboss_paid_01_en",
+   "clip_hi": "char_laneboss_paid_01_hi"
+  },
+  "liquor_raid_01": {
+   "character": "liquor",
+   "clip_en": "char_liquor_raid_01_en",
+   "clip_hi": "char_liquor_raid_01_hi"
+  },
+  "meera_come_01": {
+   "character": "meera",
+   "clip_en": "char_meera_come_01_en",
+   "clip_hi": "char_meera_come_01_hi"
+  },
+  "meera_leave_01": {
+   "character": "meera",
+   "clip_en": "char_meera_leave_01_en",
+   "clip_hi": "char_meera_leave_01_hi"
+  },
+  "shabnam_price_01": {
+   "character": "shabnam",
+   "clip_en": "char_shabnam_price_01_en",
+   "clip_hi": "char_shabnam_price_01_hi"
+  },
+  "shabnam_son_01": {
+   "character": "shabnam",
+   "clip_en": "char_shabnam_son_01_en",
+   "clip_hi": "char_shabnam_son_01_hi"
+  },
+  "supplier_cut_01": {
+   "character": "supplier",
+   "clip_en": "char_supplier_cut_01_en",
+   "clip_hi": "char_supplier_cut_01_hi"
+  },
+  "warder_intake_01": {
+   "character": "warder",
+   "clip_en": "char_warder_intake_01_en",
+   "clip_hi": "char_warder_intake_01_hi"
+  },
+  "warder_release_01": {
+   "character": "warder",
+   "clip_en": "char_warder_release_01_en",
+   "clip_hi": "char_warder_release_01_hi"
+  },
+  "airport_porter_t01": {
+   "character": "airport_porter",
+   "clip_en": "char_airport_porter_t01_en",
+   "clip_hi": "char_airport_porter_t01_hi"
+  },
+  "airport_porter_t02": {
+   "character": "airport_porter",
+   "clip_en": "char_airport_porter_t02_en",
+   "clip_hi": "char_airport_porter_t02_hi"
+  },
+  "airport_porter_t03": {
+   "character": "airport_porter",
+   "clip_en": "char_airport_porter_t03_en",
+   "clip_hi": "char_airport_porter_t03_hi"
+  },
+  "building_watchman_t01": {
+   "character": "building_watchman",
+   "clip_en": "char_building_watchman_t01_en",
+   "clip_hi": "char_building_watchman_t01_hi"
+  },
+  "building_watchman_t02": {
+   "character": "building_watchman",
+   "clip_en": "char_building_watchman_t02_en",
+   "clip_hi": "char_building_watchman_t02_hi"
+  },
+  "building_watchman_t03": {
+   "character": "building_watchman",
+   "clip_en": "char_building_watchman_t03_en",
+   "clip_hi": "char_building_watchman_t03_hi"
+  },
+  "garage_mech_t01": {
+   "character": "garage_mech",
+   "clip_en": "char_garage_mech_t01_en",
+   "clip_hi": "char_garage_mech_t01_hi"
+  },
+  "garage_mech_t02": {
+   "character": "garage_mech",
+   "clip_en": "char_garage_mech_t02_en",
+   "clip_hi": "char_garage_mech_t02_hi"
+  },
+  "garage_mech_t03": {
+   "character": "garage_mech",
+   "clip_en": "char_garage_mech_t03_en",
+   "clip_hi": "char_garage_mech_t03_hi"
+  },
+  "railway_tc_t01": {
+   "character": "railway_tc",
+   "clip_en": "char_railway_tc_t01_en",
+   "clip_hi": "char_railway_tc_t01_hi"
+  },
+  "railway_tc_t02": {
+   "character": "railway_tc",
+   "clip_en": "char_railway_tc_t02_en",
+   "clip_hi": "char_railway_tc_t02_hi"
+  },
+  "railway_tc_t03": {
+   "character": "railway_tc",
+   "clip_en": "char_railway_tc_t03_en",
+   "clip_hi": "char_railway_tc_t03_hi"
+  },
+  "rooftop_neighbour_t01": {
+   "character": "rooftop_neighbour",
+   "clip_en": "char_rooftop_neighbour_t01_en",
+   "clip_hi": "char_rooftop_neighbour_t01_hi"
+  },
+  "rooftop_neighbour_t02": {
+   "character": "rooftop_neighbour",
+   "clip_en": "char_rooftop_neighbour_t02_en",
+   "clip_hi": "char_rooftop_neighbour_t02_hi"
+  },
+  "taxistand_driver_t01": {
+   "character": "taxistand_driver",
+   "clip_en": "char_taxistand_driver_t01_en",
+   "clip_hi": "char_taxistand_driver_t01_hi"
+  },
+  "taxistand_driver_t02": {
+   "character": "taxistand_driver",
+   "clip_en": "char_taxistand_driver_t02_en",
+   "clip_hi": "char_taxistand_driver_t02_hi"
+  },
+  "taxistand_driver_t03": {
+   "character": "taxistand_driver",
+   "clip_en": "char_taxistand_driver_t03_en",
+   "clip_hi": "char_taxistand_driver_t03_hi"
+  },
+  "temple_pujari_t01": {
+   "character": "temple_pujari",
+   "clip_en": "char_temple_pujari_t01_en",
+   "clip_hi": "char_temple_pujari_t01_hi"
+  },
+  "temple_pujari_t02": {
+   "character": "temple_pujari",
+   "clip_en": "char_temple_pujari_t02_en",
+   "clip_hi": "char_temple_pujari_t02_hi"
+  },
+  "temple_pujari_t03": {
+   "character": "temple_pujari",
+   "clip_en": "char_temple_pujari_t03_en",
+   "clip_hi": "char_temple_pujari_t03_hi"
+  }
+ }
+}

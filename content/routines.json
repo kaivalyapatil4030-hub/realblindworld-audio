@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "routines": [
+  {
+   "who": "bartender",
+   "place": "bar",
+   "from": 960,
+   "to": 1560,
+   "act_en": "behind the counter, drying a glass that is already dry",
+   "act_hi": "काउंटर के पीछे, उस गिलास को पोंछते हुए जो पहले ही सूखा है"
+  },
+  {
+   "who": "meera",
+   "place": "market",
+   "from": 1080,
+   "to": 1350,
+   "act_en": "at the tea stall, arguing about a film she has not seen",
+   "act_hi": "चाय के ठेले पर, उस फ़िल्म पर बहस करते हुए जो उसने देखी नहीं"
+  },
+  {
+   "who": "meera",
+   "place": "bar",
+   "from": 1350,
+   "to": 1500,
+   "act_en": "at the corner table with her back to the wall",
+   "act_hi": "कोने की मेज़ पर, दीवार की तरफ़ पीठ किए"
+  },
+  {
+   "who": "faisal",
+   "place": "market",
+   "from": 1020,
+   "to": 1200,
+   "act_en": "by the vegetable crates, doing nothing with great concentration",
+   "act_hi": "सब्ज़ी के क्रेट के पास, बड़े ध्यान से कुछ भी नहीं करते हुए"
+  },
+  {
+   "who": "faisal",
+   "place": "alley",
+   "from": 1200,
+   "to": 1680,
+   "act_en": "in the mouth of the alley, watching the street",
+   "act_hi": "गली के मुँह पर, सड़क को देखते हुए"
+  },
+  {
+   "who": "shabnam",
+   "place": "garage",
+   "from": 600,
+   "to": 840,
+   "act_en": "with the account book open on her knee",
+   "act_hi": "घुटने पर खाता खोले बैठी"
+  },
+  {
+   "who": "shabnam",
+   "place": "market",
+   "from": 1140,
+   "to": 1500,
+   "act_en": "behind the tea stall, pouring without looking at the cup",
+   "act_hi": "चाय के ठेले के पीछे, कप को देखे बिना डालती हुई"
+  },
+  {
+   "who": "iqbal",
+   "place": "garage",
+   "from": 1200,
+   "to": 1800,
+   "act_en": "on a stool by the shutter, a radio going beside him",
+   "act_hi": "शटर के पास स्टूल पर, बगल में रेडियो चलता हुआ"
+  },
+  {
+   "who": "chotu",
+   "place": "alley",
+   "from": 420,
+   "to": 660,
+   "act_en": "kicking a stone against the wall, over and over",
+   "act_hi": "दीवार पर पत्थर मारता हुआ, बार-बार"
+  },
+  {
+   "who": "chotu",
+   "place": "market",
+   "from": 660,
+   "to": 1260,
+   "act_en": "darting between the stalls, ten rupees a job",
+   "act_hi": "ठेलों के बीच भागता हुआ, दस रुपये काम"
+  },
+  {
+   "who": "blindman",
+   "place": "alley",
+   "from": 360,
+   "to": 1260,
+   "act_en": "on the corner with his stick across his knees",
+   "act_hi": "कोने पर, लाठी घुटनों पर रखे"
+  },
+  {
+   "who": "blindman",
+   "place": "temple",
+   "from": 1260,
+   "to": 1380,
+   "act_en": "on the temple steps, where the bell is",
+   "act_hi": "मंदिर की सीढ़ियों पर, जहाँ घंटी है"
+  },
+  {
+   "who": "constable",
+   "place": "thana",
+   "from": 480,
+   "to": 1020,
+   "act_en": "on the steps with the register, watching the lane and not the road",
+   "act_hi": "रजिस्टर के साथ सीढ़ियों पर, गली देखते हुए, सड़क नहीं"
+  },
+  {
+   "who": "constable",
+   "place": "alley",
+   "from": 1080,
+   "to": 1200,
+   "act_en": "at the mouth of the alley, doing nothing at all",
+   "act_hi": "गली के मुँह पर, कुछ भी नहीं करते हुए"
+  },
+  {
+   "who": "laneboss",
+   "place": "bar",
+   "from": 1260,
+   "to": 1500,
+   "act_en": "at the back table, where the light does not reach",
+   "act_hi": "पिछली मेज़ पर, जहाँ रोशनी नहीं पहुँचती"
+  },
+  {
+   "who": "havala",
+   "place": "market",
+   "from": 600,
+   "to": 1200,
+   "act_en": "behind a shutter with a calculator and no sign",
+   "act_hi": "शटर के पीछे, कैलकुलेटर के साथ, बिना किसी बोर्ड के"
+  },
+  {
+   "who": "kabadi",
+   "place": "alley",
+   "from": 540,
+   "to": 900,
+   "act_en": "with his sack and his scale, shouting a price at nobody",
+   "act_hi": "अपनी बोरी और काँटे के साथ, किसी को भी दाम चिल्लाते हुए"
+  },
+  {
+   "who": "bookie",
+   "place": "market",
+   "from": 1020,
+   "to": 1380,
+   "act_en": "under the tube light with the book open on his knee",
+   "act_hi": "ट्यूबलाइट के नीचे, घुटने पर खुली कॉपी"
+  },
+  {
+   "who": "warder",
+   "place": "thana",
+   "from": 1260,
+   "to": 1440,
+   "act_en": "at the lock-up door, counting",
+   "act_hi": "हवालात के दरवाज़े पर, गिनती करते हुए"
+  },
+  {
+   "who": "warder",
+   "place": "thana",
+   "from": 0,
+   "to": 300,
+   "act_en": "at the lock-up door, counting",
+   "act_hi": "हवालात के दरवाज़े पर, गिनती करते हुए"
+  },
+  {
+   "who": "conductor",
+   "place": "bus",
+   "from": 360,
+   "to": 1380,
+   "act_en": "Standing by the door with the tickets, calling the stops over the engine.",
+   "act_hi": "दरवाज़े के पास टिकट लिए खड़ा, इंजन के ऊपर से स्टॉप बोलता हुआ।"
+  },
+  {
+   "who": "liquor",
+   "place": "alley",
+   "from": 1140,
+   "to": 1500,
+   "act_en": "Leaning in a doorway with his hands in his coat, watching who comes down the lane.",
+   "act_hi": "दरवाज़े में झुका, हाथ कोट में, देखता हुआ कि गली में कौन आता है।"
+  },
+  {
+   "who": "hosp_bill",
+   "place": "hospital",
+   "from": 480,
+   "to": 1200,
+   "act_en": "Behind the billing window with the register open, telling people the price and then telling them again.",
+   "act_hi": "बिलिंग की खिड़की के पीछे रजिस्टर खोले, लोगों को दाम बताती और फिर दोबारा बताती।"
+  },
+  {
+   "who": "school_gate",
+   "place": "school",
+   "from": 420,
+   "to": 540,
+   "act_en": "At the gate with the other mothers, watching the small ones come out.",
+   "act_hi": "गेट पर बाक़ी माओं के साथ, छोटों को निकलते देखती।"
+  },
+  {
+   "who": "cinema_sell",
+   "place": "cinema",
+   "from": 900,
+   "to": 1440,
+   "act_en": "At the ticket window, counting stubs and telling people the balcony is full.",
+   "act_hi": "टिकट खिड़की पर पर्चियाँ गिनती, लोगों से कहती कि बालकनी भरी है।"
+  },
+  {
+   "who": "wedding_aunt",
+   "place": "wedding",
+   "from": 1080,
+   "to": 1440,
+   "act_en": "At the wedding with the plates and the envelopes, counting both.",
+   "act_hi": "शादी में प्लेट और लिफ़ाफ़ों के साथ, दोनों गिनती।"
+  },
+  {
+   "who": "supplier",
+   "place": "alley",
+   "from": 1200,
+   "to": 1440,
+   "act_en": "Standing on the corner with his hands in his pockets, doing nothing at all.",
+   "act_hi": "कोने पर खड़ा, हाथ जेब में, कुछ भी नहीं करता हुआ।"
+  },
+  {
+   "who": "temple_pujari",
+   "place": "temple",
+   "from": 300,
+   "to": 660,
+   "act_en": "Sitting on the step with a brass lamp between his feet, saying the same thing to nobody.",
+   "act_hi": "सीढ़ी पर बैठा, पैरों के बीच पीतल का दीया, किसी से नहीं कहते हुए भी वही बात दोहराता हुआ।"
+  },
+  {
+   "who": "garage_mech",
+   "place": "garage",
+   "from": 540,
+   "to": 1200,
+   "act_en": "Under a bike with a torch in his mouth, swearing at a bolt in a voice he thinks nobody hears.",
+   "act_hi": "बाइक के नीचे, मुँह में टॉर्च, एक बोल्ट को ऐसी आवाज़ में कोसता हुआ जो उसे लगता है कोई सुनता नहीं।"
+  },
+  {
+   "who": "railway_tc",
+   "place": "railway",
+   "from": 360,
+   "to": 1320,
+   "act_en": "Walking the platform edge with his punch in his hand, saying the same two words to every row of people.",
+   "act_hi": "प्लेटफ़ॉर्म के किनारे पंच हाथ में लिए चलता हुआ, हर कतार से वही दो शब्द कहता।"
+  },
+  {
+   "who": "airport_porter",
+   "place": "airport",
+   "from": 300,
+   "to": 1380,
+   "act_en": "Leaning on a trolley by the gate, calling out to people who are already walking away.",
+   "act_hi": "गेट पर ट्रॉली के सहारे झुका, उन लोगों को आवाज़ देता हुआ जो पहले ही जा रहे हैं।"
+  },
+  {
+   "who": "taxistand_driver",
+   "place": "taxistand",
+   "from": 360,
+   "to": 1320,
+   "act_en": "Sitting on the bonnet of his cab with the door open, arguing with the driver behind him about the queue.",
+   "act_hi": "अपनी टैक्सी के बोनट पर बैठा, दरवाज़ा खुला, पीछे वाले ड्राइवर से लाइन पर बहस करता हुआ।"
+  },
+  {
+   "who": "rooftop_neighbour",
+   "place": "rooftop",
+   "from": 1020,
+   "to": 1320,
+   "act_en": "Standing at the parapet with a bucket at her feet, looking down at the lane instead of at the sky.",
+   "act_hi": "मुंडेर पर खड़ी, पैरों के पास बाल्टी, आसमान नहीं गली को देखती हुई।"
+  },
+  {
+   "who": "building_watchman",
+   "place": "building",
+   "from": 1080,
+   "to": 300,
+   "act_en": "Sitting on a plastic chair inside the gate with a register on his knees and a blanket over his legs.",
+   "act_hi": "गेट के अंदर प्लास्टिक की कुर्सी पर बैठा, घुटनों पर रजिस्टर और टाँगों पर कंबल।"
+  },
+  {
+   "who": "site_guard",
+   "place": "construction",
+   "from": 1080,
+   "to": 360,
+   "act_en": "Sitting under a bare bulb by the gate of the site with a stick across his knees.",
+   "act_hi": "साइट के गेट पर नंगे बल्ब के नीचे बैठा, घुटनों पर लाठी रखे।"
+  }
+ ]
+}

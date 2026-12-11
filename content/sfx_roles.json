@@ -1,0 +1,19 @@
+{
+ "note": "Roles are what the game asks for. A new sound batch only edits this file: add its clip names to the roles it fits.",
+ "roles": {
+  "bell_near": [
+   "bells_01",
+   "bells_04",
+   "bells_06"
+  ],
+  "bell_far": [
+   "bells_02",
+   "bells_05"
+  ],
+  "bell_pass": [
+   "bells_03",
+   "bells_07",
+   "bells_09"
+  ]
+ }
+}

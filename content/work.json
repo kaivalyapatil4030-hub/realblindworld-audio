@@ -1,0 +1,60 @@
+{
+ "version": 1,
+ "note": "Work you can take for money. The night crates used to be constants in Night.java.",
+ "rent": {
+  "amount": 700,
+  "every": 7,
+  "grace": 2
+ },
+ "shifts": [
+  {
+   "id": "bar_night",
+   "place": "bar",
+   "from": 1200,
+   "to": 1560,
+   "pay": 220,
+   "minutes": 240,
+   "cond": "rel:bartender>=1",
+   "en": "Work the bar until closing",
+   "hi": "बार बंद होने तक काम करो",
+   "done_en": "You wipe the counter, carry crates, and listen to three men explain their lives. The bartender counts notes into your hand without looking up.",
+   "done_hi": "तुम काउंटर पोंछते हो, क्रेट उठाते हो, और तीन आदमियों की ज़िंदगी सुनते हो। बारटेंडर बिना देखे तुम्हारे हाथ में नोट गिनकर रख देता है।"
+  },
+  {
+   "id": "garage_day",
+   "place": "garage",
+   "from": 600,
+   "to": 1020,
+   "pay": 180,
+   "minutes": 240,
+   "cond": "rel:iqbal>=1",
+   "en": "Help Iqbal in the garage",
+   "hi": "इक़बाल की गैराज में मदद करो",
+   "done_en": "Four hours of handing him tools before he asks for them. The compressor runs, the radio argues with itself, and your hands smell of oil for the rest of the day.",
+   "done_hi": "चार घंटे उसके माँगने से पहले औज़ार थमाते हुए। कंप्रेसर चलता रहता है, रेडियो खुद से बहस करता है, और दिन भर हाथों में तेल की बू रहती है।"
+  },
+  {
+   "id": "market_load",
+   "place": "market",
+   "from": 540,
+   "to": 900,
+   "pay": 120,
+   "minutes": 180,
+   "cond": "",
+   "en": "Load and unload for the stalls",
+   "hi": "ठेलों का सामान चढ़ाओ उतारो",
+   "done_en": "Sacks, crates, and a man who keeps telling you to be careful with the tomatoes. Three hours and your back knows about it.",
+   "done_hi": "बोरे, क्रेट, और एक आदमी जो बार-बार कहता है टमाटर का ध्यान रखना। तीन घंटे, और कमर को पता चल जाता है।"
+  }
+ ],
+ "night": {
+  "id": "night_crates",
+  "place": "market",
+  "from": 30,
+  "to": 270,
+  "pay": 240,
+  "minutes": 180,
+  "en": "Help unload the crates",
+  "hi": "टोकरियाँ उतारने में हाथ बटाओ"
+ }
+}

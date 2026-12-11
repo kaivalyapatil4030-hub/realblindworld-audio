@@ -1,0 +1,63 @@
+{
+ "note": "Every number money touches, and how long things take. Prices the app charges are read from here; minutes.* is how long a thing eats of the day.",
+ "travel": 12,
+ "meal": {
+  "normal": 40,
+  "friend": 20
+ },
+ "drink": 20,
+ "topic": 5,
+ "look": 2,
+ "wait": 60,
+ "sleep_to": 420,
+ "rent": {
+  "amount": 700,
+  "every": 7,
+  "grace": 2
+ },
+ "fees": {
+  "hospital_consult": 200,
+  "hospital_test": 60,
+  "hawala_deposit": 500,
+  "hawala_chit": 900,
+  "drugs_buy": 200,
+  "ration_800": 800,
+  "ration_500": 500,
+  "ration_300": 300,
+  "dog_feed": 10,
+  "race_stake": 20,
+  "matka_ticket": 20,
+  "hafta_base": 150,
+  "hafta_step": 50,
+  "meal_normal": 40,
+  "meal_friend": 20,
+  "liquor_base": 60,
+  "liquor_step": 7,
+  "liquor_mod": 20
+ },
+ "pay": {
+  "garage_shift": 60,
+  "night_crates": 240,
+  "paper_courier": 120,
+  "drugs_run": 420,
+  "matka_win": 180,
+  "liquor_bottle": 90,
+  "smuggling": 500,
+  "boss_errand": 300,
+  "kabadi": 40
+ },
+ "minutes": {
+  "travel": 12,
+  "work": 240,
+  "meal": 30,
+  "drink": 20,
+  "topic": 5,
+  "look": 2,
+  "wait": 60,
+  "sleep_to": 420,
+  "garage_shift": 240,
+  "night_crates": 180,
+  "walk": 12
+ },
+ "version": 1
+}

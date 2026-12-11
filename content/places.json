@@ -1,0 +1,1200 @@
+{
+ "version": 1,
+ "note": "Every place as its own record. Framework actions the app adds for every place: the people standing here, the things, the survey, the ways out, rent when it is due, open shifts, live missions, a ringing phone, and the last walk replayed.",
+ "places": [
+  {
+   "id": "room",
+   "en": "Your room",
+   "hi": "तुम्हारा कमरा",
+   "clip": "loc_room",
+   "desc": "desc_room",
+   "amb": "amb_room",
+   "music": "music_loop",
+   "music_gain": 0.1,
+   "ground": "concrete",
+   "door": "wood",
+   "spoken": true,
+   "say_en": "A bed, a fan on a hook, and a door to the landing that never quite shuts.",
+   "say_hi": "एक बिस्तर, कुंडी में लगा पंखा, और बरामदे का दरवाज़ा जो कभी पूरा बंद नहीं होता।",
+   "things": [
+    {
+     "id": "bed",
+     "en": "your bed",
+     "hi": "तुम्हारा बिस्तर",
+     "az": 180,
+     "dist": 120,
+     "sfx": "cloth_move",
+     "look_en": "The blanket's still warm where you were lying. It smells of the alley, and you can't tell whether that's the blanket or you.",
+     "look_hi": "जहाँ तुम लेटे थे वहाँ कंबल अब भी गरम है। उसमें गली की बू है, और तुम फ़र्क़ नहीं कर सकते कि बू कंबल की है या तुम्हारी।"
+    },
+    {
+     "id": "window",
+     "en": "the window",
+     "hi": "खिड़की",
+     "az": 90,
+     "dist": 200,
+     "sfx": "air_whoosh",
+     "look_en": "Open a hand's width. Below, the market and a drunk laughing at his own joke because nobody else will.",
+     "look_hi": "एक हाथ भर खुली है। नीचे मार्केट है और एक नशे में धुत आदमी अपने ही मज़ाक पर हँस रहा है क्योंकि और कोई नहीं हँसता।"
+    },
+    {
+     "id": "tin",
+     "en": "the tin box",
+     "hi": "टिन का डिब्बा",
+     "az": -60,
+     "dist": 80,
+     "sfx": "coin",
+     "look_en": "Under the bed. Eleven rupees in coins, a photograph you don't look at, and a blade you don't remember putting there.",
+     "look_hi": "बिस्तर के नीचे। सिक्कों में ग्यारह रुपये, एक फ़ोटो जिसे तुम देखते नहीं, और एक ब्लेड जो तुम्हें याद नहीं कि कब रखा।"
+    },
+    {
+     "id": "fan",
+     "en": "the fan",
+     "hi": "पंखा",
+     "az": 0,
+     "dist": 260,
+     "sfx": "whoosh_short",
+     "look_en": "It ticks once a round. It's been doing that since summer. The landlord says it's fine. The landlord doesn't sleep here.",
+     "look_hi": "हर चक्कर पर एक टिक। गर्मियों से ऐसा ही है। मकान मालिक कहता है ठीक है। मकान मालिक यहाँ सोता नहीं।"
+    },
+    {
+     "id": "door",
+     "en": "the door",
+     "hi": "दरवाज़ा",
+     "az": -90,
+     "dist": 300,
+     "sfx": "door",
+     "look_en": "It doesn't lock properly. It hasn't for a week. Somebody has been in, and they were careful about it.",
+     "look_hi": "ठीक से बंद नहीं होता। एक हफ़्ते से नहीं होता। कोई अंदर आया है, और सँभल कर आया है।"
+    }
+   ],
+   "actions": [
+    {
+     "kind": "radio",
+     "en": "The radio",
+     "hi": "रेडियो"
+    },
+    {
+     "kind": "sleep",
+     "en": "Sleep",
+     "hi": "सो जाओ"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "en": "The night market",
+   "hi": "नाइट मार्केट",
+   "clip": "loc_market",
+   "desc": "desc_market",
+   "amb": "amb_market",
+   "music": "music_loop",
+   "music_gain": 0.1,
+   "ground": "concrete",
+   "door": "gate",
+   "spoken": true,
+   "say_en": "Lights on poles, crates under them, and a hundred people selling to each other in the same noise.",
+   "say_hi": "खंभों पर लटकी लाइटें, उनके नीचे पेटियाँ, और एक ही शोर में सौ लोग एक-दूसरे को बेचते हुए।",
+   "things": [
+    {
+     "id": "tea",
+     "en": "the tea stall",
+     "hi": "चाय का ठेला",
+     "az": -30,
+     "dist": 300,
+     "sfx": "kettle_kettle_boil_short",
+     "look_en": "A kettle going all night. The man behind it hasn't looked up from his phone once, and he's the only honest price on this street.",
+     "look_hi": "रात भर केतली बजती रहती है। पीछे वाला एक बार भी फ़ोन से नज़र नहीं उठाता, और इस गली का अकेला ईमानदार दाम यही है।"
+    },
+    {
+     "id": "crates",
+     "en": "the tomato crates",
+     "hi": "टमाटर के क्रेट",
+     "az": 60,
+     "dist": 200,
+     "sfx": "cloth_move",
+     "look_en": "Stacked past your shoulder. One has gone soft and the smell is in the wood now, so it'll be there next week too.",
+     "look_hi": "कंधे से ऊँचे तक जमे हैं। एक गल चुका है और बू लकड़ी में बैठ गई है, तो अगले हफ़्ते भी रहेगी।"
+    },
+    {
+     "id": "fry",
+     "en": "something frying",
+     "hi": "कुछ तल रहा है",
+     "az": -120,
+     "dist": 250,
+     "sfx": "cookingfry_frying_sizzle",
+     "look_en": "Oil, and a man shouting prices at people who aren't listening. The oil's been used since morning and it shows.",
+     "look_hi": "तेल, और एक आदमी उन लोगों को दाम चिल्ला रहा है जो सुन नहीं रहे। तेल सुबह से इस्तेमाल हो रहा है और दिखता भी है।"
+    },
+    {
+     "id": "rickshaw",
+     "en": "a cycle rickshaw",
+     "hi": "साइकिल रिक्शा",
+     "az": 150,
+     "dist": 400,
+     "sfx": "role:bell_near",
+     "look_en": "The rider's asleep sitting up, cap over his face, bell still under his hand. Wake him and he'll charge you double for the insult.",
+     "look_hi": "रिक्शेवाला बैठे-बैठे सो रहा है, टोपी चेहरे पर, घंटी अब भी हाथ के नीचे। जगाओ तो बेइज़्ज़ती का दोहरा दाम लेगा।"
+    },
+    {
+     "id": "drain",
+     "en": "the drain",
+     "hi": "नाली",
+     "az": 180,
+     "dist": 350,
+     "sfx": "drain_gutter_water",
+     "look_en": "It runs the whole length of the stones. Everyone steps over it without looking, and nobody has fallen in. Yet.",
+     "look_hi": "पत्थरों की पूरी लंबाई में बहती है। सब बिना देखे फलाँग जाते हैं, और अब तक कोई गिरा नहीं। अब तक।"
+    }
+   ],
+   "actions": [
+    {
+     "kind": "race",
+     "cond": "minute>1080",
+     "price": "race_stake",
+     "en": "Run for the last local",
+     "hi": "आख़िरी लोकल के लिए दौड़ो"
+    },
+    {
+     "kind": "eat",
+     "en": "A hot meal",
+     "hi": "गरम खाना"
+    },
+    {
+     "kind": "crowd",
+     "en": "Stand where the crowd is thickest",
+     "hi": "वहाँ खड़े हो जहाँ भीड़ सबसे घनी है"
+    },
+    {
+     "kind": "hospital",
+     "en": "The hospital, three stops away",
+     "hi": "अस्पताल, तीन स्टॉप दूर"
+    },
+    {
+     "kind": "hawala",
+     "en": "The angadia, upstairs, above the cloth shop",
+     "hi": "अंगड़िया, ऊपर, कपड़े की दुकान के ऊपर"
+    },
+    {
+     "kind": "paper",
+     "en": "The ration shop, and the man who keeps the stamps",
+     "hi": "राशन की दुकान, और मोहर वाला आदमी"
+    },
+    {
+     "kind": "kabadiwala",
+     "en": "The kabadiwala's cart",
+     "hi": "कबाड़ीवाले की ठेला"
+    },
+    {
+     "kind": "matka",
+     "en": "The corner shop, where the number is written",
+     "hi": "नुक्कड़ की दुकान, जहाँ नंबर लिखा जाता है"
+    }
+   ]
+  },
+  {
+   "id": "alley",
+   "en": "The alley",
+   "hi": "गली",
+   "clip": "loc_alley",
+   "desc": "desc_alley",
+   "amb": "amb_alley",
+   "music": "mus_alley",
+   "music_gain": 0.2,
+   "ground": "mud",
+   "door": "wood",
+   "spoken": true,
+   "say_en": "Two walls close enough to touch both at once, a pipe dripping on the left, and the lane noise coming from behind you.",
+   "say_hi": "दो दीवारें इतनी पास कि दोनों एक साथ छू लो, बाईं तरफ़ टपकता पाइप, और गली का शोर पीछे से।",
+   "things": [
+    {
+     "id": "pipe",
+     "en": "the dripping pipe",
+     "hi": "टपकता पाइप",
+     "az": -40,
+     "dist": 220,
+     "sfx": "drippingta_tap_dripping_loop",
+     "look_en": "A pipe dripping into a plastic bucket, and the bucket is nearly full. Nobody is coming to empty it. Somebody always does, eventually.",
+     "look_hi": "पाइप से प्लास्टिक की बाल्टी में टपक रहा है, और बाल्टी लगभग भरी है। कोई खाली करने नहीं आएगा। आख़िर में कोई आता ही है।"
+    },
+    {
+     "id": "crates2",
+     "en": "crates against the wall",
+     "hi": "दीवार से लगे क्रेट",
+     "az": 40,
+     "dist": 180,
+     "sfx": "cloth_move",
+     "look_en": "Something has made a nest in the bottom one. It is deciding about you, and it is not afraid.",
+     "look_hi": "सबसे नीचे वाले में किसी ने घर बना लिया है। वो तुम्हारे बारे में सोच रहा है, और डरा हुआ नहीं है।"
+    },
+    {
+     "id": "dog",
+     "en": "a dog against the wall",
+     "hi": "दीवार से लगा कुत्ता",
+     "az": 120,
+     "dist": 250,
+     "sfx": "dog_01",
+     "look_en": "Asleep on the warm side of the kitchen wall. One eye opens, decides you're not worth it, closes again.",
+     "look_hi": "रसोई की गरम दीवार से सटा सो रहा है। एक आँख खुलती है, तय करती है कि तुम लायक नहीं, और बंद हो जाती है।"
+    },
+    {
+     "id": "backdoor",
+     "en": "the back door",
+     "hi": "पिछला दरवाज़ा",
+     "az": -150,
+     "dist": 350,
+     "sfx": "door",
+     "look_en": "Lift it and it opens. Nobody has fixed it in years. Half the street uses it and the other half pretends not to know.",
+     "look_hi": "उठाओ तो खुल जाता है। सालों से किसी ने ठीक नहीं किया। आधी गली इससे आती-जाती है, आधी जानने से इनकार करती है।"
+    },
+    {
+     "id": "cardboard",
+     "en": "flattened cardboard",
+     "hi": "पिटा हुआ गत्ता",
+     "az": 170,
+     "dist": 300,
+     "sfx": "cloth_move",
+     "look_en": "Still shaped like the man who slept on it. He's not here tonight, and his blanket's gone too.",
+     "look_hi": "अब भी उस आदमी के आकार का है जो उस पर सोता था। वो आज रात नहीं है, और उसका कंबल भी गया।"
+    }
+   ],
+   "actions": [
+    {
+     "kind": "dog",
+     "cond": "flag:dog_follows==0",
+     "en": "The dog on the corner, the one that is always here",
+     "hi": "कोने पर कुत्ता, वही जो हमेशा यहाँ है"
+    },
+    {
+     "kind": "drugs",
+     "cond": "heat>=12",
+     "en": "The corner where the packets move",
+     "hi": "वो कोना जहाँ पुड़ियाँ चलती हैं"
+    },
+    {
+     "kind": "fight",
+     "cond": "heat>=25",
+     "en": "The man who has been waiting for you at the corner",
+     "hi": "वो आदमी जो नुक्कड़ पर तुम्हारा इंतज़ार कर रहा था"
+    },
+    {
+     "kind": "hafta",
+     "cond": "policeStage>=1",
+     "en": "The constable's hand",
+     "hi": "कांस्टेबल का हाथ"
+    }
+   ]
+  },
+  {
+   "id": "bar",
+   "en": "The bar",
+   "hi": "बार",
+   "clip": "loc_bar",
+   "desc": "desc_bar",
+   "amb": "amb_pub",
+   "music": "mus_bar",
+   "music_gain": 0.22,
+   "ground": "wood",
+   "door": "wood",
+   "spoken": true,
+   "say_en": "One room with the light down low, glass on wood, and a song coming from a radio nobody is watching.",
+   "say_hi": "एक कमरा, रोशनी नीची, लकड़ी पर गिलास, और ऐसा गाना जो किसी अनदेखे रेडियो से आ रहा है।",
+   "things": [
+    {
+     "id": "counter",
+     "en": "the counter",
+     "hi": "काउंटर",
+     "az": 0,
+     "dist": 150,
+     "sfx": "bar_glass_set",
+     "look_en": "Wood, worn pale where a thousand elbows have rested. Somebody carved a name into it and then gouged the name back out.",
+     "look_hi": "लकड़ी, हज़ार कोहनियों से घिस कर हल्की। किसी ने नाम खोदा और फिर वही नाम उखाड़ दिया।"
+    },
+    {
+     "id": "shelf",
+     "en": "the shelf of bottles",
+     "hi": "बोतलों की शेल्फ",
+     "az": 30,
+     "dist": 180,
+     "sfx": "bar_bottle",
+     "look_en": "Most of them are for show. Three are for drinking, and the one at the back is for neither.",
+     "look_hi": "ज़्यादातर दिखावे के हैं। तीन पीने के हैं, और पीछे वाली न पीने की है न दिखाने की।"
+    },
+    {
+     "id": "table",
+     "en": "the table by the door",
+     "hi": "दरवाज़े वाली मेज़",
+     "az": 150,
+     "dist": 300,
+     "sfx": "bar_chair",
+     "look_en": "One leg is short, so it rocks. Everyone who sits there rocks with it, and nobody fixes it, because then it wouldn't be that table.",
+     "look_hi": "एक टाँग छोटी है, इसलिए डगमगाती है। जो वहाँ बैठता है उसके साथ डगमगाता है, और कोई ठीक नहीं करता, क्योंकि फिर वो वो मेज़ नहीं रहेगी।"
+    },
+    {
+     "id": "fan2",
+     "en": "the fan over the counter",
+     "hi": "काउंटर का पंखा",
+     "az": 0,
+     "dist": 200,
+     "sfx": "whoosh_short",
+     "look_en": "Slow enough to hear each blade go past, and the whole bar's conversation keeps time with it.",
+     "look_hi": "इतना धीमा कि हर ब्लेड अलग सुनाई देता है, और पूरे बार की बातचीत उसी ताल पर चलती है।"
+    }
+   ],
+   "actions": [
+    {
+     "kind": "boss",
+     "cond": "minute>=1260 && heat>=15",
+     "en": "The table at the back, and the man who never comes into the lane",
+     "hi": "पीछे की मेज़, और वो आदमी जो गली में कभी नहीं आता"
+    },
+    {
+     "kind": "liquor",
+     "cond": "heat<70",
+     "en": "Through the back, where the queue is",
+     "hi": "पीछे से, जहाँ लाइन है"
+    }
+   ]
+  },
+  {
+   "id": "garage",
+   "en": "The garage",
+   "hi": "गैराज",
+   "clip": "loc_garage",
+   "desc": "desc_garage",
+   "amb": "amb_garage",
+   "music": "mus_race",
+   "music_gain": 0.14,
+   "ground": "metal",
+   "door": "metal",
+   "spoken": true,
+   "say_en": "Oil on the floor, a scooter with its engine open, and a bulb on a wire over the work.",
+   "say_hi": "फ़र्श पर तेल, खुली इंजन वाला स्कूटर, और काम के ऊपर तार से लटका बल्ब।",
+   "things": [
+    {
+     "id": "scooter",
+     "en": "a scooter with its engine open",
+     "hi": "खुली इंजन वाला स्कूटर",
+     "az": -20,
+     "dist": 200,
+     "sfx": "gearshift",
+     "look_en": "Half apart on the floor. The owner has been meaning to finish it since March. He says March every year.",
+     "look_hi": "फ़र्श पर आधा खुला पड़ा है। मालिक मार्च से पूरा करने की सोच रहा है। हर साल मार्च बोलता है।"
+    },
+    {
+     "id": "tools",
+     "en": "the tool tray",
+     "hi": "औज़ारों की ट्रे",
+     "az": 60,
+     "dist": 120,
+     "sfx": "cloth_move",
+     "look_en": "Every spanner is the wrong size for the job and every one of them is greasy. The right one is in somebody's pocket.",
+     "look_hi": "हर पाना किसी और काम का है और हर एक में ग्रीस है। सही वाला किसी की जेब में है।"
+    },
+    {
+     "id": "compressor",
+     "en": "the compressor",
+     "hi": "कंप्रेसर",
+     "az": 150,
+     "dist": 300,
+     "sfx": "air_whoosh",
+     "look_en": "It starts every few minutes and the whole garage stops talking until it stops. That is the only thing everyone here agrees on.",
+     "look_hi": "हर कुछ मिनट में चालू होता है और पूरा गैराज बात करना छोड़ देता है जब तक बंद न हो। यहाँ सब सिर्फ़ इस बात पर सहमत हैं।"
+    },
+    {
+     "id": "radio",
+     "en": "the radio",
+     "hi": "रेडियो",
+     "az": -120,
+     "dist": 250,
+     "sfx": "radio_radio_playing_old",
+     "look_en": "A film station, mostly static, on a frequency nobody has touched in years. When a song comes through, everybody knows the words and nobody sings.",
+     "look_hi": "फ़िल्मी स्टेशन, ज़्यादातर स्टैटिक, ऐसी फ़्रीक्वेंसी पर जिसे सालों से किसी ने नहीं छेड़ा। गाना आ जाए तो सबको बोल याद हैं और कोई गाता नहीं।"
+    },
+    {
+     "id": "drum",
+     "en": "the oil drum",
+     "hi": "तेल का ड्रम",
+     "az": 30,
+     "dist": 220,
+     "sfx": "",
+     "look_en": "Used oil gone thick. Somebody wrote a name on the side and then crossed it out, hard, more than once.",
+     "look_hi": "इस्तेमाल का तेल गाढ़ा हो चुका। किसी ने किनारे नाम लिखा और फिर काट दिया, ज़ोर से, एक बार से ज़्यादा।"
+    }
+   ],
+   "actions": [
+    {
+     "kind": "garage_shift",
+     "en": "Work a shift in the garage",
+     "hi": "गैराज में शिफ्ट करो"
+    },
+    {
+     "kind": "smuggling",
+     "cond": "heat>=15",
+     "en": "The man with the crates and the quiet voice",
+     "hi": "क्रेट वाला आदमी और उसकी धीमी आवाज़"
+    }
+   ]
+  },
+  {
+   "id": "thana",
+   "en": "The police station",
+   "hi": "थाना",
+   "clip": "loc_thana",
+   "desc": "desc_thana",
+   "amb": "police_station_ambience-01",
+   "music": "music_loop",
+   "music_gain": 0.06,
+   "ground": "marble",
+   "door": "cell",
+   "spoken": true,
+   "say_en": "A ceiling fan, a telephone that rings and is not answered, and a register being written in. Nobody looks up when you come in, which is worse than being looked at.",
+   "say_hi": "छत का पंखा, एक टेलीफ़ोन जो बजता है और उठाया नहीं जाता, और एक रजिस्टर जिसमें लिखा जा रहा है। तुम अंदर आते हो तो कोई नज़र नहीं उठाता, और ये देखे जाने से बुरा है।",
+   "things": [
+    {
+     "id": "register",
+     "en": "the register on the desk",
+     "hi": "मेज़ पर रजिस्टर",
+     "az": 0,
+     "dist": 40,
+     "sfx": "police_radio-01",
+     "look_en": "The register is open and the page is long and the pen is tied to the desk with string.",
+     "look_hi": "रजिस्टर खुला है, सफ़ा लंबा है, और कलम मेज़ से धागे से बंधी है।"
+    },
+    {
+     "id": "bench",
+     "en": "the bench against the wall",
+     "hi": "दीवार से लगी बेंच",
+     "az": 200,
+     "dist": 60,
+     "sfx": "furniture_02",
+     "look_en": "The bench holds four people and there are six sitting on it.",
+     "look_hi": "बेंच चार की है और उस पर छह बैठे हैं।"
+    },
+    {
+     "id": "lockup",
+     "en": "the lockup door at the back",
+     "hi": "पीछे का हवालात का दरवाज़ा",
+     "az": 180,
+     "dist": 90,
+     "sfx": "cell_door-01",
+     "look_en": "The lockup door has a small window at the height of a standing man's face and the paint on the bars is worn to metal.",
+     "look_hi": "हवालात के दरवाज़े में खड़े आदमी के चेहरे की ऊँचाई पर छोटी खिड़की है और सलाखों का रंग घिसकर लोहा दिखता है।"
+    },
+    {
+     "id": "fan",
+     "en": "the fan on the ceiling",
+     "hi": "छत का पंखा",
+     "az": 270,
+     "dist": 70,
+     "sfx": "electricity_meter-01",
+     "look_en": "The fan turns so slowly it looks like it is deciding whether to bother.",
+     "look_hi": "पंखा इतना धीरे घूमता है कि लगता है तय कर रहा है कि घूमना है या नहीं।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "railway",
+   "en": "The railway platform",
+   "hi": "रेलवे प्लेटफ़ॉर्म",
+   "clip": "loc_railway",
+   "desc": "desc_railway",
+   "amb": "railway_platform_ambience-01",
+   "music": "music_loop",
+   "music_gain": 0.05,
+   "ground": "concrete",
+   "door": "gate",
+   "spoken": true,
+   "say_en": "The platform is longer than you think and the track is warm under it. A train is always either just gone or just coming, and the tea stall has been boiling the same kettle since morning.",
+   "say_hi": "प्लेटफ़ॉर्म तुम्हारे अंदाज़े से लंबा है और उसके नीचे पटरी गर्म है। गाड़ी हमेशा या तो अभी गई है या अभी आ रही है, और चाय की दुकान सुबह से वही केतली उबाल रही है।",
+   "things": [
+    {
+     "id": "track",
+     "en": "the track below the platform",
+     "hi": "प्लेटफ़ॉर्म के नीचे पटरी",
+     "az": 90,
+     "dist": 80,
+     "sfx": "train_arriving-01",
+     "look_en": "The track hums before a train is anywhere near, and everybody on the platform stands up at the same time.",
+     "look_hi": "ट्रेन के आने से पहले ही पटरी गुनगुनाती है, और पूरा प्लेटफ़ॉर्म एक साथ खड़ा हो जाता है।"
+    },
+    {
+     "id": "tea",
+     "en": "the tea stall at the end",
+     "hi": "आख़िर में चाय की दुकान",
+     "az": 270,
+     "dist": 50,
+     "sfx": "kettle_kettle_boil_short",
+     "look_en": "The kettle has not been off the flame since the platform was built.",
+     "look_hi": "प्लेटफ़ॉर्म बनने के बाद से केतली आँच से उतरी नहीं।"
+    },
+    {
+     "id": "auto",
+     "en": "the auto stand outside the gate",
+     "hi": "गेट के बाहर ऑटो स्टैंड",
+     "az": 0,
+     "dist": 120,
+     "sfx": "bicycleric_rickshaw_traffic_horns",
+     "look_en": "Six autos and one of them starts its engine every time somebody walks past, and the other five do not bother.",
+     "look_hi": "छह ऑटो, और कोई गुज़रता है तो एक हर बार गाड़ी चालू करता है, बाक़ी पाँच परेशान नहीं होते।"
+    },
+    {
+     "id": "announce",
+     "en": "the announcement speaker",
+     "hi": "घोषणा का स्पीकर",
+     "az": 180,
+     "dist": 100,
+     "sfx": "crowd",
+     "look_en": "The speaker says the train is late in a voice that has said it all day and does not care any more.",
+     "look_hi": "स्पीकर उस आवाज़ में गाड़ी देर से बताता है जिसने दिन भर यही कहा है और अब परवाह नहीं।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "temple",
+   "en": "The temple at the end of the lane",
+   "hi": "गली के अंत में मंदिर",
+   "clip": "loc_temple",
+   "desc": "desc_temple",
+   "amb": "temple_ambience-01",
+   "music": "music_loop",
+   "music_gain": 0.05,
+   "ground": "marble",
+   "door": "wood",
+   "spoken": true,
+   "say_en": "The bell is at the top of the steps and the steps are warm from the day. Somebody is always sitting on the third one, and the queue at the gate moves one step every time the bell rings.",
+   "say_hi": "घंटी सीढ़ियों के ऊपर है और सीढ़ियाँ दिन की गर्मी में हैं। तीसरी पर हमेशा कोई बैठा होता है, और घंटी बजने पर दरवाज़े की कतार एक क़दम बढ़ती है।",
+   "things": [
+    {
+     "id": "bell",
+     "en": "the bell above the steps",
+     "hi": "सीढ़ियों के ऊपर की घंटी",
+     "az": 0,
+     "dist": 30,
+     "sfx": "temple_bell-01",
+     "look_en": "The rope is worn smooth at the height of a short man's hand.",
+     "look_hi": "रस्सी ठीक उस ऊँचाई पर घिसी है जहाँ छोटे आदमी का हाथ पहुँचता है।"
+    },
+    {
+     "id": "steps",
+     "en": "the steps",
+     "hi": "सीढ़ियाँ",
+     "az": 180,
+     "dist": 40,
+     "sfx": "footstepsc_03",
+     "look_en": "The steps are warm from the day and there is always somebody sitting on the third one.",
+     "look_hi": "सीढ़ियाँ दिन की गर्मी में हैं और तीसरी पर हमेशा कोई बैठा होता है।"
+    },
+    {
+     "id": "gate",
+     "en": "the crowd at the gate",
+     "hi": "दरवाज़े पर भीड़",
+     "az": 270,
+     "dist": 60,
+     "sfx": "crowd",
+     "look_en": "The crowd at the gate is not praying, it is queueing, and the queue moves one step every time the bell rings.",
+     "look_hi": "दरवाज़े पर भीड़ पूजा नहीं कर रही, कतार में है, और घंटी बजती है तो कतार एक क़दम बढ़ती है।"
+    },
+    {
+     "id": "prasad",
+     "en": "the prasad counter",
+     "hi": "प्रसाद का काउंटर",
+     "az": 90,
+     "dist": 50,
+     "sfx": "bells_05",
+     "look_en": "The counter has a brass plate with two sweets left on it and nobody takes the last one.",
+     "look_hi": "काउंटर पर पीतल की थाली है जिसमें दो मिठाई बची हैं और आख़िरी कोई नहीं उठाता।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "rooftop",
+   "en": "The rooftop",
+   "hi": "छत",
+   "clip": "loc_rooftop",
+   "desc": "desc_rooftop",
+   "amb": "street_traffic_bed-01",
+   "music": "music_loop",
+   "music_gain": 0.04,
+   "ground": "concrete",
+   "door": "metal",
+   "spoken": true,
+   "say_en": "Up here there is the water tank, somebody else's washing, and the whole city four floors down. Nothing happens on a rooftop, and that is what it is for.",
+   "say_hi": "यहाँ ऊपर पानी की टंकी है, दूसरों का धुला कपड़ा, और चार मंज़िल नीचे पूरा शहर। छत पर कुछ नहीं होता, और इसी के लिए तो है।",
+   "things": [
+    {
+     "id": "tank",
+     "en": "the water tank",
+     "hi": "पानी की टंकी",
+     "az": 90,
+     "dist": 70,
+     "sfx": "drippingta_water_drip_into_bucket",
+     "look_en": "The tank drips onto the tin below it, and the tin has been there long enough to have a dent in the shape of the drip.",
+     "look_hi": "टंकी नीचे रखी टिन पर टपकती है, और टिन इतनी पुरानी है कि टपक की शक्ल का गड्ढा बन गया है।"
+    },
+    {
+     "id": "city",
+     "en": "the city, out past the parapet",
+     "hi": "मुंडेर के पार शहर",
+     "az": 270,
+     "dist": 300,
+     "sfx": "mumbai_street_crowd-01",
+     "look_en": "Nothing happens up here. That is what it is for.",
+     "look_hi": "यहाँ ऊपर कुछ नहीं होता। इसी के लिए तो है।"
+    },
+    {
+     "id": "line",
+     "en": "the washing line",
+     "hi": "कपड़े सुखाने की रस्सी",
+     "az": 0,
+     "dist": 40,
+     "sfx": "water_tanker_pump-01",
+     "look_en": "Four floors of somebody else's washing, and the wind gets into it before it gets to you.",
+     "look_hi": "चार मंज़िलों का दूसरों का धुला कपड़ा, और हवा तुम तक पहुँचने से पहले उसमें घुस जाती है।"
+    },
+    {
+     "id": "parapet",
+     "en": "the parapet",
+     "hi": "मुंडेर",
+     "az": 180,
+     "dist": 30,
+     "sfx": "air_whoosh",
+     "look_en": "The parapet comes up to a grown man's waist and the paint on the top of it is gone from people leaning.",
+     "look_hi": "मुंडेर बड़े आदमी की कमर तक है और ऊपर का रंग टेक लगाने से घिस गया है।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "hospital",
+   "en": "The hospital, three stops away",
+   "hi": "अस्पताल, तीन स्टॉप दूर",
+   "clip": "loc_hospital",
+   "desc": "desc_hospital",
+   "amb": "hospital_waiting_room-01",
+   "music": "music_loop",
+   "music_gain": 0.04,
+   "ground": "marble",
+   "door": "glass",
+   "spoken": true,
+   "say_en": "The queue starts at the gate and ends somewhere you cannot see. A fan turns too slowly over it, a man beside you is asleep sitting up, and every chair has been taken since before you came.",
+   "say_hi": "लाइन गेट से शुरू होती है और कहीं खत्म होती है जो तुम्हें दिखता नहीं। ऊपर पंखा बहुत धीरे घूमता है, बगल में एक आदमी बैठे-बैठे सो रहा है, और हर कुर्सी तुम्हारे आने से पहले से भरी है।",
+   "things": [
+    {
+     "id": "chairs",
+     "en": "the row of plastic chairs",
+     "hi": "प्लास्टिक कुर्सियों की कतार",
+     "az": 0,
+     "dist": 40,
+     "sfx": "hospital_gate-01",
+     "look_en": "Every chair has somebody in it and every one of them has been in it since before you came.",
+     "look_hi": "हर कुर्सी पर कोई है और हर कोई तुम्हारे आने से पहले से है।"
+    },
+    {
+     "id": "fan",
+     "en": "the fan above the queue",
+     "hi": "लाइन के ऊपर पंखा",
+     "az": 180,
+     "dist": 90,
+     "sfx": "ceilingfan_03",
+     "look_en": "It turns just fast enough that the heat moves and not fast enough to be air.",
+     "look_hi": "इतना घूमता है कि गर्मी हिल जाए, और इतना नहीं कि हवा लगे।"
+    },
+    {
+     "id": "breathing",
+     "en": "the man asleep in the next chair",
+     "hi": "बगल की कुर्सी पर सोया आदमी",
+     "az": 90,
+     "dist": 30,
+     "sfx": "hospital_trolley-01",
+     "look_en": "He breathes like a man who has been waiting long enough to stop minding.",
+     "look_hi": "वो ऐसे साँस लेता है जैसे इतनी देर इंतज़ार कर लिया कि अब फ़र्क नहीं पड़ता।"
+    },
+    {
+     "id": "gate",
+     "en": "the gate, and the road outside it",
+     "hi": "गेट, और उसके बाहर सड़क",
+     "az": 270,
+     "dist": 120,
+     "sfx": "bicycleric_rickshaw_traffic_horns",
+     "look_en": "Every auto outside is an argument about forty rupees.",
+     "look_hi": "बाहर हर ऑटो चालीस रुपये की बहस है।"
+    }
+   ],
+   "actions": [
+    {
+     "kind": "hospital_queue",
+     "en": "Inside, where the queue is",
+     "hi": "अंदर, जहाँ लाइन है"
+    }
+   ]
+  },
+  {
+   "id": "airport",
+   "en": "The airport, at the end of the last line",
+   "hi": "एयरपोर्ट, आख़िरी लाइन के आगे",
+   "clip": "loc_airport",
+   "desc": "desc_airport",
+   "amb": "airport_terminal_ambience-01",
+   "music": "music_loop",
+   "music_gain": 0.03,
+   "ground": "marble",
+   "door": "glass",
+   "spoken": true,
+   "say_en": "Everything in here is smooth and cold and costs money. A board chimes for cities you have only heard in other people's plans, and behind the glass a jet is spooling up for somebody who is not you.",
+   "say_hi": "यहाँ सब कुछ चिकना, ठंडा और पैसे वाला है। एक बोर्ड उन शहरों के लिए बजता है जो तुमने सिर्फ़ दूसरों की योजनाओं में सुने हैं, और काँच के पीछे किसी और के लिए इंजन घूम रहा है।",
+   "things": [
+    {
+     "id": "trolley",
+     "en": "a luggage trolley, free, chained in a row",
+     "hi": "सामान की ट्रॉली, खाली, कतार में ज़ंजीर से बंधी",
+     "az": 0,
+     "dist": 50,
+     "sfx": "airport_trolley-01",
+     "look_en": "The trolleys are chained in a row and every chain has one loose end, and nobody has ever taken one.",
+     "look_hi": "ट्रॉली कतार में ज़ंजीर से बंधी हैं और हर ज़ंजीर का एक सिरा खुला है, और आज तक किसी ने एक नहीं ली।"
+    },
+    {
+     "id": "board",
+     "en": "the departures board",
+     "hi": "उड़ानों का बोर्ड",
+     "az": 90,
+     "dist": 120,
+     "sfx": "boarding_chime-01",
+     "look_en": "Every few minutes the board chimes and a woman's voice says a city you have only heard in other people's plans.",
+     "look_hi": "हर कुछ मिनट में बोर्ड बजता है और एक औरत की आवाज़ ऐसा शहर बोलती है जो तुमने सिर्फ़ दूसरों की योजनाओं में सुना है।"
+    },
+    {
+     "id": "glass",
+     "en": "the glass, and the apron behind it",
+     "hi": "काँच, और उसके पीछे का रनवे",
+     "az": 180,
+     "dist": 80,
+     "sfx": "jet_engine_spool-01",
+     "look_en": "A plane spools up somewhere behind the glass and the whole hall leans towards the sound without moving.",
+     "look_hi": "काँच के पीछे कहीं इंजन घूमता है और पूरा हॉल बिना हिले उस आवाज़ की तरफ़ झुक जाता है।"
+    },
+    {
+     "id": "gate",
+     "en": "the gate where they look at your bag",
+     "hi": "वो गेट जहाँ बैग देखते हैं",
+     "az": 270,
+     "dist": 60,
+     "sfx": "boarding_scanner_beep-01",
+     "look_en": "The scanner beeps for a man's belt and not for the box of tools behind him, and everybody in the queue notices.",
+     "look_hi": "स्कैनर एक आदमी की बेल्ट पर बजता है और उसके पीछे के औज़ारों के डिब्बे पर नहीं, और पूरी लाइन देखती है।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "bus",
+   "en": "The bus, going the other way",
+   "hi": "बस, दूसरी तरफ़ जाती हुई",
+   "clip": "loc_bus",
+   "desc": "desc_bus",
+   "amb": "bus_interior-01",
+   "music": "music_loop",
+   "music_gain": 0.03,
+   "ground": "metal",
+   "door": "metal",
+   "spoken": true,
+   "say_en": "The bus is never empty and the door never quite shuts. The road comes in through the window with no glass, and everybody in the aisle is holding on to something that is not theirs.",
+   "say_hi": "बस कभी खाली नहीं होती और दरवाज़ा कभी पूरा बंद नहीं होता। बिना काँच की खिड़की से सड़क अंदर आती है, और गलियारे में सब कुछ ऐसा पकड़े हैं जो उनका नहीं है।",
+   "things": [
+    {
+     "id": "door",
+     "en": "the door that folds and does not close",
+     "hi": "वो दरवाज़ा जो मुड़ता है और बंद नहीं होता",
+     "az": 0,
+     "dist": 40,
+     "sfx": "bus_arriving-01",
+     "look_en": "The door folds open at every stop whether anybody is getting off or not.",
+     "look_hi": "दरवाज़ा हर स्टॉप पर खुलता है, चाहे कोई उतरे या न उतरे।"
+    },
+    {
+     "id": "bell",
+     "en": "the bell cord above your head",
+     "hi": "सिर के ऊपर घंटी की रस्सी",
+     "az": 90,
+     "dist": 20,
+     "sfx": "bike_bell",
+     "look_en": "The cord is worn thin where hands reach it and nobody has ever pulled it for your stop.",
+     "look_hi": "रस्सी वहाँ घिसी है जहाँ हाथ पहुँचते हैं, और किसी ने तुम्हारे स्टॉप के लिए कभी नहीं खींची।"
+    },
+    {
+     "id": "window",
+     "en": "the window with no glass",
+     "hi": "बिना काँच की खिड़की",
+     "az": 180,
+     "dist": 30,
+     "sfx": "street_mumbai_street_traffic",
+     "look_en": "The window has no glass, so the whole road comes in and sits on your arm.",
+     "look_hi": "खिड़की में काँच नहीं है, तो पूरी सड़क अंदर आकर तुम्हारे हाथ पर बैठ जाती है।"
+    },
+    {
+     "id": "crowd",
+     "en": "the people standing in the aisle",
+     "hi": "गलियारे में खड़े लोग",
+     "az": 270,
+     "dist": 50,
+     "sfx": "crowd",
+     "look_en": "Nobody in the aisle is holding anything, and everybody is holding on.",
+     "look_hi": "गलियारे में किसी के हाथ में कुछ नहीं है, और सब कुछ पकड़े हुए हैं।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "taxistand",
+   "en": "The taxi and rickshaw stand",
+   "hi": "टैक्सी और रिक्शा स्टैंड",
+   "clip": "loc_taxistand",
+   "desc": "desc_taxistand",
+   "amb": "traffic_jam_bed-01",
+   "music": "music_loop",
+   "music_gain": 0.04,
+   "ground": "concrete",
+   "door": "gate",
+   "spoken": true,
+   "say_en": "Six autos in a row, and the drivers are asleep except the one who wants to take you the long way. The meter is there and nobody has turned it on since the seal was put on it.",
+   "say_hi": "कतार में छह ऑटो, और ड्राइवर सो रहे हैं सिवाय उसके जो तुम्हें लंबे रास्ते से ले जाना चाहता है। मीटर वहाँ है और मुहर लगने के बाद से किसी ने चालू नहीं किया।",
+   "things": [
+    {
+     "id": "rickshaws",
+     "en": "the row of autos that will not go where you want",
+     "hi": "ऑटो की कतार जो तुम्हारी जगह नहीं जाएगी",
+     "az": 0,
+     "dist": 30,
+     "sfx": "auto_rickshaw_idle-01",
+     "look_en": "Six autos, and every driver is asleep except the one who wants to take you the long way.",
+     "look_hi": "छह ऑटो, और हर ड्राइवर सो रहा है सिवाय उसके जो तुम्हें लंबे रास्ते से ले जाना चाहता है।"
+    },
+    {
+     "id": "cycle",
+     "en": "the cycle rickshaw at the end, with the torn seat",
+     "hi": "आख़िर में साइकिल रिक्शा, फटी सीट वाला",
+     "az": 90,
+     "dist": 40,
+     "sfx": "auto_rickshaw_ride-01",
+     "look_en": "The cycle rickshaw has a torn seat and a man who has been pedalling this same road for thirty years.",
+     "look_hi": "साइकिल रिक्शा की सीट फटी है और वाला तीस साल से यही सड़क पैडल कर रहा है।"
+    },
+    {
+     "id": "meter",
+     "en": "the meter nobody turns on",
+     "hi": "वो मीटर जो कोई चालू नहीं करता",
+     "az": 180,
+     "dist": 25,
+     "sfx": "door",
+     "look_en": "The meter is there. It has a seal on it from a year nobody remembers.",
+     "look_hi": "मीटर वहाँ है। उस पर उस साल की मुहर है जो किसी को याद नहीं।"
+    },
+    {
+     "id": "tea",
+     "en": "the tea glass on the bonnet",
+     "hi": "बोनट पर रखा चाय का गिलास",
+     "az": 270,
+     "dist": 35,
+     "sfx": "taxi_horn-01",
+     "look_en": "The tea is on the bonnet of the first auto and the driver drinks it while telling you the price.",
+     "look_hi": "चाय पहले ऑटो के बोनट पर है और ड्राइवर कीमत बताते-बताते पीता है।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "school",
+   "en": "The municipal school at the end of the lane",
+   "hi": "गली के अंत में सरकारी स्कूल",
+   "clip": "loc_school",
+   "desc": "desc_school",
+   "amb": "children_street-01",
+   "music": "music_loop",
+   "music_gain": 0.04,
+   "ground": "gravel",
+   "door": "gate",
+   "spoken": true,
+   "say_en": "The gate is open and the yard is louder than the road. The bell is rung by hand, twice at the start and once at the end, and every child in this city can pick their own van's horn out of a hundred.",
+   "say_hi": "गेट खुला है और आँगन सड़क से तेज़ है। घंटी हाथ से बजती है, शुरू में दो बार और आख़िर में एक बार, और इस शहर का हर बच्चा सौ में से अपनी वैन का हॉर्न पहचान लेता है।",
+   "things": [
+    {
+     "id": "bell",
+     "en": "the bell they ring by hand",
+     "hi": "हाथ से बजाई जाने वाली घंटी",
+     "az": 0,
+     "dist": 50,
+     "sfx": "school_bell-01",
+     "look_en": "The bell is rung by hand at the gate, twice at the start and once at the end, and it is never late.",
+     "look_hi": "घंटी गेट पर हाथ से बजती है, शुरू में दो बार और आख़िर में एक बार, और कभी देर नहीं होती।"
+    },
+    {
+     "id": "running",
+     "en": "the children running out",
+     "hi": "दौड़ते हुए बच्चे",
+     "az": 90,
+     "dist": 60,
+     "sfx": "children_street-01",
+     "look_en": "When the gate opens the sound is not a crowd, it is a hundred small pairs of feet finding out they are free.",
+     "look_hi": "जब गेट खुलता है तो आवाज़ भीड़ की नहीं होती, सौ छोटे जोड़े पैरों की होती है जिन्हें पता चल रहा है कि वो आज़ाद हैं।"
+    },
+    {
+     "id": "board",
+     "en": "the board with the results",
+     "hi": "नतीजों वाला बोर्ड",
+     "az": 180,
+     "dist": 70,
+     "sfx": "notes_notes_paper_money",
+     "look_en": "The results are pinned on a board and the parents read them out loud to each other, one number at a time.",
+     "look_hi": "नतीजे बोर्ड पर टँगे हैं और माँ-बाप एक-दूसरे को एक-एक नंबर पढ़कर सुनाते हैं।"
+    },
+    {
+     "id": "van",
+     "en": "the school van at the gate",
+     "hi": "गेट पर स्कूल वैन",
+     "az": 270,
+     "dist": 80,
+     "sfx": "bustruckho_school_bus_truck_horn",
+     "look_en": "The van horn is the same two notes as every other van in this city, and every child knows which one is theirs.",
+     "look_hi": "वैन का हॉर्न इस शहर की हर वैन जैसे वही दो सुर हैं, और हर बच्चा जानता है कौन सी उसकी है।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "building",
+   "en": "The building with the lift",
+   "hi": "लिफ़्ट वाली इमारत",
+   "clip": "loc_building",
+   "desc": "desc_building",
+   "amb": "lift_interior-01",
+   "music": "music_loop",
+   "music_gain": 0.04,
+   "ground": "marble",
+   "door": "lift",
+   "spoken": true,
+   "say_en": "The lift has a gate you have to pull shut yourself, and if you do not, it sits there with the light on. The stairs behind it are used more, and everybody on them knows whose feet those are.",
+   "say_hi": "लिफ़्ट का गेट खुद बंद करना पड़ता है, और न करो तो वो लाइट जलाए वहीं खड़ी रहती है। पीछे की सीढ़ियाँ ज़्यादा चलती हैं, और उन पर सब जानते हैं किसके पैर हैं।",
+   "things": [
+    {
+     "id": "lift",
+     "en": "the lift gate you have to pull shut yourself",
+     "hi": "लिफ़्ट का दरवाज़ा जो खुद बंद करना पड़ता है",
+     "az": 0,
+     "dist": 30,
+     "sfx": "lift_door-01",
+     "look_en": "The gate has to be pulled shut by hand, and if you do not pull it the lift sits there with the light on.",
+     "look_hi": "गेट हाथ से बंद करना पड़ता है, और न करो तो लिफ़्ट लाइट जलाए वहीं खड़ी रहती है।"
+    },
+    {
+     "id": "shaft",
+     "en": "the shaft, and the cable running over the wheel",
+     "hi": "शाफ़्ट, और चरखी पर दौड़ती केबल",
+     "az": 90,
+     "dist": 40,
+     "sfx": "doorhandle_01",
+     "look_en": "The cable runs over the wheel somewhere above you and every floor it passes makes a different sound.",
+     "look_hi": "केबल तुम्हारे ऊपर कहीं चरखी पर दौड़ती है और हर मंज़िल का अपना अलग सुर है।"
+    },
+    {
+     "id": "stairs",
+     "en": "the stairs, which everybody uses instead",
+     "hi": "सीढ़ियाँ, जो सब इसके बजाय इस्तेमाल करते हैं",
+     "az": 180,
+     "dist": 50,
+     "sfx": "stairwell_echo-01",
+     "look_en": "The stairs are used more than the lift and everybody knows whose feet those are.",
+     "look_hi": "सीढ़ियाँ लिफ़्ट से ज़्यादा चलती हैं और सब जानते हैं किसके पैर हैं।"
+    },
+    {
+     "id": "meter",
+     "en": "the meter box on the landing",
+     "hi": "लैंडिंग पर मीटर का डिब्बा",
+     "az": 270,
+     "dist": 20,
+     "sfx": "electricity_meter-01",
+     "look_en": "The meter box hums louder than the fan inside your room, and it is not measuring your room.",
+     "look_hi": "मीटर का डिब्बा तुम्हारे कमरे के पंखे से तेज़ गुनगुनाता है, और वो तुम्हारा कमरा नाप नहीं रहा।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "cinema",
+   "en": "The single-screen cinema",
+   "hi": "सिंगल स्क्रीन सिनेमा",
+   "clip": "loc_cinema",
+   "desc": "desc_cinema",
+   "amb": "cinema_hall-01",
+   "music": "music_loop",
+   "music_gain": 0.04,
+   "ground": "concrete",
+   "door": "glass",
+   "spoken": true,
+   "say_en": "The queue outside is not for the film, it is for the man who sells tickets from the side. Inside, when the line comes, the whole hall whistles at once and the seats are the loudest thing in the city.",
+   "say_hi": "बाहर की कतार फ़िल्म के लिए नहीं, उस आदमी के लिए है जो बगल से टिकट बेचता है। अंदर, जब डायलॉग आता है, पूरा हॉल एक साथ सीटी बजाता है और सीटें शहर की सबसे तेज़ आवाज़ हैं।",
+   "things": [
+    {
+     "id": "queue",
+     "en": "the queue at the ticket window",
+     "hi": "टिकट खिड़की पर कतार",
+     "az": 0,
+     "dist": 40,
+     "sfx": "crowd",
+     "look_en": "The queue is not for the film. It is for the man who sells the tickets from the side, and he is not at the window.",
+     "look_hi": "कतार फ़िल्म के लिए नहीं है। उस आदमी के लिए है जो टिकट बगल से बेचता है, और वो खिड़की पर नहीं है।"
+    },
+    {
+     "id": "door",
+     "en": "the door they open halfway through",
+     "hi": "वो दरवाज़ा जो आधी फ़िल्म में खुलता है",
+     "az": 90,
+     "dist": 60,
+     "sfx": "cinema_exit-01",
+     "look_en": "The door opens in the middle of the film and the light comes in and nobody turns around.",
+     "look_hi": "दरवाज़ा फ़िल्म के बीच में खुलता है और रोशनी अंदर आती है और कोई पलटकर नहीं देखता।"
+    },
+    {
+     "id": "inside",
+     "en": "inside, when the whistle goes",
+     "hi": "अंदर, जब सीटी बजती है",
+     "az": 180,
+     "dist": 80,
+     "sfx": "cinema_hall-01",
+     "look_en": "When the hero says the line the whole hall whistles at once and the seats are the loudest thing in the city.",
+     "look_hi": "जब हीरो डायलॉग बोलता है तो पूरा हॉल एक साथ सीटी बजाता है और सीटें शहर की सबसे तेज़ आवाज़ हैं।"
+    },
+    {
+     "id": "counter",
+     "en": "the tea and samosa counter in the interval",
+     "hi": "इंटरवल में चाय और समोसे का काउंटर",
+     "az": 270,
+     "dist": 50,
+     "sfx": "glass_clink",
+     "look_en": "In the interval the counter is three deep and the man has been counting change since the last show.",
+     "look_hi": "इंटरवल में काउंटर तीन लाइन का है और आदमी पिछले शो से छुट्टे गिन रहा है।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "construction",
+   "en": "The construction site on the corner",
+   "hi": "नुक्कड़ की निर्माण साइट",
+   "clip": "loc_construction",
+   "desc": "desc_construction",
+   "amb": "construction_site-01",
+   "music": "music_loop",
+   "music_gain": 0.03,
+   "ground": "gravel",
+   "door": "gate",
+   "spoken": true,
+   "say_en": "A building that has been half-built for two years. The mixer turns, somebody hits something metal, and the men stop talking whenever somebody from outside walks past.",
+   "say_hi": "दो साल से आधी बनी एक इमारत। मिक्सर घूमता है, कोई किसी धातु पर चोट करता है, और बाहर का कोई गुज़रे तो मज़दूर बात करना बंद कर देते हैं।",
+   "things": [
+    {
+     "id": "gate",
+     "en": "the iron gate that is never locked",
+     "hi": "वो लोहे का गेट जो कभी बंद नहीं होता",
+     "az": 0,
+     "dist": 30,
+     "sfx": "iron_gate-01",
+     "look_en": "The gate is chained and the chain has been cut and rejoined so many times it is mostly knots.",
+     "look_hi": "गेट पर ज़ंजीर है और ज़ंजीर इतनी बार कटी और जुड़ी है कि अब ज़्यादातर गाँठें हैं।"
+    },
+    {
+     "id": "pump",
+     "en": "the water pump in the pit",
+     "hi": "गड्ढे में पानी का पंप",
+     "az": 90,
+     "dist": 50,
+     "sfx": "water_pump-01",
+     "look_en": "The pump runs all day in the pit and nobody has ever seen it stop for anything but power cuts.",
+     "look_hi": "पंप दिन भर गड्ढे में चलता है और किसी ने उसे बिजली जाने के सिवा कभी रुकते नहीं देखा।"
+    },
+    {
+     "id": "boy",
+     "en": "the boy selling tea to the men",
+     "hi": "मज़दूरों को चाय बेचता लड़का",
+     "az": 180,
+     "dist": 40,
+     "sfx": "hawker_calls-01",
+     "look_en": "The tea boy is eleven and he is the only one on this site who knows everybody's real name.",
+     "look_hi": "चाय वाला लड़का ग्यारह साल का है और इस साइट पर अकेला है जो सबके असली नाम जानता है।"
+    },
+    {
+     "id": "top",
+     "en": "the top floor, which has no walls",
+     "hi": "ऊपर की मंज़िल, जिसकी दीवारें नहीं हैं",
+     "az": 270,
+     "dist": 80,
+     "sfx": "stairwell_echo-01",
+     "look_en": "Up there the sound goes out instead of coming back, and the men working up there never look down.",
+     "look_hi": "वहाँ ऊपर आवाज़ लौटती नहीं, बाहर चली जाती है, और वहाँ काम करने वाले कभी नीचे नहीं देखते।"
+    }
+   ],
+   "actions": []
+  },
+  {
+   "id": "wedding",
+   "en": "The wedding in the lane",
+   "hi": "गली में शादी",
+   "clip": "loc_wedding",
+   "desc": "desc_wedding",
+   "amb": "hindu_wedding-01",
+   "music": "music_loop",
+   "music_gain": 0.04,
+   "ground": "mud",
+   "door": "gate",
+   "spoken": true,
+   "say_en": "A shamiana across the lane and a band that has been playing the same four songs since the evening. Somebody is always shouting for ice, and the food is behind a curtain you are not supposed to go past.",
+   "say_hi": "गली में शामियाना और एक बैंड जो शाम से वही चार गाने बजा रहा है। कोई न कोई बर्फ़ के लिए चिल्लाता रहता है, और खाना उस पर्दे के पीछे है जिसके पार जाना मना है।",
+   "things": [
+    {
+     "id": "band",
+     "en": "the band, on the corner",
+     "hi": "कोने पर बैंड",
+     "az": 0,
+     "dist": 40,
+     "sfx": "wedding_band-01",
+     "look_en": "The band is four men and a speaker, and the speaker is doing most of the work.",
+     "look_hi": "बैंड चार आदमी और एक स्पीकर है, और ज़्यादातर काम स्पीकर ही कर रहा है।"
+    },
+    {
+     "id": "fire",
+     "en": "the string of crackers somebody lit early",
+     "hi": "जल्दी जलाई गई पटाखों की लड़ी",
+     "az": 90,
+     "dist": 60,
+     "sfx": "firecracker_string-01",
+     "look_en": "Somebody lights a string of crackers every time a car arrives, and every time the band stops for exactly as long as it takes.",
+     "look_hi": "जब भी कोई गाड़ी आती है कोई पटाखों की लड़ी जलाता है, और बैंड ठीक उतनी देर रुकता है।"
+    },
+    {
+     "id": "curtain",
+     "en": "the curtain in front of the food",
+     "hi": "खाने के आगे का पर्दा",
+     "az": 180,
+     "dist": 50,
+     "sfx": "cloth_move",
+     "look_en": "The food is behind the curtain and the children have been going round it all evening.",
+     "look_hi": "खाना पर्दे के पीछे है और बच्चे पूरी शाम उसके पीछे से चक्कर लगा रहे हैं।"
+    },
+    {
+     "id": "gate",
+     "en": "the gate of the building they hired for the night",
+     "hi": "रात के लिए किराए की इमारत का गेट",
+     "az": 270,
+     "dist": 70,
+     "sfx": "gate_latch-01",
+     "look_en": "The gate is open and a man is standing in it who has not been invited and knows it.",
+     "look_hi": "गेट खुला है और उसमें एक आदमी खड़ा है जिसे बुलाया नहीं गया और वो जानता है।"
+    }
+   ],
+   "actions": []
+  }
+ ]
+}

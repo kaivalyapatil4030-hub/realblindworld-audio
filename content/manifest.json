@@ -1,0 +1,73 @@
+{
+ "name": "rbw-content",
+ "version": 1,
+ "min_app": 62,
+ "note": "The only file the app knows by name. Every other content file is found through this list, with its hash checked before it is used.",
+ "files": [
+  {
+   "name": "audio.json",
+   "bytes": 749,
+   "sha256": "68197fca20897c0fae7ad6e9ec8c579bf0ccad0aea63264e5f4226ba7da0fb50"
+  },
+  {
+   "name": "items.json",
+   "bytes": 796,
+   "sha256": "38188164ff036766bc35e847e9f611b9bcd5f9609c92a0736e4a9064585fe1d0"
+  },
+  {
+   "name": "maps.json",
+   "bytes": 12096,
+   "sha256": "f2fb43b440ed1112712761a2f81217bc5518a5f9e2e6c7b9269df69727157924"
+  },
+  {
+   "name": "missions.json",
+   "bytes": 8899,
+   "sha256": "16e4a97ec8d0af54cad25ad891a2851826af25d95fb5aafe4b9462596a7180e5"
+  },
+  {
+   "name": "people.json",
+   "bytes": 71167,
+   "sha256": "e62078c8cbb5bc785014fd09791c2ea33ed4042f40827c58c27d6ee9e75e4742"
+  },
+  {
+   "name": "places.json",
+   "bytes": 61786,
+   "sha256": "5237bf4fca309a55e148c3c19220b754ea80aed6718bd600e3d51441d8587378"
+  },
+  {
+   "name": "prices.json",
+   "bytes": 1161,
+   "sha256": "556598fbb042e10f09e2725f283f4f3f09c4e5c308dac1068631f1e4bdd5a221"
+  },
+  {
+   "name": "routines.json",
+   "bytes": 11167,
+   "sha256": "cc05f6d0bc6a51ec7734df8cb992f08b3be6e75915c762199ff20a705338c2b9"
+  },
+  {
+   "name": "sfx.json",
+   "bytes": 115776,
+   "sha256": "37b7e0c71230dd09292d6bafb40ef0d72c1561cc4f21e8826b86b55232696beb"
+  },
+  {
+   "name": "sfx_roles.json",
+   "bytes": 326,
+   "sha256": "480c58843565a9570efc5240e1a8ffe5ee4921f2f7a71af68d149ec66b4fc160"
+  },
+  {
+   "name": "story.json",
+   "bytes": 47302,
+   "sha256": "19f9d8747a5681b668156ee978ef90e997e8687c7392cc0d7a09e4901fd126f2"
+  },
+  {
+   "name": "voices.json",
+   "bytes": 54406,
+   "sha256": "f613fcf5155fd2b0031bd43a2f83771a8abebe49191e1d242c1c3b49aaa3b947"
+  },
+  {
+   "name": "work.json",
+   "bytes": 2670,
+   "sha256": "fac12cf586f4ebaaba59f3154ccc0ea142d2a500bf239d5a431d3835143974ff"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "version": 1,
+ "missions": [
+  {
+   "id": "parcel",
+   "en": "The parcels",
+   "hi": "पार्सल",
+   "giver": "bartender",
+   "cond": "rel:bartender>=2",
+   "steps": [
+    {
+     "en": "Go into the alley and take the two parcels from the man at the back door",
+     "hi": "गली में जाओ और पिछले दरवाज़े वाले आदमी से दो पार्सल लो",
+     "place": "alley",
+     "cond": "flag:parcel_step==0",
+     "set": "parcel_step=1",
+     "minutes": 30
+    },
+    {
+     "en": "Carry the parcels to the garage and leave them with Iqbal",
+     "hi": "पार्सल गैराज ले जाओ और इक़बाल के पास छोड़ दो",
+     "place": "garage",
+     "cond": "flag:parcel_step==1",
+     "set": "parcel_step=2",
+     "money": 60,
+     "minutes": 40
+    },
+    {
+     "en": "Go back to the bar and get your money off the bartender",
+     "hi": "बार वापस जाओ और बारटेंडर से अपने पैसे लो",
+     "place": "bar",
+     "cond": "flag:parcel_step==2",
+     "set": "parcel_step=3,m_parcel_done=1",
+     "money": 120,
+     "minutes": 10,
+     "end": true
+    }
+   ]
+  },
+  {
+   "id": "rent",
+   "en": "The rent",
+   "hi": "किराया",
+   "giver": null,
+   "cond": "",
+   "steps": [
+    {
+     "en": "Pay the landlord three hundred rupees before he comes looking",
+     "hi": "मकान मालिक के आने से पहले उसे तीन सौ रुपये दे दो",
+     "place": "room",
+     "cond": "money>=300 && flag:rent_step==0",
+     "set": "rent_step=1,m_rent_done=1",
+     "money": -300,
+     "minutes": 10,
+     "end": true
+    }
+   ]
+  },
+  {
+   "id": "meera",
+   "en": "What Meera is not saying",
+   "hi": "जो मीरा नहीं बोल रही",
+   "giver": "meera",
+   "cond": "rel:meera>=2",
+   "steps": [
+    {
+     "en": "Ask Shabnam about the man who came looking for you on Wednesday",
+     "hi": "बुधवार को तुम्हें पूछने आए आदमी के बारे में शबनम से पूछो",
+     "place": "market",
+     "cond": "flag:meera_step==0",
+     "set": "meera_step=1",
+     "minutes": 15
+    },
+    {
+     "en": "Tell Meera what Shabnam said, and watch her face while you do it",
+     "hi": "मीरा को बताओ शबनम ने क्या कहा, और बताते हुए उसका चेहरा देखो",
+     "place": "bar",
+     "cond": "flag:meera_step==1",
+     "set": "meera_step=2",
+     "minutes": 20
+    },
+    {
+     "en": "Be at the garage at two in the morning, like she asked",
+     "hi": "रात दो बजे गैराज में हो, जैसे उसने कहा था",
+     "place": "garage",
+     "cond": "flag:meera_step==2",
+     "set": "meera_step=3,m_meera_done=1",
+     "minutes": 45,
+     "end": true
+    }
+   ]
+  },
+  {
+   "id": "envelope",
+   "en": "The envelope for the constable",
+   "hi": "कांस्टेबल का लिफ़ाफ़ा",
+   "giver": "bartender",
+   "cond": "flag:heat_noticed==1 || heat>=20",
+   "steps": [
+    {
+     "en": "Take the envelope from the bartender without asking what is in it",
+     "hi": "बारटेंडर से लिफ़ाफ़ा लो, यह मत पूछो कि अंदर क्या है",
+     "say_en": "Don't open it. Don't count it. Give it to him where nobody is standing.",
+     "say_hi": "खोलना मत। गिनना मत। उसे वहाँ देना जहाँ कोई खड़ा न हो।",
+     "after_en": "It is heavier than paper. You do not look at it.",
+     "after_hi": "कागज़ से भारी है। तुम उसकी तरफ़ देखते नहीं।",
+     "place": "bar",
+     "cond": "flag:env_step==0",
+     "set": "env_step=1",
+     "minutes": 15
+    },
+    {
+     "en": "Find the constable in the alley and put it in his hand",
+     "hi": "गली में कांस्टेबल को ढूँढो और उसके हाथ में रख दो",
+     "after_en": "He does not count it in front of you. He says your name and walks on.",
+     "after_hi": "वो तुम्हारे सामने नहीं गिनता। तुम्हारा नाम लेता है और चला जाता है।",
+     "place": "alley",
+     "cond": "flag:env_step==1",
+     "set": "env_step=2,m_envelope_done=1",
+     "money": 80,
+     "minutes": 20,
+     "end": true
+    }
+   ]
+  },
+  {
+   "id": "oldman",
+   "en": "The old man upstairs",
+   "hi": "ऊपर का बूढ़ा",
+   "giver": null,
+   "cond": "flag:heard_fraud>=1",
+   "steps": [
+    {
+     "en": "Go up and sit with the old man who was told his son is in trouble",
+     "hi": "ऊपर जाओ और उस बूढ़े के पास बैठो जिससे कहा गया कि उसका बेटा मुसीबत में है",
+     "after_en": "He has written the number on the back of a ration card and he is still holding the phone.",
+     "after_hi": "उसने नंबर राशन कार्ड के पीछे लिखा है और फ़ोन अब भी हाथ में है।",
+     "place": "room",
+     "cond": "flag:old_step==0",
+     "set": "old_step=1",
+     "minutes": 40
+    },
+    {
+     "en": "Tell him the truth about the call",
+     "hi": "उसे उस फ़ोन के बारे में सच बताओ",
+     "after_en": "He does not believe you at first, then he does, and then he is quiet for a long time.",
+     "after_hi": "पहले वो नहीं मानता, फिर मान जाता है, और फिर बहुत देर चुप रहता है।",
+     "place": "room",
+     "cond": "flag:old_step==1",
+     "set": "old_step=2,m_oldman_done=1",
+     "money": 0,
+     "minutes": 30,
+     "end": true
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "en": "The four o'clock local",
+   "hi": "चार बजे की लोकल",
+   "giver": "blindman",
+   "cond": "rel:blindman>=1 || flag:packets>=1",
+   "steps": [
+    {
+     "en": "Meet the man with the crate at the far end of the railway platform",
+     "hi": "रेलवे प्लेटफ़ॉर्म के आख़िर में क्रेट वाले आदमी से मिलो",
+     "say_en": "He will not say your name and you will not say his. It is one crate and it goes on the four o'clock. If anybody asks, it is somebody's wedding things.",
+     "say_hi": "वो तुम्हारा नाम नहीं बोलेगा और तुम उसका नहीं। एक क्रेट है और चार बजे की लोकल पर जाती है। कोई पूछे तो किसी की शादी का सामान है।",
+     "place": "railway",
+     "cond": "flag:loc_step==0",
+     "set": "loc_step=1",
+     "minutes": 35
+    },
+    {
+     "en": "Take it to the bus stand and give it to the conductor who does not ask",
+     "hi": "इसे बस स्टैंड ले जाओ और उस कंडक्टर को दो जो कुछ नहीं पूछता",
+     "after_en": "The conductor takes it without looking at you and puts it under his own seat, and the bus is not going where the train was going.",
+     "after_hi": "कंडक्टर इसे तुम्हें देखे बिना ले लेता है और अपनी सीट के नीचे रख देता है, और बस वहाँ नहीं जा रही जहाँ गाड़ी जा रही थी।",
+     "place": "bus",
+     "cond": "flag:loc_step==1",
+     "set": "loc_step=2",
+     "money": 90,
+     "minutes": 40
+    },
+    {
+     "en": "Go back to the blind man on the corner and tell him what you carried",
+     "hi": "कोने पर अंधे बूढ़े के पास वापस जाओ और बताओ तुमने क्या पहुँचाया",
+     "after_en": "He listens to the whole thing without moving, then says: it was not a crate of wedding things, and now you know it too.",
+     "after_hi": "वो पूरी बात बिना हिले सुनता है, फिर कहता है: वो शादी का सामान नहीं था, और अब तुम भी जानते हो।",
+     "place": "alley",
+     "cond": "flag:loc_step==2",
+     "set": "loc_step=3,m_local_done=1",
+     "money": 0,
+     "minutes": 25,
+     "end": true
+    }
+   ]
+  }
+ ]
+}

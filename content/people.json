@@ -1,0 +1,1571 @@
+{
+ "version": 1,
+ "people": [
+  {
+   "id": "bartender",
+   "en": "the bartender",
+   "hi": "बारटेंडर",
+   "greet": "greet_b",
+   "drink": "drink_b",
+   "pitch": 0.84,
+   "rate": 0.97,
+   "greets": [
+    {
+     "en": "What'll it be? And don't ask for credit, I'm not a bank.",
+     "hi": "क्या पिलाऊँ? और उधार मत माँगना, मैं बैंक नहीं हूँ।"
+    },
+    {
+     "en": "Bhenchod, you're still standing. Sit down before you fall down.",
+     "hi": "भेंचोद, अब भी खड़ा है। गिरने से पहले बैठ।"
+    },
+    {
+     "en": "There he is. Sit. Next one's on me, and don't make a thing of it.",
+     "hi": "आ गया। बैठ। अगली मेरी तरफ़ से, और नाटक मत करना।"
+    },
+    {
+     "en": "My friend. Back table's yours. Anyone plays you for a fool, you tell me.",
+     "hi": "मेरा दोस्त। पिछली मेज़ तुम्हारी। कोई तुम्हें चूतिया बनाए तो मुझे बताना।"
+    },
+    {
+     "en": "Rizal. Whatever you need tonight, ask. I've buried worse than your problems.",
+     "hi": "रिज़ाल। आज जो चाहिए, बोल। तुम्हारी मुसीबत से बड़ी चीज़ें मैंने दबाई हैं।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "Who runs this street?",
+     "hi": "इस गली का मालिक कौन है?",
+     "min": 0
+    },
+    {
+     "en": "About the alley",
+     "hi": "गली के बारे में",
+     "min": 1
+    },
+    {
+     "en": "Work for me",
+     "hi": "मेरे लिए काम",
+     "min": 2
+    },
+    {
+     "en": "One more?",
+     "hi": "एक और?",
+     "min": 0,
+     "say": "Last one. The lane does not get better after this.",
+     "say_hi": "आख़िरी। इसके बाद गली बेहतर नहीं होती।",
+     "clip": "bartender_last_01"
+    },
+    {
+     "en": "What do I owe you?",
+     "hi": "कितना बाक़ी है?",
+     "min": 0,
+     "say": "Your tab is two hundred. I am telling you, not asking.",
+     "say_hi": "तुम्हारा उधार दो सौ है। बता रहा हूँ, पूछ नहीं रहा।",
+     "clip": "bartender_tab_01"
+    }
+   ]
+  },
+  {
+   "id": "meera",
+   "en": "Meera",
+   "hi": "मीरा",
+   "greet": "greet_m",
+   "drink": "drink_m",
+   "pitch": 1.06,
+   "rate": 1.0,
+   "greets": [
+    {
+     "en": "Do I know you? Because you're looking at me like I do.",
+     "hi": "मैं तुम्हें जानती हूँ? क्योंकि तुम ऐसे देख रहे हो जैसे जानते हो।"
+    },
+    {
+     "en": "You're the one from the alley. The whole street's talking shit about it.",
+     "hi": "तुम वही हो, गली वाले। पूरी गली उसी की बकवास कर रही है।"
+    },
+    {
+     "en": "Rizal. Sit down, I don't bite. Not for free.",
+     "hi": "रिज़ाल। बैठ, काटती नहीं हूँ। मुफ़्त में तो नहीं।"
+    },
+    {
+     "en": "Look who dragged himself in. Sit, you.",
+     "hi": "देखो कौन खुद को घसीट कर लाया। बैठ, साले।"
+    },
+    {
+     "en": "Rizal. I kept the seat next to me. Don't get ideas, just sit.",
+     "hi": "रिज़ाल। अपने पास वाली कुर्सी रखी थी। सोचना मत, बस बैठ।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What do you drink?",
+     "hi": "तुम क्या पीती हो?",
+     "min": 0
+    },
+    {
+     "en": "You know Faisal?",
+     "hi": "तुम फ़ैसल को जानती हो?",
+     "min": 1
+    },
+    {
+     "en": "The market at night",
+     "hi": "रात का मार्केट",
+     "min": 2
+    },
+    {
+     "en": "Are you free tonight?",
+     "hi": "आज रात फ़ुरसत है?",
+     "min": 2,
+     "say": "Come to the terrace at nine. Bring nothing.",
+     "say_hi": "नौ बजे छत पर आ जाओ। कुछ मत लाना।",
+     "clip": "meera_come_01"
+    },
+    {
+     "en": "Are you angry with me?",
+     "hi": "मुझसे नाराज़ हो?",
+     "min": 1,
+     "say": "I am not angry. I am just not waiting.",
+     "say_hi": "मैं नाराज़ नहीं हूँ। मैं बस इंतज़ार नहीं कर रही।",
+     "clip": "meera_leave_01"
+    }
+   ]
+  },
+  {
+   "id": "faisal",
+   "en": "Faisal",
+   "hi": "फ़ैसल",
+   "greet": "greet_f",
+   "drink": "drink_f",
+   "pitch": 0.92,
+   "rate": 0.95,
+   "greets": [
+    {
+     "en": "What do you want? I'm not buying anything.",
+     "hi": "क्या चाहिए? मैं कुछ खरीद नहीं रहा।"
+    },
+    {
+     "en": "You again. Bhenchod, I've got nothing. Look at me.",
+     "hi": "फिर तुम। भेंचोद, मेरे पास कुछ नहीं है। मुझे देखो।"
+    },
+    {
+     "en": "Rizal. Don't start about the money tonight. Please.",
+     "hi": "रिज़ाल। आज रात पैसों की बात मत शुरू करो। प्लीज़।"
+    },
+    {
+     "en": "I was going to pay you. I swear on my mother. Soon.",
+     "hi": "मैं देने वाला था। माँ की कसम। जल्दी ही।"
+    },
+    {
+     "en": "Rizal. You're the only one in this city who still listens to me.",
+     "hi": "रिज़ाल। इस शहर में तुम अकेले हो जो अब भी मेरी सुनते हो।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "You owe me money",
+     "hi": "तुम्हारे पैसे मेरे पास हैं",
+     "min": 0
+    },
+    {
+     "en": "Where is it?",
+     "hi": "पैसे कहाँ हैं?",
+     "min": 1
+    },
+    {
+     "en": "I can help you",
+     "hi": "मैं तुम्हारी मदद कर सकता हूँ",
+     "min": 2
+    },
+    {
+     "en": "Where do I take this?",
+     "hi": "इसे कहाँ ले जाऊँ?",
+     "min": 0,
+     "say": "Take it to the bus stand. Nobody asks at the bus stand.",
+     "say_hi": "इसे बस स्टैंड ले जाओ। बस स्टैंड पर कोई नहीं पूछता।",
+     "clip": "faisal_deal_01"
+    }
+   ]
+  },
+  {
+   "id": "shabnam",
+   "en": "Shabnam",
+   "hi": "शबनम",
+   "greet": "greet_s",
+   "drink": "drink_s",
+   "pitch": 1.08,
+   "rate": 0.95,
+   "greets": [
+    {
+     "en": "Tea's ten. Sit if you want, the bench is free and it isn't mine anyway.",
+     "hi": "चाय दस की। बैठना है तो बैठ, बेंच खाली है, और मेरी भी नहीं है।"
+    },
+    {
+     "en": "You again. Same as last time, or are you going to eat something tonight?",
+     "hi": "फिर तुम। पिछली बार वाली, या आज रात कुछ खाओगे भी?"
+    },
+    {
+     "en": "I kept one aside for you. Cold now. Drink it, don't make a face.",
+     "hi": "तुम्हारे लिए एक बचा रखी थी। अब ठंडी है। पी लो, नाक मत बनाओ।"
+    },
+    {
+     "en": "Sit properly. You look like something the drain spat out.",
+     "hi": "ठीक से बैठ। ऐसे लग रहे हो जैसे नाली ने उगल दिया हो।"
+    },
+    {
+     "en": "If anyone comes asking for you, I don't know you. That's what friends are for, bhenchod.",
+     "hi": "कोई तुम्हें पूछने आया तो मैं तुम्हें नहीं जानती। दोस्ती इसी काम की है, भेंचोद।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "How long have you had this stall?",
+     "hi": "यह ठेला कब से है तुम्हारा?",
+     "min": 0
+    },
+    {
+     "en": "Who drinks tea at two in the morning?",
+     "hi": "रात दो बजे चाय कौन पीता है?",
+     "min": 1
+    },
+    {
+     "en": "Has anyone been asking about me?",
+     "hi": "कोई मेरे बारे में पूछ रहा था?",
+     "min": 2
+    },
+    {
+     "en": "What for the shirt?",
+     "hi": "शर्ट के कितने?",
+     "min": 0,
+     "say": "Two hundred for the shirt, and I do not do the ironing twice.",
+     "say_hi": "शर्ट के दो सौ, और इस्तरी मैं दो बार नहीं करती।",
+     "clip": "shabnam_price_01"
+    },
+    {
+     "en": "Where does your son work?",
+     "hi": "तुम्हारा बेटा कहाँ काम करता है?",
+     "min": 0,
+     "say": "My son works at the airport. He does not come here often.",
+     "say_hi": "मेरा बेटा एयरपोर्ट पर काम करता है। यहाँ ज़्यादा नहीं आता।",
+     "clip": "shabnam_son_01"
+    }
+   ]
+  },
+  {
+   "id": "iqbal",
+   "en": "Iqbal",
+   "hi": "इक़बाल",
+   "greet": "greet_i",
+   "drink": "drink_i",
+   "pitch": 0.78,
+   "rate": 0.9,
+   "greets": [
+    {
+     "en": "Shutter's down. Come back in the morning, or don't.",
+     "hi": "शटर बंद है। सुबह आना, या मत आना।"
+    },
+    {
+     "en": "You're the one who works shifts. Owner likes you. God knows why, you don't talk.",
+     "hi": "तुम वही हो जो शिफ्ट करते हो। मालिक को तुम पसंद हो। भगवान जाने क्यों, तुम बोलते ही नहीं।"
+    },
+    {
+     "en": "Sit. Tea's in the flask, still hot. Don't finish it, I've got four hours left.",
+     "hi": "बैठ। फ्लास्क में चाय है, अब भी गरम। पूरी मत पी जाना, मेरे चार घंटे बाकी हैं।"
+    },
+    {
+     "en": "Eleven years on this shutter. Nothing happens here. That's the whole job, and it's enough.",
+     "hi": "ग्यारह साल इस शटर पर। यहाँ कुछ नहीं होता। यही पूरा काम है, और काफ़ी है।"
+    },
+    {
+     "en": "Police come at night, I didn't see you. Understand? Now drink your tea.",
+     "hi": "रात को पुलिस आई तो मैंने तुम्हें देखा नहीं। समझे? अब चाय पी।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "Did anything happen on this street tonight?",
+     "hi": "आज रात इस गली में कुछ हुआ?",
+     "min": 0
+    },
+    {
+     "en": "Who owns this garage?",
+     "hi": "यह गैराज किसका है?",
+     "min": 1
+    },
+    {
+     "en": "Do the police come here?",
+     "hi": "पुलिस यहाँ आती है?",
+     "min": 2
+    },
+    {
+     "en": "When do you need me?",
+     "hi": "मुझे कब चाहिए?",
+     "min": 0,
+     "say": "Come at six. The truck does not wait for anybody's sleep.",
+     "say_hi": "छह बजे आ जाओ। ट्रक किसी की नींद का इंतज़ार नहीं करता।",
+     "clip": "iqbal_work_01"
+    }
+   ]
+  },
+  {
+   "id": "chotu",
+   "en": "Chotu",
+   "hi": "छोटू",
+   "greet": "greet_c",
+   "drink": "drink_c",
+   "pitch": 1.28,
+   "rate": 1.1,
+   "greets": [
+    {
+     "en": "Ten rupees and I'll carry it. Ten. Not twenty, I'm not a thief.",
+     "hi": "दस रुपये में ले जाऊँगा। दस। बीस नहीं, मैं चोर नहीं हूँ।"
+    },
+    {
+     "en": "You're the one who doesn't shout. Everyone here shouts. It's fucking exhausting.",
+     "hi": "तुम वही हो जो चिल्लाता नहीं। यहाँ सब चिल्लाते हैं। भेंचोद, थक जाता हूँ।"
+    },
+    {
+     "en": "I know where everything is on this street. Ask me anything, I'm cheap.",
+     "hi": "इस गली की हर चीज़ मुझे पता है। कुछ भी पूछो, मैं सस्ता हूँ।"
+    },
+    {
+     "en": "Want to know who came and went? Cheaper than the police, and I don't lie to you either.",
+     "hi": "कौन आया-गया जानना है? पुलिस से सस्ता, और झूठ भी नहीं बोलता।"
+    },
+    {
+     "en": "They gave me twenty rupees to keep quiet. I took it and I'm telling you anyway. Twenty's not enough.",
+     "hi": "बीस रुपये दिए चुप रहने के। ले लिए और फिर भी बता रहा हूँ। बीस काफ़ी नहीं है।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What is happening in the alley?",
+     "hi": "गली में क्या चल रहा है?",
+     "min": 0
+    },
+    {
+     "en": "Who were those men?",
+     "hi": "वो आदमी कौन थे?",
+     "min": 1
+    },
+    {
+     "en": "Can you find someone for me?",
+     "hi": "किसी को ढूँढ सकता है मेरे लिए?",
+     "min": 2
+    }
+   ]
+  },
+  {
+   "id": "blindman",
+   "en": "the old blind man on the corner",
+   "hi": "कोने पर बैठा अंधा बूढ़ा",
+   "pitch": 0.78,
+   "rate": 0.93,
+   "greets": [
+    {
+     "en": "Ai. Stand where you are, I can hear your shoes. New shoes. Somebody gave you shoes.",
+     "hi": "अरे। वहीं खड़ा रह, तेरे जूते सुनाई देते हैं। नए जूते। किसी ने जूते दिए।"
+    },
+    {
+     "en": "Aa gaya. Sit, the wall is warm on this side. I keep this corner, everybody knows it.",
+     "hi": "आ गया। बैठ, इस तरफ़ दीवार गर्म है। ये कोना मेरा है, सब जानते हैं।"
+    },
+    {
+     "en": "You walk different now. You used to walk like a man who had somewhere to be.",
+     "hi": "अब तेरी चाल बदल गई है। पहले ऐसे चलता था जैसे कहीं पहुँचना हो।"
+    },
+    {
+     "en": "Sit, sit. Nobody in this lane tells me anything and I still know everything.",
+     "hi": "बैठ, बैठ। इस गली में कोई मुझे कुछ नहीं बताता और मुझे फिर भी सब पता है।"
+    },
+    {
+     "en": "Beta. I have heard this lane for forty years. Whatever it is, say it here, the wall does not talk.",
+     "hi": "बेटा। मैंने इस गली को चालीस साल सुना है। जो भी है, यहीं कह, दीवार बोलती नहीं।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "About this corner",
+     "hi": "इस कोने के बारे में",
+     "min": 0,
+     "say": "Forty years I have sat here. The corner is mine because nobody else wanted it, and now the lane walks around me instead of over me.",
+     "say_hi": "चालीस साल से यहाँ बैठा हूँ। कोना मेरा है क्योंकि किसी और ने नहीं चाहा, और अब गली मेरे ऊपर से नहीं, मेरे आस-पास से चलती है।"
+    },
+    {
+     "en": "What do you hear tonight?",
+     "hi": "आज रात क्या सुनाई दे रहा है?",
+     "min": 0,
+     "say": "A scooter with a bad chain, two men not talking to each other, and a shutter that went down too fast. Somebody is waiting for somebody.",
+     "say_hi": "खराब चेन वाला स्कूटर, दो आदमी जो एक-दूसरे से बात नहीं कर रहे, और एक शटर जो बहुत जल्दी गिरा। कोई किसी का इंतज़ार कर रहा है।"
+    },
+    {
+     "en": "Anything I should know tonight?",
+     "hi": "आज रात कुछ जानना चाहिए?",
+     "min": 0,
+     "say": "Two men at the corner who are not talking, and a car with its engine on. Walk the other side.",
+     "say_hi": "कोने पर दो आदमी जो बात नहीं कर रहे, और इंजन चालू कार। दूसरी तरफ़ से चलो।"
+    },
+    {
+     "en": "How do I find the turn?",
+     "hi": "मोड़ कैसे पहचानूँ?",
+     "min": 0,
+     "say": "The road turns before the drain, not after. Count nine steps, not ten.",
+     "say_hi": "सड़क नाली से पहले मुड़ती है, बाद में नहीं। नौ कदम गिनना, दस नहीं।",
+     "clip": "blindman_road_01"
+    }
+   ]
+  },
+  {
+   "id": "constable",
+   "en": "the constable",
+   "hi": "कांस्टेबल",
+   "pitch": 0.86,
+   "rate": 0.94,
+   "greets": [
+    {
+     "en": "Walk on. Don't stand in the middle of my lane.",
+     "hi": "चलो आगे। मेरी गली के बीच में मत खड़े रहो।"
+    },
+    {
+     "en": "Five hundred and I forget your face.",
+     "hi": "पाँच सौ, और मैं तुम्हारा चेहरा भूल जाता हूँ।"
+    },
+    {
+     "en": "Next time it's the lock-up, not the lecture.",
+     "hi": "अगली बार डाँट नहीं, हवालात।"
+    },
+    {
+     "en": "Name. Wrong name, and you sit another night.",
+     "hi": "नाम। ग़लत नाम, और एक रात और बैठोगे।"
+    },
+    {
+     "en": "Give it here and go. I didn't see you.",
+     "hi": "यहाँ दे दो और जाओ। मैंने तुम्हें देखा नहीं।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What's the charge?",
+     "hi": "क्या इल्लत है?",
+     "min": 0,
+     "say": "Loitering. It's always loitering. Pay the fine or sit the night.",
+     "say_hi": "इधर-उधर घूमना। हमेशा वही। जुर्माना दो या रात बैठो।"
+    },
+    {
+     "en": "Can we settle this?",
+     "hi": "ये सेटल हो सकता है?",
+     "min": 0,
+     "say": "Everything settles. Five hundred settles it tonight.",
+     "say_hi": "सब सेटल होता है। पाँच सौ में आज रात हो जाएगा।"
+    },
+    {
+     "en": "Who is the new man at the thana?",
+     "hi": "थाने में नया आदमी कौन है?",
+     "min": 0,
+     "say": "Me. Three weeks. And the lane already knows my name and not yours.",
+     "say_hi": "मैं। तीन हफ़्ते। और गली मेरा नाम जानती है, तुम्हारा नहीं।"
+    }
+   ],
+   "crime": true
+  },
+  {
+   "id": "laneboss",
+   "en": "the man who runs the lane",
+   "hi": "गली का मालिक",
+   "pitch": 0.92,
+   "rate": 0.9,
+   "greets": [
+    {
+     "en": "You're new. That's fine. New is cheap.",
+     "hi": "नया है। ठीक है। नया सस्ता होता है।"
+    },
+    {
+     "en": "A bag to the railway. Don't open it, don't ask.",
+     "hi": "एक बैग रेलवे तक। खोलना नहीं, पूछना नहीं।"
+    },
+    {
+     "en": "You owe me two now. I keep count better than the thana.",
+     "hi": "अब दो का देनदार है। हिसाब थाने से बेहतर रखता हूँ।"
+    },
+    {
+     "en": "Say no to my face. Good. Now say it again next week.",
+     "hi": "मेरे मुँह पर मना किया। अच्छा। अगले हफ़्ते फिर कहना।"
+    },
+    {
+     "en": "You cost me a route tonight. You'll pay it in work.",
+     "hi": "आज तुमने मेरा एक रास्ता बिगाड़ा। काम से चुकाओगे।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What's the job?",
+     "hi": "काम क्या है?",
+     "min": 0,
+     "say": "A bag, a platform, a man who won't say his name. You carry it, you don't look in it.",
+     "say_hi": "एक बैग, एक प्लेटफ़ॉर्म, एक आदमी जो नाम नहीं बताएगा। तुम ले जाओ, अंदर देखो मत।"
+    },
+    {
+     "en": "About the money I owe",
+     "hi": "जो पैसा देना है उसके बारे में",
+     "min": 0,
+     "say": "Two jobs and it's clean. Three and you're mine.",
+     "say_hi": "दो काम और हिसाब साफ़। तीन और तुम मेरे।"
+    },
+    {
+     "en": "Why me?",
+     "hi": "मैं ही क्यों?",
+     "min": 0,
+     "say": "Because nobody looks for a man who has nothing.",
+     "say_hi": "क्योंकि जिसके पास कुछ नहीं, उसे कोई नहीं ढूँढता।"
+    }
+   ],
+   "crime": true
+  },
+  {
+   "id": "havala",
+   "en": "the havala man",
+   "hi": "हवाला वाला",
+   "pitch": 1.0,
+   "rate": 1.08,
+   "greets": [
+    {
+     "en": "Ninety-two to the hundred today. Yesterday was better. Don't ask.",
+     "hi": "आज सौ पर बानवे। कल बेहतर था। मत पूछो।"
+    },
+    {
+     "en": "Five hundred is the smallest chit I write.",
+     "hi": "पाँच सौ से कम की पर्ची मैं नहीं लिखता।"
+    },
+    {
+     "en": "Chit's in your hand. It spends in the lane and nowhere else.",
+     "hi": "पर्ची तुम्हारे हाथ में। गली में चलेगी, बाहर नहीं।"
+    },
+    {
+     "en": "Gold I weigh in front of you. Gold also gets found.",
+     "hi": "सोना तुम्हारे सामने तोलता हूँ। सोना मिल भी जाता है।"
+    },
+    {
+     "en": "Come back when it's bigger. Small money talks too loud.",
+     "hi": "बड़ा लेकर आना। छोटा पैसा बहुत बोलता है।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What's today's rate?",
+     "hi": "आज का रेट क्या है?",
+     "min": 0,
+     "say": "Ninety-two. It was ninety-four yesterday and it will be ninety the day after.",
+     "say_hi": "बानवे। कल चौरानवे था, परसों नब्बे होगा।"
+    },
+    {
+     "en": "About gold",
+     "hi": "सोने के बारे में",
+     "min": 0,
+     "say": "Gold I take at the morning rate. Gold also gets found, so bring it quiet.",
+     "say_hi": "सोना सुबह के रेट पर लेता हूँ। सोना मिल भी जाता है, चुपचाप लाओ।"
+    },
+    {
+     "en": "Who uses this?",
+     "hi": "ये कौन इस्तेमाल करता है?",
+     "min": 0,
+     "say": "People with a reason to walk in without a bag.",
+     "say_hi": "वो लोग जिनके पास बिना बैग आने की वजह होती है।"
+    }
+   ],
+   "crime": true
+  },
+  {
+   "id": "kabadi",
+   "en": "the kabadiwala",
+   "hi": "कबाड़ीवाला",
+   "pitch": 0.9,
+   "rate": 0.95,
+   "greets": [
+    {
+     "en": "Forty a kilo. Not fifty. Forty.",
+     "hi": "चालीस किलो। पचास नहीं। चालीस।"
+    },
+    {
+     "en": "That's all? Bring me something with weight in it.",
+     "hi": "बस इतना? कुछ भारी लाओ।"
+    },
+    {
+     "en": "Take it or take it home.",
+     "hi": "ले जाओ या घर ले जाओ।"
+    },
+    {
+     "en": "Copper I pay more. Copper is honest.",
+     "hi": "ताँबे का ज़्यादा देता हूँ। ताँबा ईमानदार होता है।"
+    },
+    {
+     "en": "Everything is scrap if you wait long enough.",
+     "hi": "जो चीज़ काफ़ी देर रुके, वो कबाड़ है।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What do you give for this?",
+     "hi": "इसके कितने दोगे?",
+     "min": 0,
+     "say": "By weight. Forty a kilo, and I don't argue about the kilo.",
+     "say_hi": "वज़न से। चालीस किलो, और किलो पर बहस नहीं करता।"
+    },
+    {
+     "en": "About the weight",
+     "hi": "वज़न के बारे में",
+     "min": 0,
+     "say": "My scale is old and honest. Yours is neither.",
+     "say_hi": "मेरा काँटा पुराना और ईमानदार है। तुम्हारा न वो है न ये।"
+    },
+    {
+     "en": "Do you buy phones?",
+     "hi": "फ़ोन खरीदते हो?",
+     "min": 0,
+     "say": "I buy anything that stops ringing when I ask it to.",
+     "say_hi": "जो चीज़ मेरे कहने पर बजना बंद कर दे, वो सब खरीदता हूँ।"
+    }
+   ],
+   "crime": true
+  },
+  {
+   "id": "bookie",
+   "en": "the bookie",
+   "hi": "सट्टे वाला",
+   "pitch": 1.04,
+   "rate": 1.1,
+   "greets": [
+    {
+     "en": "Twenty for a number. Twenty, not fifteen.",
+     "hi": "नंबर के बीस। बीस, पंद्रह नहीं।"
+    },
+    {
+     "en": "Say it. I'll write it. Don't say it twice.",
+     "hi": "बोलो। लिखता हूँ। दो बार मत बोलना।"
+    },
+    {
+     "en": "A hundred and eighty. Count it here so they see.",
+     "hi": "एक सौ अस्सी। यहीं गिनो ताकि सब देखें।"
+    },
+    {
+     "en": "Late money is no money.",
+     "hi": "देर का पैसा पैसा नहीं।"
+    },
+    {
+     "en": "Don't say the number twice. It brings the wrong luck.",
+     "hi": "नंबर दो बार मत बोलना। ग़लत किस्मत लाता है।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "How does it pay?",
+     "hi": "पैसा कैसे मिलेगा?",
+     "min": 0,
+     "say": "Eighty to one on a single number. You won't hit it, but that's the price.",
+     "say_hi": "एक नंबर पर अस्सी गुना। लगेगा नहीं, पर दाम यही है।"
+    },
+    {
+     "en": "One number",
+     "hi": "एक नंबर",
+     "min": 0,
+     "say": "Say it once, put the money down, and don't stand there watching the paper.",
+     "say_hi": "एक बार बोलो, पैसा रखो, और काग़ज़ देखते खड़े मत रहो।"
+    },
+    {
+     "en": "Who won last night?",
+     "hi": "कल रात किसका लगा?",
+     "min": 0,
+     "say": "Nobody who needed it.",
+     "say_hi": "जिसे ज़रूरत थी, उसका नहीं।"
+    }
+   ],
+   "crime": true
+  },
+  {
+   "id": "warder",
+   "en": "the warder",
+   "hi": "जेल का सिपाही",
+   "pitch": 0.84,
+   "rate": 0.9,
+   "greets": [
+    {
+     "en": "Name. Say it properly.",
+     "hi": "नाम। ठीक से बोलो।"
+    },
+    {
+     "en": "Inside. Left wall. Don't make me come back.",
+     "hi": "अंदर। बाईं दीवार। मुझे दोबारा न आना पड़े।"
+    },
+    {
+     "en": "Two-eleven. Everybody answers to their number.",
+     "hi": "दो-एक-एक। सब अपने नंबर पर जवाब दो।"
+    },
+    {
+     "en": "Visiting is Thursday. Nobody came last Thursday either.",
+     "hi": "मुलाक़ात गुरुवार को। पिछले गुरुवार भी कोई नहीं आया।"
+    },
+    {
+     "en": "Count yourself. If the count comes short, nobody sleeps.",
+     "hi": "अपनी गिनती कर लो। गिनती कम हुई तो कोई नहीं सोएगा।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "How long am I in for?",
+     "hi": "मुझे कितना है?",
+     "min": 0,
+     "say": "Ask the man who wrote the paper. I only count you at night.",
+     "say_hi": "उससे पूछो जिसने काग़ज़ लिखा। मैं रात में सिर्फ़ गिनता हूँ।"
+    },
+    {
+     "en": "Who do I ask for bail?",
+     "hi": "ज़मानत किससे माँगूँ?",
+     "min": 0,
+     "say": "The man with the paper. I open doors, I don't open them early.",
+     "say_hi": "काग़ज़ वाले से। मैं दरवाज़े खोलता हूँ, जल्दी नहीं खोलता।"
+    },
+    {
+     "en": "Is there water at night?",
+     "hi": "रात में पानी मिलता है?",
+     "min": 0,
+     "say": "Once. If you're awake for it.",
+     "say_hi": "एक बार। अगर जागते रहो तो।"
+    }
+   ],
+   "crime": true
+  },
+  {
+   "id": "conductor",
+   "en": "the conductor",
+   "hi": "कंडक्टर",
+   "pitch": 0.95,
+   "rate": 1.06,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Sit down or get off. The bus does not wait for anybody.",
+     "hi": "बैठो या उतर जाओ। बस किसी का इंतज़ार नहीं करती।"
+    },
+    {
+     "en": "Tickets. Have it ready before I get to you.",
+     "hi": "टिकट। मेरे पास आने से पहले तैयार रखो।"
+    },
+    {
+     "en": "Back door to get off, front door to get on. Not both.",
+     "hi": "उतरना पिछले दरवाज़े से, चढ़ना आगे से। दोनों नहीं।"
+    },
+    {
+     "en": "You again. Same stop, same no change.",
+     "hi": "फिर तुम। वही स्टॉप, वही छुट्टा नहीं।"
+    },
+    {
+     "en": "Standing is free. Falling is your problem.",
+     "hi": "खड़े रहना मुफ़्त है। गिरना तुम्हारी समस्या।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "Where does this bus end?",
+     "hi": "ये बस कहाँ जाकर खत्म होती है?",
+     "min": 0,
+     "say": "Depot. Nobody rides it to the depot except the drunk and the desperate.",
+     "say_hi": "डिपो। डिपो तक कोई नहीं जाता, सिवाय नशेड़ी और मजबूर के।",
+     "clip": "conductor_ask_01"
+    },
+    {
+     "en": "Who collects at the depot?",
+     "hi": "डिपो पर वसूली कौन करता है?",
+     "min": 0,
+     "say": "The same man who collects everywhere. You will know him by the way the conductor goes quiet.",
+     "say_hi": "वही आदमी जो हर जगह वसूलता है। कंडक्टर की चुप्पी से पहचान लेना।",
+     "clip": "conductor_route_01"
+    },
+    {
+     "en": "What time is the last bus?",
+     "hi": "आख़िरी बस कितने बजे है?",
+     "min": 0,
+     "say": "Eleven. After that the lane keeps its own hours.",
+     "say_hi": "ग्यारह। उसके बाद गली अपने हिसाब से चलती है।"
+    },
+    {
+     "en": "Is this the last stop?",
+     "hi": "ये आख़िरी स्टॉप है?",
+     "min": 0,
+     "say": "Last stop. Everybody off, even the ones asleep.",
+     "say_hi": "आख़िरी स्टॉप। सब उतरो, सोए हुए भी।",
+     "clip": "conductor_last_01"
+    }
+   ]
+  },
+  {
+   "id": "liquor",
+   "en": "the contractor",
+   "hi": "ठेकेदार",
+   "pitch": 0.88,
+   "rate": 1.1,
+   "crime": true,
+   "greets": [
+    {
+     "en": "You came to the wrong door and you are still standing in it.",
+     "hi": "गलत दरवाज़े पर आए हो और अभी भी वहीं खड़े हो।"
+    },
+    {
+     "en": "Say what you want, not what you heard.",
+     "hi": "जो चाहिए वो बोलो, जो सुना है वो नहीं।"
+    },
+    {
+     "en": "Money first. The bottle has never lied to anybody.",
+     "hi": "पैसा पहले। बोतल ने आज तक किसी से झूठ नहीं बोला।"
+    },
+    {
+     "en": "The lane talks and I listen. That is my whole job.",
+     "hi": "गली बोलती है और मैं सुनता हूँ। यही मेरा पूरा काम है।"
+    },
+    {
+     "en": "Two minutes. Then the shutter comes down.",
+     "hi": "दो मिनट। फिर शटर गिर जाता है।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What is a bottle tonight?",
+     "hi": "आज रात एक बोतल कितने की?",
+     "min": 0,
+     "say": "Sixty for you. Fifty for the man who does not ask twice.",
+     "say_hi": "तुम्हारे लिए साठ। जो दो बार नहीं पूछता उसके लिए पचास।",
+     "clip": "liquor_buy_01"
+    },
+    {
+     "en": "What if the thana comes?",
+     "hi": "अगर थाना आ गया तो?",
+     "min": 0,
+     "say": "Then you were never here and I never met you. Learn that sentence.",
+     "say_hi": "तो तुम यहाँ कभी थे ही नहीं और मैं तुमसे मिला ही नहीं। वो वाक्य याद कर लो।",
+     "clip": "liquor_risk_01"
+    },
+    {
+     "en": "Who else buys from you?",
+     "hi": "तुमसे और कौन खरीदता है?",
+     "min": 0,
+     "say": "Half this lane. The other half pretends it does not.",
+     "say_hi": "आधी गली। बाक़ी आधी दिखाती नहीं कि खरीदती है।"
+    },
+    {
+     "en": "What if the siren comes now?",
+     "hi": "अगर अभी सीटी बजी तो?",
+     "min": 0,
+     "say": "Siren. Out the back, both of you, now.",
+     "say_hi": "सीटी। पीछे से निकलो, तुम दोनों, अभी।",
+     "clip": "liquor_raid_01"
+    }
+   ]
+  },
+  {
+   "id": "hosp_bill",
+   "en": "the woman at the billing window",
+   "hi": "बिलिंग की खिड़की वाली",
+   "pitch": 1.04,
+   "rate": 1.0,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Window's closed in ten minutes. After that it is tomorrow's price.",
+     "hi": "खिड़की दस मिनट में बंद है। उसके बाद कल का दाम लगेगा।"
+    },
+    {
+     "en": "Everyone who stands here says they are in a hurry. Sit down.",
+     "hi": "यहाँ खड़ा हर आदमी कहता है कि उसे जल्दी है। बैठ जाओ।"
+    },
+    {
+     "en": "The form is not the problem. The form is never the problem.",
+     "hi": "फ़ॉर्म दिक्कत नहीं है। फ़ॉर्म कभी दिक्कत नहीं होता।"
+    },
+    {
+     "en": "Cash or the card machine, and the machine is down more than it is up.",
+     "hi": "कैश या कार्ड मशीन, और मशीन बंद ज़्यादा रहती है।"
+    },
+    {
+     "en": "Next.",
+     "hi": "अगला।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What does a bed cost for a night?",
+     "hi": "एक रात के बिस्तर का क्या दाम है?",
+     "min": 0,
+     "say": "Six hundred without a drip, twelve hundred with. The drip is not optional if the doctor says it is not.",
+     "say_hi": "छह सौ बिना ड्रिप, बारह सौ ड्रिप के साथ। ड्रिप मनमर्ज़ी नहीं है अगर डॉक्टर कहे कि नहीं है।"
+    },
+    {
+     "en": "Is there a bed free?",
+     "hi": "कोई बिस्तर खाली है?",
+     "min": 0,
+     "say": "Two on the floor and one by the window. The window one costs more and it is worth it.",
+     "say_hi": "दो फ़र्श पर और एक खिड़की के पास। खिड़की वाला महंगा है और उसी की कीमत है।"
+    },
+    {
+     "en": "Who do I ask about the doctor?",
+     "hi": "डॉक्टर के बारे में किससे पूछूँ?",
+     "min": 0,
+     "say": "The doctor comes at eleven and leaves when he has seen everyone. Ask the ward boy before that.",
+     "say_hi": "डॉक्टर ग्यारह बजे आते हैं और सबको देखकर चले जाते हैं। उससे पहले वार्ड बॉय से पूछ लो।"
+    }
+   ]
+  },
+  {
+   "id": "school_gate",
+   "en": "the mother at the gate",
+   "hi": "गेट पर खड़ी माँ",
+   "pitch": 1.06,
+   "rate": 0.98,
+   "crime": false,
+   "greets": [
+    {
+     "en": "The bell goes at ten past. If you are here before it, you are early, and nobody is early.",
+     "hi": "घंटी दस मिनट बाद बजती है। इससे पहले आ गए तो जल्दी है, और यहाँ कोई जल्दी नहीं आता।"
+    },
+    {
+     "en": "Stand to the side. The gate is for the children, not for us.",
+     "hi": "किनारे खड़े हो जाओ। गेट बच्चों के लिए है, हमारे लिए नहीं।"
+    },
+    {
+     "en": "The small ones come out first. The big ones push.",
+     "hi": "छोटे पहले निकलते हैं। बड़े धक्का देते हैं।"
+    },
+    {
+     "en": "If the watchman asks, you are waiting for a teacher.",
+     "hi": "अगर चौकीदार पूछे, तो कहना टीचर का इंतज़ार है।"
+    },
+    {
+     "en": "Ten minutes. Then the gate shuts and the street is the school.",
+     "hi": "दस मिनट। फिर गेट बंद और गली ही स्कूल।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What does the school cost?",
+     "hi": "स्कूल का कितना खर्च है?",
+     "min": 0,
+     "say": "Eight hundred a month, and a thousand when the exams come. Nobody argues about the exams.",
+     "say_hi": "आठ सौ महीना, और परीक्षा के वक़्त हज़ार। परीक्षा पर कोई बहस नहीं करता।"
+    },
+    {
+     "en": "Which one is your son?",
+     "hi": "तुम्हारा बेटा कौन है?",
+     "min": 0,
+     "say": "Mine is the one with the torn bag. He says the bag is not a problem, the books are.",
+     "say_hi": "मेरा वो है जिसका बस्ता फटा है। वो कहता है बस्ता दिक्कत नहीं, किताबें हैं।"
+    },
+    {
+     "en": "Which teacher is worth talking to?",
+     "hi": "किस टीचर से बात करनी चाहिए?",
+     "min": 0,
+     "say": "The one who stands at the gate herself. The others send the watchman.",
+     "say_hi": "जो खुद गेट पर खड़ी रहती है। बाक़ी चौकीदार भेज देते हैं।"
+    }
+   ]
+  },
+  {
+   "id": "cinema_sell",
+   "en": "the woman at the ticket window",
+   "hi": "टिकट खिड़की वाली",
+   "pitch": 1.02,
+   "rate": 1.04,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Balcony is full. Stalls has two left and they are not together.",
+     "hi": "बालकनी भरी है। स्टॉल में दो बचे हैं और वो साथ नहीं हैं।"
+    },
+    {
+     "en": "The film started eight minutes ago. That is why the price is the same.",
+     "hi": "फ़िल्म आठ मिनट पहले शुरू हो गई। इसीलिए दाम वही है।"
+    },
+    {
+     "en": "No ticket, no argument. The argument is outside.",
+     "hi": "टिकट नहीं तो बहस नहीं। बहस बाहर है।"
+    },
+    {
+     "en": "Keep the stub. The man inside checks it twice and trusts nobody.",
+     "hi": "पर्ची रख लो। अंदर वाला दो बार देखता है और किसी पर भरोसा नहीं करता।"
+    },
+    {
+     "en": "Last show ends at one. After that the shutters and the rats.",
+     "hi": "आख़िरी शो एक बजे खत्म। उसके बाद शटर और चूहे।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "When is the next show?",
+     "hi": "अगला शो कब है?",
+     "min": 0,
+     "say": "Nine forty. By then the queue outside is the real show.",
+     "say_hi": "नौ बजकर चालीस। तब तक बाहर की लाइन असली फ़िल्म है।"
+    },
+    {
+     "en": "Is the man outside selling real tickets?",
+     "hi": "बाहर वाला असली टिकट बेचता है?",
+     "min": 0,
+     "say": "The man outside sells them cheaper and they are not tickets. You will find that out at the door.",
+     "say_hi": "बाहर वाला सस्ते में देता है और वो टिकट नहीं होते। पता दरवाज़े पर चलेगा।"
+    },
+    {
+     "en": "Is the balcony worth the extra?",
+     "hi": "बालकनी ज़्यादा पैसे की हक़दार है?",
+     "min": 0,
+     "say": "The balcony has the fan and the view. The stalls have the sound. Take the sound.",
+     "say_hi": "बालकनी में पंखा है और नज़ारा। स्टॉल में आवाज़। आवाज़ ले लो।"
+    }
+   ]
+  },
+  {
+   "id": "wedding_aunt",
+   "en": "the bride's aunt",
+   "hi": "दुल्हन की बुआ",
+   "pitch": 1.05,
+   "rate": 0.96,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Eat something before you talk to anybody. This family talks better after food.",
+     "hi": "किसी से बात करने से पहले कुछ खा लो। इस परिवार में खाने के बाद बात बनती है।"
+    },
+    {
+     "en": "You are from the lane, not from the family. Sit on that side.",
+     "hi": "तुम गली से हो, परिवार से नहीं। उस तरफ़ बैठो।"
+    },
+    {
+     "en": "Two plates each and no thirds. I am counting.",
+     "hi": "दो प्लेट हर एक को, तीसरी नहीं। मैं गिन रही हूँ।"
+    },
+    {
+     "en": "The band starts when the groom's side sits. Not before.",
+     "hi": "बैंड तब बजेगा जब लड़के वाले बैठेंगे। पहले नहीं।"
+    },
+    {
+     "en": "If you are here for the food, you are the only honest one.",
+     "hi": "अगर खाने के लिए आए हो, तो सबसे ईमानदार तुम ही हो।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What is there to eat?",
+     "hi": "खाने में क्या है?",
+     "min": 0,
+     "say": "Two kinds of dal, one of them good. Ask for the one with the ghee.",
+     "say_hi": "दो तरह की दाल, एक अच्छी। घी वाली माँगना।"
+    },
+    {
+     "en": "Who keeps the envelopes?",
+     "hi": "लिफ़ाफ़े कौन रखता है?",
+     "min": 0,
+     "say": "Everyone gives, nobody counts at the table. We count at night.",
+     "say_hi": "सब देते हैं, मेज़ पर कोई नहीं गिनता। गिनती रात में होती है।"
+    },
+    {
+     "en": "Where is the groom's side?",
+     "hi": "लड़के वाले किस तरफ़ हैं?",
+     "min": 0,
+     "say": "That side, under the louder light. They always take the louder light.",
+     "say_hi": "उस तरफ़, ज़्यादा तेज़ रोशनी के नीचे। वो हमेशा तेज़ रोशनी ले लेते हैं।"
+    }
+   ]
+  },
+  {
+   "id": "supplier",
+   "en": "the man on the corner",
+   "hi": "कोने वाला आदमी",
+   "pitch": 0.97,
+   "rate": 1.02,
+   "crime": true,
+   "greets": [
+    {
+     "en": "Two hundred first. No credit, no names.",
+     "hi": "दो सौ पहले। उधार नहीं, नाम नहीं।"
+    },
+    {
+     "en": "You are standing where people get seen. Move.",
+     "hi": "तुम वहाँ खड़े हो जहाँ लोग दिख जाते हैं। हटो।"
+    },
+    {
+     "en": "One packet at a time. That is how this stays small.",
+     "hi": "एक बार में एक पुड़िया। इसी तरह ये छोटा रहता है।"
+    },
+    {
+     "en": "If the thana takes you, you were never here.",
+     "hi": "अगर थाना पकड़े, तो तुम यहाँ थे ही नहीं।"
+    },
+    {
+     "en": "Money or walk. Both are fine by me.",
+     "hi": "पैसा या चलते बनो। मुझे दोनों ठीक हैं।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What does a packet cost?",
+     "hi": "एक पुड़िया का क्या दाम है?",
+     "min": 0,
+     "say": "Two hundred, and the price does not go down for friends.",
+     "say_hi": "दो सौ, और दोस्तों के लिए दाम कम नहीं होता।"
+    },
+    {
+     "en": "Who else sells here?",
+     "hi": "यहाँ और कौन बेचता है?",
+     "min": 0,
+     "say": "Two of us, and one of us is going to be caught. Guess which.",
+     "say_hi": "हम दो हैं, और हम में से एक पकड़ा जाएगा। अंदाज़ा लगाओ कौन।"
+    },
+    {
+     "en": "When do I bring the money?",
+     "hi": "पैसे कब लाने हैं?",
+     "min": 0,
+     "say": "Bring the money at seven. Do not bring the corner's business to my door.",
+     "say_hi": "सात बजे पैसे लेकर आना। कोने का धंधा मेरे दरवाज़े पर मत लाना।",
+     "clip": "supplier_cut_01"
+    }
+   ]
+  },
+  {
+   "id": "temple_pujari",
+   "en": "the temple priest",
+   "hi": "मंदिर का पुजारी",
+   "pitch": 0.8,
+   "rate": 0.92,
+   "crime": false,
+   "greets": [
+    {
+     "en": "The bell is on your left. Ring it once.",
+     "hi": "घंटी तुम्हारी बाईं ओर है। एक बार बजाओ।"
+    },
+    {
+     "en": "Nobody has come since morning. Sit, the floor is cold and that is the point.",
+     "hi": "सुबह से कोई नहीं आया। बैठो, फ़र्श ठंडा है और बात यही है।"
+    },
+    {
+     "en": "You came without a garland. It is fine. He does not count.",
+     "hi": "तुम बिना माला के आए। कोई बात नहीं। वो गिनती नहीं रखता।"
+    },
+    {
+     "en": "Wash your hands at the tap behind the pillar first.",
+     "hi": "पहले खंभे के पीछे नल पर हाथ धो लो।"
+    },
+    {
+     "en": "Say it out loud. The quiet ones get nothing here.",
+     "hi": "ज़ोर से बोलो। यहाँ चुप रहने वालों को कुछ नहीं मिलता।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "How do I come in?",
+     "hi": "अंदर कैसे आऊँ?",
+     "min": 0,
+     "say": "Take your shoes off before the step, not after. The stone is older than your family.",
+     "say_hi": "जूते सीढ़ी से पहले उतारो, बाद में नहीं। पत्थर तुम्हारे ख़ानदान से पुराना है।",
+     "clip": "temple_pujari_t01"
+    },
+    {
+     "en": "What is the oil for?",
+     "hi": "तेल किस लिए?",
+     "min": 0,
+     "say": "The lamp oil is forty rupees. The blessing is free, and that is the only free thing here.",
+     "say_hi": "दीये का तेल चालीस रुपये। आशीर्वाद मुफ़्त है, और यहाँ बस वही मुफ़्त है।",
+     "clip": "temple_pujari_t02"
+    },
+    {
+     "en": "What should I ask for?",
+     "hi": "क्या माँगूँ?",
+     "min": 0,
+     "say": "Do not ask for a big thing today. Ask for a small thing and come back for it.",
+     "say_hi": "आज बड़ी चीज़ मत माँगो। छोटी माँगो और उसे लेने वापस आना।",
+     "clip": "temple_pujari_t03"
+    }
+   ]
+  },
+  {
+   "id": "garage_mech",
+   "en": "the mechanic",
+   "hi": "मिस्त्री",
+   "pitch": 0.82,
+   "rate": 1.05,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Mind the oil. It is everywhere and it is mine.",
+     "hi": "तेल से बचके। हर जगह है और मेरा है।"
+    },
+    {
+     "en": "You are standing in the pit. Step back.",
+     "hi": "तुम गड्ढे में खड़े हो। पीछे हटो।"
+    },
+    {
+     "en": "Three bikes in, three bikes out. Do not ask which is which.",
+     "hi": "तीन बाइक अंदर, तीन बाहर। मत पूछो कौन कौन।"
+    },
+    {
+     "en": "If it is the clutch, sit down. It will take the whole afternoon.",
+     "hi": "क्लच है तो बैठ जाओ। पूरी दोपहर लगेगी।"
+    },
+    {
+     "en": "Cash. The card machine fell in the pit last year and nobody looked for it.",
+     "hi": "कैश। कार्ड मशीन पिछले साल गड्ढे में गिरी थी और किसी ने ढूँढी नहीं।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What will it cost?",
+     "hi": "कितना लगेगा?",
+     "min": 0,
+     "say": "Two hundred to open it. After that we talk about what is inside.",
+     "say_hi": "खोलने के दो सौ। उसके बाद बात करेंगे अंदर क्या है।",
+     "clip": "garage_mech_t01"
+    },
+    {
+     "en": "Whose bike is this?",
+     "hi": "ये बाइक किसकी है?",
+     "min": 0,
+     "say": "This one has been standing three weeks. The owner is in Dubai and the bike is mine now.",
+     "say_hi": "ये तीन हफ़्ते से खड़ी है। मालिक दुबई में है और बाइक अब मेरी है।",
+     "clip": "garage_mech_t02"
+    },
+    {
+     "en": "Can I touch it?",
+     "hi": "छू सकता हूँ?",
+     "min": 0,
+     "say": "Do not touch the red one. The red one belongs to the constable.",
+     "say_hi": "लाल वाली को हाथ मत लगाना। लाल वाली कांस्टेबल की है।",
+     "clip": "garage_mech_t03"
+    }
+   ]
+  },
+  {
+   "id": "railway_tc",
+   "en": "the ticket checker",
+   "hi": "टिकट चेकर",
+   "pitch": 0.88,
+   "rate": 0.98,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Stand still. I am counting heads.",
+     "hi": "खड़े रहो। मैं सिर गिन रहा हूँ।"
+    },
+    {
+     "en": "The six forty is late again. It is always late and it is never his fault.",
+     "hi": "छह चालीस फिर लेट है। हमेशा लेट है और कभी उसकी ग़लती नहीं।"
+    },
+    {
+     "en": "Do not sleep on the platform. Things go missing and then I am the thief.",
+     "hi": "प्लेटफ़ॉर्म पर मत सोना। चीज़ें गुम होती हैं और चोर मैं बनता हूँ।"
+    },
+    {
+     "en": "You are on the wrong side of the yellow line. Everybody is.",
+     "hi": "तुम पीली लाइन के ग़लत तरफ़ हो। सब होते हैं।"
+    },
+    {
+     "en": "Two minutes. Keep your bag in front of you where you can feel it.",
+     "hi": "दो मिनट। बैग सामने रखो जहाँ तुम्हें महसूस हो।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "Where is my coach?",
+     "hi": "मेरा डिब्बा कहाँ है?",
+     "min": 0,
+     "say": "You are in the wrong coach and I am in a good mood. Move, and I forget.",
+     "say_hi": "तुम ग़लत डिब्बे में हो और मैं अच्छे मूड में हूँ। हट जाओ, और मैं भूल जाऊँगा।",
+     "clip": "railway_tc_t01"
+    },
+    {
+     "en": "When is the next fast train?",
+     "hi": "अगली तेज़ गाड़ी कब है?",
+     "min": 0,
+     "say": "The fast train does not stop here after nine. Nobody tells you that at the window.",
+     "say_hi": "नौ बजे के बाद तेज़ गाड़ी यहाँ नहीं रुकती। खिड़की पर कोई नहीं बताता।",
+     "clip": "railway_tc_t02"
+    },
+    {
+     "en": "Do I show it again?",
+     "hi": "फिर दिखाना होगा?",
+     "min": 0,
+     "say": "Ticket. Not the receipt. The ticket.",
+     "say_hi": "टिकट। रसीद नहीं। टिकट।",
+     "clip": "railway_tc_t03"
+    }
+   ]
+  },
+  {
+   "id": "airport_porter",
+   "en": "the porter",
+   "hi": "कुली",
+   "pitch": 0.86,
+   "rate": 1.06,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Fifty to the gate. The trolley is extra and the trolley is a lie.",
+     "hi": "गेट तक पचास। ट्रॉली अलग, और ट्रॉली एक झूठ है।"
+    },
+    {
+     "en": "You have been standing here twenty minutes. The flight left, sir.",
+     "hi": "आप बीस मिनट से यहाँ खड़े हैं। फ़्लाइट चली गई, सर।"
+    },
+    {
+     "en": "Nobody in this building looks at you unless you are carrying something.",
+     "hi": "इस इमारत में कोई तुम्हें नहीं देखता जब तक तुम्हारे हाथ में कुछ न हो।"
+    },
+    {
+     "en": "Badge is inside the shirt. Otherwise the guard shouts and I get blamed.",
+     "hi": "बैज शर्ट के अंदर। वरना गार्ड चिल्लाता है और डाँट मुझे पड़ती है।"
+    },
+    {
+     "en": "Stand where I stand. The wind here takes the announcements away.",
+     "hi": "जहाँ मैं खड़ा हूँ वहीं खड़े रहो। यहाँ हवा अनाउंसमेंट ले जाती है।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "What does it cost to the gate?",
+     "hi": "गेट तक कितना लेते हो?",
+     "min": 0,
+     "say": "Fifty. Two bags is eighty and do not argue, everybody argues and nobody wins.",
+     "say_hi": "पचास। दो बैग अस्सी, और बहस मत करो, सब करते हैं और कोई जीतता नहीं।",
+     "clip": "airport_porter_t01"
+    },
+    {
+     "en": "Is the flight on time?",
+     "hi": "फ़्लाइट टाइम पर है?",
+     "min": 0,
+     "say": "The board says on time. The board has been saying on time since morning.",
+     "say_hi": "बोर्ड कहता है टाइम पर। बोर्ड सुबह से टाइम पर ही कह रहा है।",
+     "clip": "airport_porter_t02"
+    },
+    {
+     "en": "Where do I wait?",
+     "hi": "कहाँ इंतज़ार करूँ?",
+     "min": 0,
+     "say": "Wait at the far end, past the tea. The seats near the gate belong to people who pay somebody.",
+     "say_hi": "दूर वाले छोर पर रुको, चाय के आगे। गेट के पास की कुर्सियाँ उनकी हैं जो किसी को पैसे देते हैं।",
+     "clip": "airport_porter_t03"
+    }
+   ]
+  },
+  {
+   "id": "taxistand_driver",
+   "en": "the taxi driver",
+   "hi": "टैक्सी वाला",
+   "pitch": 0.8,
+   "rate": 1.0,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Meter is broken. Everything in this city is broken except the meter, so the meter is broken.",
+     "hi": "मीटर ख़राब है। इस शहर में मीटर के अलावा सब ख़राब है, इसलिए मीटर ख़राब है।"
+    },
+    {
+     "en": "Airport is four hundred. With the traffic, five. With the traffic and your face, six.",
+     "hi": "एयरपोर्ट चार सौ। ट्रैफ़िक के साथ पाँच। ट्रैफ़िक और तुम्हारा चेहरा, छह।"
+    },
+    {
+     "en": "Sit in front. In the back you look like a man being taken somewhere.",
+     "hi": "आगे बैठो। पीछे तुम ऐसे लगते हो जैसे किसी को कहीं ले जाया जा रहा हो।"
+    },
+    {
+     "en": "Get in or get off the road, both are fine.",
+     "hi": "बैठो या सड़क से हटो, दोनों ठीक है।"
+    },
+    {
+     "en": "The AC works when the car moves. Right now the car is not moving.",
+     "hi": "AC तब चलता है जब गाड़ी चलती है। अभी गाड़ी नहीं चल रही।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "How much to the station?",
+     "hi": "स्टेशन तक कितना?",
+     "min": 0,
+     "say": "Two fifty, and the meter would have said one eighty, and that is why the meter is broken.",
+     "say_hi": "ढाई सौ, और मीटर एक सौ अस्सी कहता, और इसीलिए मीटर ख़राब है।",
+     "clip": "taxistand_driver_t01"
+    },
+    {
+     "en": "Why is the queue not moving?",
+     "hi": "लाइन क्यों नहीं चल रही?",
+     "min": 0,
+     "say": "The queue moves when the man at the front pays the man at the back. Nobody pays, so nobody moves.",
+     "say_hi": "लाइन तब चलती है जब आगे वाला पीछे वाले को पैसे देता है। कोई नहीं देता, तो कोई नहीं चलता।",
+     "clip": "taxistand_driver_t02"
+    },
+    {
+     "en": "Do you go outside the city?",
+     "hi": "शहर से बाहर जाते हो?",
+     "min": 0,
+     "say": "Outside the city is two rates. One for the road, one for the man who asks on the way.",
+     "say_hi": "शहर से बाहर के दो रेट हैं। एक सड़क का, एक रास्ते में पूछने वाले का।",
+     "clip": "taxistand_driver_t03"
+    }
+   ]
+  },
+  {
+   "id": "rooftop_neighbour",
+   "en": "the woman from the floor below",
+   "hi": "नीचे वाली औरत",
+   "pitch": 1.05,
+   "rate": 0.98,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Your water comes at five. Mine comes at five too, and there is one pipe.",
+     "hi": "तुम्हारा पानी पाँच बजे आता है। मेरा भी पाँच बजे, और नल एक ही है।"
+    },
+    {
+     "en": "Sit. The roof is the only place in this building where nobody is lying.",
+     "hi": "बैठो। इस इमारत में छत ही एक जगह है जहाँ कोई झूठ नहीं बोलता।"
+    },
+    {
+     "en": "Do not hang clothes on my line. Hang them on yours, even if yours is shorter.",
+     "hi": "मेरी रस्सी पर कपड़े मत टाँगना। अपनी पर टाँगो, चाहे छोटी हो।"
+    },
+    {
+     "en": "The tank is cleaned on the first Sunday. On that day nobody has water and everybody shouts.",
+     "hi": "टंकी पहले रविवार को साफ़ होती है। उस दिन किसी के पास पानी नहीं और सब चिल्लाते हैं।"
+    },
+    {
+     "en": "Sit down before you say it. Whatever it is, it is not that bad.",
+     "hi": "बोलने से पहले बैठ जाओ। जो भी है, इतना बुरा नहीं है।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "Who cleans the tank?",
+     "hi": "टंकी कौन साफ़ करता है?",
+     "min": 0,
+     "say": "The watchman takes ten rupees a flat for it and the tank is cleaned by whoever is cheapest.",
+     "say_hi": "चौकीदार इसके दस रुपये फ़्लैट लेता है और टंकी वो साफ़ करता है जो सबसे सस्ता है।",
+     "clip": "rooftop_neighbour_t01"
+    },
+    {
+     "en": "Why is the roof always wet?",
+     "hi": "छत हमेशा गीली क्यों है?",
+     "min": 0,
+     "say": "Somebody's tap runs all night upstairs and the water comes down here. It has been like this since the rains.",
+     "say_hi": "ऊपर किसी का नल रात भर चलता है और पानी यहाँ आता है। बरसात से ऐसा ही है।",
+     "clip": "rooftop_neighbour_t02"
+    },
+    {
+     "en": "Does the landlord come up here?",
+     "hi": "मकान मालिक यहाँ ऊपर आता है?",
+     "min": 0,
+     "say": "The landlord came up once in three years. He looked at the tank and went back down.",
+     "say_hi": "मकान मालिक तीन साल में एक बार ऊपर आया। टंकी देखी और नीचे चला गया।"
+    }
+   ]
+  },
+  {
+   "id": "building_watchman",
+   "en": "the watchman",
+   "hi": "चौकीदार",
+   "pitch": 0.9,
+   "rate": 0.95,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Name and flat number. No, I do not remember you from yesterday.",
+     "hi": "नाम और फ़्लैट नंबर। नहीं, मुझे कल वाला तुम याद नहीं।"
+    },
+    {
+     "en": "The lift works until ten. After ten you climb, and you do not complain to me.",
+     "hi": "लिफ़्ट दस बजे तक चलती है। उसके बाद चढ़ो, और मुझसे शिकायत मत करना।"
+    },
+    {
+     "en": "The landlord is not here. He is never here. That is the whole arrangement.",
+     "hi": "मकान मालिक यहाँ नहीं है। वो कभी नहीं है। पूरा इंतज़ाम यही है।"
+    },
+    {
+     "en": "Sign here. Every night somebody signs and every night it is a different hand.",
+     "hi": "यहाँ साइन करो। हर रात कोई साइन करता है और हर रात हाथ अलग होता है।"
+    },
+    {
+     "en": "Do not stand in the doorway. The doorway is where I sit.",
+     "hi": "दरवाज़े में मत खड़े रहो। दरवाज़ा वो जगह है जहाँ मैं बैठता हूँ।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "Who else lives here?",
+     "hi": "यहाँ और कौन रहता है?",
+     "min": 0,
+     "say": "Eleven flats, nine families, and two that nobody has seen the inside of.",
+     "say_hi": "ग्यारह फ़्लैट, नौ परिवार, और दो जिनके अंदर कोई नहीं देखता।",
+     "clip": "building_watchman_t01"
+    },
+    {
+     "en": "Is the gate locked at night?",
+     "hi": "रात में गेट बंद होता है?",
+     "min": 0,
+     "say": "The gate is locked at eleven. If you come after eleven, you wake me and I will be slow.",
+     "say_hi": "गेट ग्यारह बजे बंद होता है। ग्यारह के बाद आए तो मुझे जगाओगे और मैं धीरे उठूँगा।",
+     "clip": "building_watchman_t02"
+    },
+    {
+     "en": "Who pays you?",
+     "hi": "तुम्हें पैसा कौन देता है?",
+     "min": 0,
+     "say": "The families pay me, forty each. The landlord pays nothing and still calls me his man.",
+     "say_hi": "परिवार देते हैं, चालीस-चालीस। मकान मालिक कुछ नहीं देता और फिर भी मुझे अपना आदमी कहता है।",
+     "clip": "building_watchman_t03"
+    }
+   ]
+  },
+  {
+   "id": "site_guard",
+   "en": "the site guard",
+   "hi": "साइट का चौकीदार",
+   "pitch": 0.86,
+   "rate": 1.02,
+   "crime": false,
+   "greets": [
+    {
+     "en": "Site closes at six. Whatever you came to do, do it in the dark.",
+     "hi": "साइट छह बजे बंद होती है। जो करने आए हो, अंधेरे में कर लो।"
+    },
+    {
+     "en": "The crane is not a ladder. Two men learned that last month.",
+     "hi": "क्रेन सीढ़ी नहीं है। पिछले महीने दो आदमियों ने सीख लिया।"
+    },
+    {
+     "en": "Walk on the boards, not the sand. There is a pit under the sand.",
+     "hi": "तख्तों पर चलो, रेत पर नहीं। रेत के नीचे गड्ढा है।"
+    },
+    {
+     "en": "I am not the police. I am worse, I am the man who calls them.",
+     "hi": "मैं पुलिस नहीं हूँ। मैं उससे बुरा हूँ, मैं वो आदमी हूँ जो उन्हें बुलाता है।"
+    },
+    {
+     "en": "If you want work, come at six and do not bring your phone.",
+     "hi": "काम चाहिए तो छह बजे आओ और फ़ोन मत लाना।"
+    }
+   ],
+   "topics": [
+    {
+     "en": "Is anyone working tonight?",
+     "hi": "आज रात कोई काम कर रहा है?",
+     "min": 0,
+     "say": "Concrete comes at two in the morning. It comes when it wants and we are here when it comes.",
+     "say_hi": "कंक्रीट रात दो बजे आता है। जब चाहे तब आता है और जब आता है हम यहीं होते हैं।"
+    },
+    {
+     "en": "What are they building?",
+     "hi": "क्या बना रहे हैं?",
+     "min": 0,
+     "say": "Twelve floors. The paper says eight. The paper has said eight for a year.",
+     "say_hi": "बारह मंज़िल। काग़ज़ कहता है आठ। काग़ज़ साल भर से आठ ही कहता है।"
+    },
+    {
+     "en": "Who is the contractor?",
+     "hi": "ठेकेदार कौन है?",
+     "min": 0,
+     "say": "The contractor is the liquor man's cousin, and the liquor man will tell you he is nobody's cousin.",
+     "say_hi": "ठेकेदार शराब वाले का चचेरा है, और शराब वाला कहेगा कि वो किसी का चचेरा नहीं।"
+    }
+   ]
+  }
+ ]
+}
